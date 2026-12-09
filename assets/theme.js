@@ -288,52 +288,24 @@
       btn.classList.add('is-loading');
       btn.disabled = true;
 
-      var clear = cod.dataset.clearCart === 'true'
-        ? postJSON(root + 'cart/clear.js', {})
-        : Promise.resolve();
-
-      clear
-        .then(function () {
-          return postJSON(T.routes.cart_add_url + '.js', {
-            items: [{ id: parseInt(cod.dataset.variantId, 10), quantity: s.qty }]
-          });
-        })
-        .then(function () {
-          return postJSON(root + 'cart/update.js', {
-            attributes: {
-              'Mode de paiement': 'Paiement à la livraison',
-              'Nom': name,
-              'Téléphone': phoneValue,
-              'Province': s.region,
-              'Commune': city,
-              'Adresse': address,
-              'Livraison': deliveryLabel,
-              'Frais de livraison estimés': s.fee === null ? '' : formatMoney(s.fee)
-            }
-          });
-        })
-        .then(function () {
-          // Méthode officielle Shopify : formulaire POST vers /cart avec "checkout"
-          // (compatible avec toutes les versions du paiement Shopify).
-          var go = document.createElement('form');
-          go.method = 'post';
-          go.action = root + 'cart';
-          go.style.display = 'none';
-          var fields = { checkout: '1', note: 'Paiement à la livraison - ' + name + ' - ' + phoneValue + ' - ' + s.region + ', ' + city + (address ? ' - ' + address : '') + ' (' + deliveryLabel + ')' };
-          Object.keys(fields).forEach(function (k) {
-            var i = document.createElement('input');
-            i.type = 'hidden'; i.name = k; i.value = fields[k];
-            go.appendChild(i);
-          });
-          document.body.appendChild(go);
-          go.submit();
-        })
-        .catch(function (error) {
-          err.textContent = error.message || T.strings.error;
-          err.hidden = false;
-          btn.classList.remove('is-loading');
-          btn.disabled = false;
-        });
+      // Lien panier officiel Shopify (cart permalink) : crée le panier ET pré-remplit
+      // la page de paiement avec ce que le client vient de saisir -> il ne remplit qu'une fois.
+      var phoneIntl = phoneValue.replace(/^00/, '+');
+      if (phoneIntl.charAt(0) !== '+' && cod.dataset.country === 'TD') phoneIntl = '+235' + phoneIntl;
+      var params = new URLSearchParams();
+      params.set('checkout[shipping_address][first_name]', first);
+      params.set('checkout[shipping_address][last_name]', last);
+      params.set('checkout[shipping_address][address1]', address || (city + ' (' + deliveryLabel + ')'));
+      params.set('checkout[shipping_address][city]', city + (s.region ? ', ' + s.region : ''));
+      params.set('checkout[shipping_address][country]', cod.dataset.country);
+      params.set('checkout[shipping_address][phone]', phoneIntl);
+      params.set('attributes[Mode de paiement]', 'Paiement à la livraison');
+      params.set('attributes[Téléphone]', phoneIntl);
+      params.set('attributes[Province]', s.region);
+      params.set('attributes[Ville / quartier]', city);
+      params.set('attributes[Livraison]', deliveryLabel);
+      params.set('note', 'Paiement à la livraison - ' + name + ' - ' + phoneIntl + ' - ' + s.region + ', ' + city + (address ? ' - ' + address : '') + ' (' + deliveryLabel + ')');
+      window.location.href = root + 'cart/' + parseInt(cod.dataset.variantId, 10) + ':' + s.qty + '?' + params.toString();
     });
   });
 
