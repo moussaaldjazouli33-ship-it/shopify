@@ -197,7 +197,7 @@
         "id": "cod_regions",
         "label": "Liste des régions",
         "info": "Une par ligne. Frais optionnels : « Nom | domicile | bureau ». Sans frais, ceux du bloc formulaire s'appliquent.",
-        "default": "N'Djamena | 1000 | 500\nBatha\nBorkou\nChari-Baguirmi\nEnnedi-Est\nEnnedi-Ouest\nGuéra\nHadjer-Lamis\nKanem\nLac\nLogone Occidental\nLogone Oriental\nMandoul\nMayo-Kebbi Est\nMayo-Kebbi Ouest\nMoyen-Chari\nOuaddaï\nSalamat\nSila\nTandjilé\nTibesti\nWadi Fira\nBarh El Gazel"
+        "default": "N'Djamena\nBatha\nBorkou\nChari-Baguirmi\nEnnedi-Est\nEnnedi-Ouest\nGuéra\nHadjer-Lamis\nKanem\nLac\nLogone Occidental\nLogone Oriental\nMandoul\nMayo-Kebbi Est\nMayo-Kebbi Ouest\nMoyen-Chari\nOuaddaï\nSalamat\nSila\nTandjilé\nTibesti\nWadi Fira\nBarh El Gazel"
       },
       {
         "type": "text",
