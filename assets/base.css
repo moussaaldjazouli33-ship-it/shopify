@@ -628,3 +628,20 @@ em{font-style:italic}
 @media (max-width:600px){.trust-bar__list{grid-template-columns:1fr 1fr}}
 .shopify-section{max-width:100%}
 .section-marquee{overflow:clip;overflow-clip-margin:0}
+/* Bannière : mosaïque de photos */
+.hero__frame:has(.hero__mosaic){border-radius:40px;background:transparent;box-shadow:none;aspect-ratio:auto}
+.hero__mosaic{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;aspect-ratio:1/1.05}
+.hero__tile{position:relative;border-radius:28px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -36px rgba(176,58,91,.55)}
+.hero__tile img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.hero__tile:hover img{transform:scale(1.06)}
+.hero__tile--main{grid-row:span 2;border-radius:200px 200px 28px 28px}
+.hero__tile:nth-child(2){animation:bob 7s ease-in-out infinite}
+.hero__tile:nth-child(3) img{object-position:center 20%}
+.trust-bar__list{margin:0 auto}
+@media (max-width:989px){.hero__mosaic{gap:10px}.hero__tile--main{border-radius:140px 140px 22px 22px}.hero__tile{border-radius:22px}}
+@media (max-width:600px){
+  .hero__inner{padding-top:20px!important;padding-bottom:44px!important}
+  .float-card--bottom{display:none}
+  .float-card--top{top:auto;bottom:14px;left:50%;transform:translateX(-50%) scale(.92);animation:none;white-space:nowrap}
+  .hero__mosaic{aspect-ratio:1/1}
+}

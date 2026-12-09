@@ -28,11 +28,10 @@
         {%- if section.settings.image != blank -%}
           {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1600', class: 'hero__photo' }}
         {%- else -%}
-          <div class="hero__collage">
-            <img src="{{ 'product-romarin.svg' | asset_url }}" alt="" class="hero__item hero__item--1" width="800" height="800">
-            <img src="{{ 'creme-1.jpg' | asset_url }}" alt="" class="hero__item hero__item--2 hero__item--photo" width="800" height="800">
-            <img src="{{ 'product-strips.svg' | asset_url }}" alt="" class="hero__item hero__item--3" width="800" height="800">
-            <img src="{{ 'product-posture.svg' | asset_url }}" alt="" class="hero__item hero__item--4" width="800" height="800">
+          <div class="hero__mosaic">
+            <div class="hero__tile hero__tile--main"><img src="{{ 'strips-3.jpg' | asset_url }}" alt="" width="800" height="800" loading="eager"></div>
+            <div class="hero__tile"><img src="{{ 'creme-1.jpg' | asset_url }}" alt="" width="800" height="800" loading="eager"></div>
+            <div class="hero__tile"><img src="{{ 'posture-2.jpg' | asset_url }}" alt="" width="800" height="1200" loading="eager"></div>
           </div>
         {%- endif -%}
       </div>

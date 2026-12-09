@@ -12,6 +12,7 @@
             {%- case section.settings.fallback_art -%}
               {%- when 'mousse' -%}{%- assign art_file = 'creme-1.jpg' -%}
               {%- when 'strips' -%}{%- assign art_file = 'strips-1.jpg' -%}
+              {%- when 'posture' -%}{%- assign art_file = 'posture-2.jpg' -%}
               {%- else -%}{%- assign art_file = 'product-' | append: section.settings.fallback_art | append: '.svg' -%}
             {%- endcase -%}
             <img src="{{ art_file | asset_url }}" alt="" width="800" height="800" loading="lazy"{% if art_file contains '.jpg' %} class="art-frame__photo"{% endif %}>
