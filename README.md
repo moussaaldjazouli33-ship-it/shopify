@@ -8,6 +8,30 @@ Thème Shopify Online Store 2.0, en français, pensé pour une boutique avec un 
 2. **Ajouter un thème › Importer un fichier zip** › choisissez `eclat-theme.zip`
 3. Cliquez sur **Personnaliser** pour modifier les textes, couleurs et images, puis **Publier**.
 
+## Importer les 4 produits
+
+Le fichier `produits-shopify.csv` contient les 4 produits avec leurs textes, prix en DA, prix barrés et variantes :
+
+| Produit | Prix | Prix barré | Variantes |
+|---|---|---|---|
+| Mousse Épilatoire Douce | 2 900 DA | 4 500 DA | – |
+| Bandes de Blanchiment Dentaire | 3 500 / 5 900 DA | 5 500 / 9 000 DA | Cure 7 jours / 14 jours |
+| Huile de Romarin – Pousse & Force | 2 500 DA | 3 900 DA | – |
+| Correcteur de Posture Ajustable | 3 200 DA | 4 900 DA | S-M / L-XL |
+
+1. **Produits › Importer** › choisissez `produits-shopify.csv` › Importer.
+2. Ouvrez chaque produit et ajoutez **vos photos** (celles de votre fournisseur ou les vôtres).
+3. Toujours sur la fiche produit, dans **Modèle de thème** (colonne de droite), choisissez le modèle correspondant :
+   - Mousse épilatoire → `mousse-epilatoire`
+   - Bandes de blanchiment → `bandes-blanchiment`
+   - Huile de romarin → `huile-romarin`
+   - Correcteur de posture → `correcteur-posture`
+
+   Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
+4. Ajustez prix et stock (100 par défaut) selon vos coûts. Vérifiez que les descriptions correspondent bien à **votre** produit (composition, contenance, tailles).
+
+Pour modifier les textes des produits en une fois : éditez `tools/products.py`, puis lancez `python3 tools/products.py`.
+
 ## Activer le paiement à la livraison (obligatoire)
 
 Le thème affiche le formulaire COD, mais c'est Shopify qui encaisse :
@@ -31,7 +55,7 @@ Le thème affiche le formulaire COD, mais c'est Shopify qui encaisse :
 
 | Page | Sections |
 |---|---|
-| Accueil | Bannière, bandeau de confiance, produit vedette avec formulaire COD, image + texte, avant/après, résultats chiffrés, ingrédients, « Comment commander ? », avis clients, FAQ, newsletter |
+| Accueil | Bannière, bandeau de confiance, grille des 4 best-sellers avec bouton « Commander », « Comment commander ? », pourquoi nous choisir, avis clients, FAQ. Sections en plus : produit vedette, avant/après, chiffres, ingrédients, newsletter |
 | Produit | Galerie, badge, note, prix barré + % de réduction, bénéfices, variantes, stock, formulaire COD, offres groupées 1/2/3 (optionnel), bouton WhatsApp, badges de réassurance, onglets, barre « Commander » fixe sur mobile |
 | Autres | Panier (tiroir latéral + page), collection, recherche, blog, article, contact, 404, mot de passe |
 
@@ -40,7 +64,6 @@ Réglages globaux (*Personnaliser › Paramètres du thème*) : couleurs, police
 ## À personnaliser avant le lancement
 
 - Ajoutez vos photos (bannière, avant/après, ingrédients, avis).
-- Dans la section « Produit en vedette » de l'accueil, choisissez votre produit.
 - Remplacez les avis, chiffres et notes d'exemple par vos **vrais** avis et résultats.
 - Bloc WhatsApp : saisissez votre numéro (format international, ex. 213555123456).
 - Offres groupées : si vous les activez, créez la réduction automatique correspondante (*Réductions › Montant sur les produits*, avec une quantité minimale) pour que le prix affiché soit celui facturé.

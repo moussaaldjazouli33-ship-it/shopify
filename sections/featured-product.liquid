@@ -1,5 +1,5 @@
 {%- assign product = section.settings.product -%}
-<div class="section scheme-{{ section.settings.color_scheme }}{% if section.settings.sticky_info %} product--sticky{% endif %}" id="commander">
+<div class="section scheme-{{ section.settings.color_scheme }}{% if section.settings.sticky_info %} product--sticky{% endif %}">
   <div class="page-width section__inner">
     {%- if section.settings.heading != blank -%}
       <h2 class="section__title">{{ section.settings.heading }}</h2>
@@ -728,6 +728,12 @@
           "id": "content",
           "label": "Contenu",
           "default": "<p>Acide hyaluronique, niacinamide 5 %, aloe vera bio, vitamine E.</p>"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_description",
+          "label": "Afficher la description du produit",
+          "default": false
         },
         {
           "type": "page",

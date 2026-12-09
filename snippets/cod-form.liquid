@@ -5,7 +5,7 @@
   Usage : {% render 'cod-form', product: product, current_variant: current_variant, block: block, section: section %}
 {%- endcomment -%}
 {%- assign regions = settings.cod_regions | newline_to_br | split: '<br />' -%}
-<div class="cod" id="cod-{{ section.id }}" data-cod
+<div class="cod" id="commander" data-cod
   data-variant-id="{{ current_variant.id }}"
   data-price="{{ current_variant.price }}"
   data-fee-home="{{ block.settings.fee_home | times: 100 }}"

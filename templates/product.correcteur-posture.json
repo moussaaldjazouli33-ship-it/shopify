@@ -1,0 +1,407 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Bien-être · Fini le dos voûté"
+          }
+        },
+        "title_1": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_2": {
+          "type": "price",
+          "settings": {}
+        },
+        "benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Ramène les épaules en arrière\nAide à garder le dos droit au quotidien\nDiscret sous les vêtements\nRespirant, léger et rembourré\nSangles réglables, homme et femme"
+          }
+        },
+        "variant_picker_4": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "stock_5": {
+          "type": "stock",
+          "settings": {
+            "threshold": 10
+          }
+        },
+        "cod_form_6": {
+          "type": "cod_form",
+          "settings": {}
+        },
+        "whatsapp_7": {
+          "type": "whatsapp",
+          "settings": {}
+        },
+        "cod_badges_8": {
+          "type": "cod_badges",
+          "settings": {}
+        },
+        "trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "heart",
+            "text_1": "Homme & femme",
+            "icon_2": "refresh",
+            "text_2": "Réglable",
+            "icon_3": "shield",
+            "text_3": "Discret"
+          }
+        },
+        "collapsible_10": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Description",
+            "content": "",
+            "show_description": true,
+            "open": true
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Enfilez le correcteur comme un sac à dos, la partie centrale entre les omoplates.</li><li>Ajustez les sangles pour que les épaules soient légèrement tirées en arrière, sans gêne ni douleur.</li><li>Portez-le 20 à 30 minutes par jour au début, puis augmentez progressivement jusqu'à 2 heures.</li></ol>"
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Ne serrez pas trop : vous devez pouvoir respirer et bouger librement.</li><li>Ne le portez pas pour dormir.</li><li>Ce produit ne remplace pas un avis médical. En cas de douleurs persistantes, de scoliose ou de blessure, consultez un médecin.</li></ul>"
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "truck",
+            "heading": "Livraison & paiement",
+            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "badge_0",
+        "title_1",
+        "price_2",
+        "benefits_3",
+        "variant_picker_4",
+        "stock_5",
+        "cod_form_6",
+        "whatsapp_7",
+        "cod_badges_8",
+        "trust_9",
+        "collapsible_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13"
+      ],
+      "settings": {
+        "color_scheme": "default",
+        "sticky_info": false,
+        "sticky_bar": true
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "item_0": {
+          "type": "item",
+          "settings": {
+            "icon": "cash",
+            "title": "Paiement à la livraison",
+            "text": "Payez en espèces à la réception"
+          }
+        },
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison 58 wilayas",
+            "text": "À domicile ou au bureau"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "phone",
+            "title": "Confirmation par téléphone",
+            "text": "Sous 24h après votre commande"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "refresh",
+            "title": "Échange facile",
+            "text": "Produit non conforme ? On l'échange"
+          }
+        }
+      },
+      "block_order": [
+        "item_0",
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
+      "settings": {
+        "color_scheme": "alt"
+      }
+    },
+    "why": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Plus de confiance",
+            "text": "Une silhouette droite et des épaules ouvertes."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Discret",
+            "text": "Invisible sous vos vêtements."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Confortable",
+            "text": "Léger, respirant et entièrement réglable."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Votre rappel de posture au quotidien",
+        "text": "<p>Téléphone, ordinateur, voiture : nous passons la journée penchés en avant. Le correcteur maintient doucement vos épaules en arrière et habitue votre corps à se tenir droit.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default"
+      }
+    },
+    "how": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "check-circle",
+            "title": "Enfilez",
+            "text": "Comme un sac à dos, centré entre les omoplates."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Ajustez",
+            "text": "Épaules légèrement en arrière, sans serrer."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Progressivement",
+            "text": "20 à 30 min par jour au début, puis plus longtemps."
+          }
+        }
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2"
+      ],
+      "settings": {
+        "eyebrow": "Simple et rapide",
+        "heading": "Comment l'utiliser ?",
+        "button_label": "",
+        "color_scheme": "alt"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je me tiens plus droit",
+            "quote": "Je travaille sur ordinateur toute la journée, ça m'aide à garder les épaules en arrière.",
+            "author": "Sofiane",
+            "location": "Alger",
+            "verified": true
+          }
+        },
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Confortable",
+            "quote": "Bien rembourré, je le porte sous ma chemise et personne ne le voit.",
+            "author": "Walid",
+            "location": "Oran",
+            "verified": true
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Bon rapport qualité-prix",
+            "quote": "Reçu en 3 jours, payé à la livraison. Taille L-XL parfaite.",
+            "author": "Nadia",
+            "location": "Médéa",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_0",
+        "review_1",
+        "review_2"
+      ],
+      "settings": {
+        "eyebrow": "Avis clients",
+        "heading": "Ils l'ont adopté",
+        "average": 4.8,
+        "summary": "avis de nos clients",
+        "color_scheme": "default"
+      }
+    },
+    "order": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "box",
+            "title": "Remplissez le formulaire",
+            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "phone",
+            "title": "On vous appelle",
+            "text": "Nous confirmons votre commande par téléphone."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison rapide",
+            "text": "À domicile ou au bureau, en 2 à 5 jours."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "cash",
+            "title": "Payez à la réception",
+            "text": "En espèces, directement au livreur."
+          }
+        }
+      },
+      "settings": {
+        "eyebrow": "Paiement à la livraison",
+        "heading": "Comment commander ?",
+        "button_label": "Je commande maintenant",
+        "button_link": "#commander",
+        "color_scheme": "dark"
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Quelle taille choisir ?",
+            "answer": "<p>S-M pour un tour de poitrine d'environ 70 à 95 cm, L-XL pour environ 95 à 120 cm. Les sangles sont réglables dans chaque taille. En cas de doute, contactez-nous.</p>"
+          }
+        },
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Combien de temps le porter par jour ?",
+            "answer": "<p>Commencez par 20 à 30 minutes, puis augmentez progressivement jusqu'à 2 heures par jour.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce visible sous les vêtements ?",
+            "answer": "<p>Il est fin et se porte discrètement sous un t-shirt, une chemise ou un pull.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce que ça soigne le mal de dos ?",
+            "answer": "<p>C'est un accessoire de bien-être qui aide à adopter une meilleure posture. Il ne remplace pas un traitement : en cas de douleurs, consultez un médecin.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_0",
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ],
+      "settings": {
+        "eyebrow": "Vos questions",
+        "heading": "Questions fréquentes",
+        "color_scheme": "default"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "trust",
+    "why",
+    "how",
+    "reviews",
+    "order",
+    "faq"
+  ]
+}

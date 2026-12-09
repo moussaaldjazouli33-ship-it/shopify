@@ -31,5 +31,8 @@
     {%- if product.id -%}
       {% render 'price', product: product, show_from: true %}
     {%- endif -%}
+    <a href="{{ product.url | default: '#' }}" class="btn btn--primary btn--full card__btn">
+      {%- if product.available == false and product.id -%}{{ 'products.product.sold_out' | t }}{%- else -%}{% render 'icon', name: 'cash', size: 18 %} {{ 'cod.order_now' | t }}{%- endif -%}
+    </a>
   </div>
 </div>

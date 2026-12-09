@@ -435,3 +435,6 @@ p{margin:0 0 1em}
   .trust-mini{font-size:.74rem}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.card__btn{margin-top:12px;padding:11px 16px;font-size:.92rem}
+.card .price{margin-top:4px}
+@media (max-width:600px){.card__btn{font-size:.82rem;padding:10px 8px;gap:6px}.card__btn .icon{display:none}}

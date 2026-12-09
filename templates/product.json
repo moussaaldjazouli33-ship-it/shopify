@@ -3,43 +3,33 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "badge_0": {
-          "type": "badge",
-          "settings": {}
-        },
         "title_1": {
           "type": "title",
           "settings": {}
         },
-        "rating_2": {
-          "type": "rating",
-          "settings": {}
-        },
-        "price_3": {
+        "price_2": {
           "type": "price",
           "settings": {}
         },
-        "benefits_4": {
-          "type": "benefits",
-          "settings": {}
-        },
-        "variant_picker_5": {
+        "variant_picker_4": {
           "type": "variant_picker",
           "settings": {}
         },
-        "stock_6": {
+        "stock_5": {
           "type": "stock",
-          "settings": {}
+          "settings": {
+            "threshold": 10
+          }
         },
-        "cod_form_7": {
+        "cod_form_6": {
           "type": "cod_form",
           "settings": {}
         },
-        "whatsapp_8": {
+        "whatsapp_7": {
           "type": "whatsapp",
           "settings": {}
         },
-        "cod_badges_9": {
+        "cod_badges_8": {
           "type": "cod_badges",
           "settings": {}
         },
@@ -48,22 +38,9 @@
           "settings": {
             "icon": "sparkle",
             "heading": "Description",
-            "content": "<p>Un soin concentré qui hydrate, unifie et illumine le teint.</p>"
-          }
-        },
-        "collapsible_11": {
-          "type": "collapsible",
-          "settings": {
-            "icon": "leaf",
-            "heading": "Ingrédients"
-          }
-        },
-        "collapsible_12": {
-          "type": "collapsible",
-          "settings": {
-            "icon": "droplet",
-            "heading": "Conseils d'utilisation",
-            "content": "<p>Appliquez matin et soir sur peau propre, en massant délicatement jusqu'à absorption.</p>"
+            "content": "",
+            "show_description": true,
+            "open": true
           }
         },
         "collapsible_13": {
@@ -71,35 +48,37 @@
           "settings": {
             "icon": "truck",
             "heading": "Livraison & paiement",
-            "content": "<p>Livraison dans toutes les wilayas en 2 à 5 jours ouvrés. Vous payez en espèces au livreur à la réception de votre colis.</p>"
+            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
           }
         }
       },
       "block_order": [
-        "badge_0",
         "title_1",
-        "rating_2",
-        "price_3",
-        "benefits_4",
-        "variant_picker_5",
-        "stock_6",
-        "cod_form_7",
-        "whatsapp_8",
-        "cod_badges_9",
+        "price_2",
+        "variant_picker_4",
+        "stock_5",
+        "cod_form_6",
+        "whatsapp_7",
+        "cod_badges_8",
         "collapsible_10",
-        "collapsible_11",
-        "collapsible_12",
         "collapsible_13"
       ],
-      "settings": {}
+      "settings": {
+        "color_scheme": "default",
+        "sticky_info": false,
+        "sticky_bar": true
+      }
     },
-    "trust-bar": {
+    "trust": {
       "type": "trust-bar",
-      "settings": {},
       "blocks": {
         "item_0": {
           "type": "item",
-          "settings": {}
+          "settings": {
+            "icon": "cash",
+            "title": "Paiement à la livraison",
+            "text": "Payez en espèces à la réception"
+          }
         },
         "item_1": {
           "type": "item",
@@ -112,17 +91,17 @@
         "item_2": {
           "type": "item",
           "settings": {
-            "icon": "leaf",
-            "title": "Formule naturelle",
-            "text": "Sans parabènes ni sulfates"
+            "icon": "phone",
+            "title": "Confirmation par téléphone",
+            "text": "Sous 24h après votre commande"
           }
         },
         "item_3": {
           "type": "item",
           "settings": {
-            "icon": "shield",
-            "title": "Qualité garantie",
-            "text": "Produit authentique"
+            "icon": "refresh",
+            "title": "Échange facile",
+            "text": "Produit non conforme ? On l'échange"
           }
         }
       },
@@ -131,57 +110,28 @@
         "item_1",
         "item_2",
         "item_3"
-      ]
+      ],
+      "settings": {
+        "color_scheme": "alt"
+      }
     },
-    "image-with-text": {
-      "type": "image-with-text",
-      "settings": {},
-      "blocks": {
-        "feature_0": {
-          "type": "feature",
-          "settings": {}
-        },
-        "feature_1": {
-          "type": "feature",
-          "settings": {
-            "icon": "sparkle",
-            "title": "Teint unifié",
-            "text": "La niacinamide atténue taches et rougeurs."
-          }
-        },
-        "feature_2": {
-          "type": "feature",
-          "settings": {
-            "icon": "leaf",
-            "title": "Actifs naturels",
-            "text": "Aloe vera bio et huiles végétales nourrissantes."
-          }
-        }
-      },
-      "block_order": [
-        "feature_0",
-        "feature_1",
-        "feature_2"
-      ]
-    },
-    "before-after": {
-      "type": "before-after",
-      "settings": {}
-    },
-    "cod-steps": {
+    "order": {
       "type": "cod-steps",
-      "settings": {},
       "blocks": {
         "step_0": {
           "type": "step",
-          "settings": {}
+          "settings": {
+            "icon": "box",
+            "title": "Remplissez le formulaire",
+            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+          }
         },
         "step_1": {
           "type": "step",
           "settings": {
             "icon": "phone",
             "title": "On vous appelle",
-            "text": "Notre équipe confirme votre commande par téléphone sous 24h."
+            "text": "Nous confirmons votre commande par téléphone."
           }
         },
         "step_2": {
@@ -189,7 +139,7 @@
           "settings": {
             "icon": "truck",
             "title": "Livraison rapide",
-            "text": "Votre colis arrive chez vous ou au bureau le plus proche en 2 à 5 jours."
+            "text": "À domicile ou au bureau, en 2 à 5 jours."
           }
         },
         "step_3": {
@@ -197,9 +147,16 @@
           "settings": {
             "icon": "cash",
             "title": "Payez à la réception",
-            "text": "Vérifiez votre colis, puis payez en espèces au livreur."
+            "text": "En espèces, directement au livreur."
           }
         }
+      },
+      "settings": {
+        "eyebrow": "Paiement à la livraison",
+        "heading": "Comment commander ?",
+        "button_label": "Je commande maintenant",
+        "button_link": "#commander",
+        "color_scheme": "dark"
       },
       "block_order": [
         "step_0",
@@ -208,46 +165,15 @@
         "step_3"
       ]
     },
-    "testimonials": {
-      "type": "testimonials",
-      "settings": {},
-      "blocks": {
-        "review_0": {
-          "type": "review",
-          "settings": {}
-        },
-        "review_1": {
-          "type": "review",
-          "settings": {
-            "title": "Texture légère, non grasse",
-            "quote": "Il pénètre très vite, aucune sensation collante. Je l'utilise sous mon maquillage tous les matins.",
-            "author": "Sarah K.",
-            "location": "Oran"
-          }
-        },
-        "review_2": {
-          "type": "review",
-          "settings": {
-            "title": "Service au top",
-            "quote": "On m'a appelée le jour même pour confirmer, colis reçu en 3 jours au bureau de livraison. Produit conforme, je recommande.",
-            "author": "Lina M.",
-            "location": "Constantine"
-          }
-        }
-      },
-      "block_order": [
-        "review_0",
-        "review_1",
-        "review_2"
-      ]
-    },
     "faq": {
       "type": "faq",
-      "settings": {},
       "blocks": {
         "question_0": {
           "type": "question",
-          "settings": {}
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces directement au livreur, à la réception de votre colis. Aucun paiement en ligne n'est demandé.</p>"
+          }
         },
         "question_1": {
           "type": "question",
@@ -259,29 +185,22 @@
         "question_2": {
           "type": "question",
           "settings": {
-            "question": "Puis-je vérifier le produit avant de payer ?",
-            "answer": "<p>Oui, vous pouvez vérifier l'état du colis à la réception avant de régler le livreur.</p>"
+            "question": "Combien coûte la livraison ?",
+            "answer": "<p>Les frais dépendent de votre wilaya et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
           }
         },
         "question_3": {
           "type": "question",
           "settings": {
-            "question": "Le produit convient-il aux peaux sensibles ?",
-            "answer": "<p>Oui, la formule est testée sous contrôle dermatologique et convient à tous les types de peau. Faites un test sur une petite zone en cas de doute.</p>"
+            "question": "Puis-je vérifier le colis avant de payer ?",
+            "answer": "<p>Oui, vous pouvez vérifier l'état du colis à la réception avant de régler le livreur.</p>"
           }
         },
         "question_4": {
           "type": "question",
           "settings": {
-            "question": "Quand vais-je voir les résultats ?",
-            "answer": "<p>La peau est plus hydratée dès la première application. Les effets sur l'éclat et les ridules apparaissent généralement après 2 à 4 semaines d'utilisation régulière.</p>"
-          }
-        },
-        "question_5": {
-          "type": "question",
-          "settings": {
-            "question": "Que faire si le produit ne me convient pas ?",
-            "answer": "<p>Contactez notre service client : nous vous proposerons un échange ou une solution adaptée.</p>"
+            "question": "Comment confirmer ma commande ?",
+            "answer": "<p>Après votre commande, notre équipe vous appelle pour confirmer l'adresse et le produit. Gardez votre téléphone à portée de main.</p>"
           }
         }
       },
@@ -290,18 +209,19 @@
         "question_1",
         "question_2",
         "question_3",
-        "question_4",
-        "question_5"
-      ]
+        "question_4"
+      ],
+      "settings": {
+        "eyebrow": "Vos questions",
+        "heading": "Questions fréquentes",
+        "color_scheme": "alt"
+      }
     }
   },
   "order": [
     "main",
-    "trust-bar",
-    "image-with-text",
-    "before-after",
-    "cod-steps",
-    "testimonials",
+    "trust",
+    "order",
     "faq"
   ]
 }

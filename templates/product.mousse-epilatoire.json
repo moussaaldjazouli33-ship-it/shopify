@@ -1,0 +1,407 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Best-seller · Épilation sans douleur"
+          }
+        },
+        "title_1": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_2": {
+          "type": "price",
+          "settings": {}
+        },
+        "benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Épilation sans douleur ni rasoir\nAgit en 5 à 10 minutes seulement\nPeau lisse et douce, sans irritation de rasoir\nFormule enrichie à l'aloe vera\nJambes, bras et aisselles"
+          }
+        },
+        "variant_picker_4": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "stock_5": {
+          "type": "stock",
+          "settings": {
+            "threshold": 10
+          }
+        },
+        "cod_form_6": {
+          "type": "cod_form",
+          "settings": {}
+        },
+        "whatsapp_7": {
+          "type": "whatsapp",
+          "settings": {}
+        },
+        "cod_badges_8": {
+          "type": "cod_badges",
+          "settings": {}
+        },
+        "trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "leaf",
+            "text_1": "Aloe vera",
+            "icon_2": "clock",
+            "text_2": "5 à 10 min",
+            "icon_3": "heart",
+            "text_3": "Sans douleur"
+          }
+        },
+        "collapsible_10": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Description",
+            "content": "",
+            "show_description": true,
+            "open": true
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Agitez le flacon et appliquez une couche épaisse de mousse sur une peau propre et sèche, sans frotter.</li><li>Laissez agir 5 à 10 minutes. Ne dépassez jamais 10 minutes.</li><li>Retirez la mousse avec la spatule, à rebrousse-poil, puis rincez abondamment à l'eau tiède.</li></ol>"
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Faites un test sur une petite zone 24h avant la première utilisation.</li><li>Ne pas utiliser sur le visage, les zones intimes, une peau irritée, blessée ou récemment rasée.</li><li>Évitez le soleil, le parfum et le déodorant dans les 24h suivant l'application.</li><li>Tenir hors de portée des enfants. Usage externe uniquement.</li></ul>"
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "truck",
+            "heading": "Livraison & paiement",
+            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "badge_0",
+        "title_1",
+        "price_2",
+        "benefits_3",
+        "variant_picker_4",
+        "stock_5",
+        "cod_form_6",
+        "whatsapp_7",
+        "cod_badges_8",
+        "trust_9",
+        "collapsible_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13"
+      ],
+      "settings": {
+        "color_scheme": "default",
+        "sticky_info": false,
+        "sticky_bar": true
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "item_0": {
+          "type": "item",
+          "settings": {
+            "icon": "cash",
+            "title": "Paiement à la livraison",
+            "text": "Payez en espèces à la réception"
+          }
+        },
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison 58 wilayas",
+            "text": "À domicile ou au bureau"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "phone",
+            "title": "Confirmation par téléphone",
+            "text": "Sous 24h après votre commande"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "refresh",
+            "title": "Échange facile",
+            "text": "Produit non conforme ? On l'échange"
+          }
+        }
+      },
+      "block_order": [
+        "item_0",
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
+      "settings": {
+        "color_scheme": "alt"
+      }
+    },
+    "why": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Zéro douleur",
+            "text": "Contrairement à la cire et à l'épilateur électrique."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Zéro coupure",
+            "text": "Pas de lame, pas de risque de vous couper."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Douce pour la peau",
+            "text": "Formule à l'aloe vera, apaisante."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Pourquoi elle va remplacer votre rasoir",
+        "text": "<p>Le rasoir coupe le poil à la surface : il repousse vite et pique. La mousse agit plus en profondeur, pour une peau douce plus longtemps, sans coupure ni bouton de rasage.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default"
+      }
+    },
+    "how": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "Appliquez",
+            "text": "Une couche épaisse de mousse sur la zone à épiler, sans frotter."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Patientez",
+            "text": "5 à 10 minutes, le temps que la formule agisse."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Retirez & rincez",
+            "text": "Avec la spatule, puis à l'eau tiède : la peau est lisse."
+          }
+        }
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2"
+      ],
+      "settings": {
+        "eyebrow": "Simple et rapide",
+        "heading": "Comment l'utiliser ?",
+        "button_label": "",
+        "color_scheme": "alt"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Très efficace",
+            "quote": "Mes jambes sont toutes douces et sans douleur. Je ne reviens plus au rasoir.",
+            "author": "Yasmine",
+            "location": "Alger",
+            "verified": true
+          }
+        },
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Pratique et rapide",
+            "quote": "5 minutes sous la douche et c'est fini. Colis reçu en 3 jours, payé au livreur.",
+            "author": "Nesrine",
+            "location": "Blida",
+            "verified": true
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Bon produit",
+            "quote": "Aucune irritation sur mes aisselles alors que j'ai la peau sensible.",
+            "author": "Meriem",
+            "location": "Sétif",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_0",
+        "review_1",
+        "review_2"
+      ],
+      "settings": {
+        "eyebrow": "Avis clients",
+        "heading": "Ils l'ont adopté",
+        "average": 4.8,
+        "summary": "avis de nos clients",
+        "color_scheme": "default"
+      }
+    },
+    "order": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "box",
+            "title": "Remplissez le formulaire",
+            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "phone",
+            "title": "On vous appelle",
+            "text": "Nous confirmons votre commande par téléphone."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison rapide",
+            "text": "À domicile ou au bureau, en 2 à 5 jours."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "cash",
+            "title": "Payez à la réception",
+            "text": "En espèces, directement au livreur."
+          }
+        }
+      },
+      "settings": {
+        "eyebrow": "Paiement à la livraison",
+        "heading": "Comment commander ?",
+        "button_label": "Je commande maintenant",
+        "button_link": "#commander",
+        "color_scheme": "dark"
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce que ça fait mal ?",
+            "answer": "<p>Non. La mousse agit sur le poil sans arrachage : l'épilation est indolore.</p>"
+          }
+        },
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Combien de temps dure le résultat ?",
+            "answer": "<p>Plus longtemps qu'un rasage, en général une à deux semaines selon la pilosité de chacun. Les poils repoussent plus doux qu'après un rasoir.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Puis-je l'utiliser sur le visage ou le maillot ?",
+            "answer": "<p>Non. Elle est conçue pour les jambes, les bras et les aisselles uniquement.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "J'ai la peau sensible, est-ce adapté ?",
+            "answer": "<p>Faites toujours un test sur une petite zone 24h avant. S'il n'y a ni rougeur ni picotement, vous pouvez l'utiliser normalement.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis. Aucun paiement en ligne.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_0",
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ],
+      "settings": {
+        "eyebrow": "Vos questions",
+        "heading": "Questions fréquentes",
+        "color_scheme": "default"
+      }
+    }
+  },
+  "order": [
+    "main",
+    "trust",
+    "why",
+    "how",
+    "reviews",
+    "order",
+    "faq"
+  ]
+}

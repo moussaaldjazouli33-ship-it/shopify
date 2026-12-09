@@ -202,6 +202,7 @@
             </summary>
             <div class="accordion__content rte">
               {{ block.settings.content }}
+              {%- if block.settings.show_description -%}{{ product.description }}{%- endif -%}
               {%- if block.settings.page != blank -%}{{ block.settings.page.content }}{%- endif -%}
             </div>
           </details>
