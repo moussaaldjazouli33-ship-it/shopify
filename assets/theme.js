@@ -216,8 +216,18 @@
     var discount = qtyInput ? parseFloat(qtyInput.dataset.discount) || 0 : 0;
     var price = parseInt(cod.dataset.price, 10);
     var subtotal = Math.round(price * qty * (100 - discount) / 100);
-    var fee = parseInt(cod.dataset.feeHome, 10) || 0;
-    return { qty: qty, discount: discount, subtotal: subtotal, fee: fee };
+    var region = $('[data-cod-region]', form);
+    var opt = region && region.selectedIndex > 0 ? region.options[region.selectedIndex] : null;
+    var deliveryInput = $('input[name="delivery"]:checked', form);
+    var delivery = deliveryInput ? deliveryInput.value : 'home';
+    var fee = null;
+    if (opt) {
+      var custom = delivery === 'desk' ? opt.dataset.desk : opt.dataset.home;
+      fee = custom !== '' && custom !== undefined && !isNaN(parseFloat(custom))
+        ? Math.round(parseFloat(custom) * 100)
+        : parseInt(delivery === 'desk' ? cod.dataset.feeDesk : cod.dataset.feeHome, 10);
+    }
+    return { qty: qty, discount: discount, subtotal: subtotal, fee: fee, delivery: delivery, region: opt ? opt.value : '' };
   }
   function updateCod(cod) {
     var s = codState(cod);
@@ -247,13 +257,54 @@
       err.hidden = true;
       $$('.is-invalid', form).forEach(function (el) { el.classList.remove('is-invalid'); });
 
+      var invalid = $$('[required]', form).filter(function (el) { return !el.value.trim(); });
+      var phone = form.elements.phone;
+      var pattern = phone.getAttribute('pattern');
+      var phoneValue = phone.value.replace(/[\s.-]/g, '');
+      if (phoneValue && pattern && !new RegExp(pattern).test(phoneValue)) {
+        phone.classList.add('is-invalid');
+        err.textContent = T.strings.codInvalidPhone;
+        err.hidden = false;
+        phone.focus();
+        return;
+      }
+      if (invalid.length) {
+        invalid.forEach(function (el) { el.classList.add('is-invalid'); });
+        err.textContent = T.strings.codRequired;
+        err.hidden = false;
+        invalid[0].focus();
+        return;
+      }
+
       var s = codState(cod);
+      var name = form.elements.name.value.trim();
+      var parts = name.split(/\s+/);
+      var first = parts.shift();
+      var last = parts.join(' ') || first;
+      var city = form.elements.city.value.trim();
+      var address = form.elements.address.value.trim();
+      var deliveryLabel = s.delivery === 'desk' ? 'Point de retrait' : 'Domicile';
+
       btn.classList.add('is-loading');
       btn.disabled = true;
-      // Lien panier officiel Shopify : remplace le panier par ce produit et ouvre la page de paiement,
-      // où le client saisit ses coordonnées une seule fois.
+
+      // Lien panier officiel Shopify (cart permalink) : crée le panier ET pré-remplit
+      // la page de paiement avec ce que le client vient de saisir -> il ne remplit qu'une fois.
+      var phoneIntl = phoneValue.replace(/^00/, '+');
+      if (phoneIntl.charAt(0) !== '+' && cod.dataset.country === 'TD') phoneIntl = '+235' + phoneIntl;
       var params = new URLSearchParams();
+      params.set('checkout[shipping_address][first_name]', first);
+      params.set('checkout[shipping_address][last_name]', last);
+      params.set('checkout[shipping_address][address1]', address || (city + ' (' + deliveryLabel + ')'));
+      params.set('checkout[shipping_address][city]', city + (s.region ? ', ' + s.region : ''));
+      params.set('checkout[shipping_address][country]', cod.dataset.country);
+      params.set('checkout[shipping_address][phone]', phoneIntl);
       params.set('attributes[Mode de paiement]', 'Paiement à la livraison');
+      params.set('attributes[Téléphone]', phoneIntl);
+      params.set('attributes[Province]', s.region);
+      params.set('attributes[Ville / quartier]', city);
+      params.set('attributes[Livraison]', deliveryLabel);
+      params.set('note', 'Paiement à la livraison - ' + name + ' - ' + phoneIntl + ' - ' + s.region + ', ' + city + (address ? ' - ' + address : '') + ' (' + deliveryLabel + ')');
       window.location.href = root + 'cart/' + parseInt(cod.dataset.variantId, 10) + ':' + s.qty + '?' + params.toString();
     });
   });

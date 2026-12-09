@@ -1,9 +1,10 @@
 {%- comment -%}
   Formulaire de commande « Paiement à la livraison » (COD) affiché sur la fiche produit.
-  Le client choisit la quantité puis est envoyé directement sur la page de paiement Shopify,
-  où il saisit ses coordonnées une seule fois et choisit « Paiement à la livraison ».
+  Les informations client sont enregistrées dans les attributs du panier (visibles dans la commande),
+  puis le client est envoyé au paiement Shopify avec ses coordonnées pré-remplies.
   Usage : {% render 'cod-form', product: product, current_variant: current_variant, block: block, section: section %}
 {%- endcomment -%}
+{%- assign regions = settings.cod_regions | newline_to_br | split: '<br />' -%}
 <div class="cod" id="commander" data-cod
   data-variant-id="{{ current_variant.id }}"
   data-price="{{ current_variant.price }}"
@@ -60,11 +61,50 @@
       </fieldset>
     {%- endif -%}
 
+    <div class="cod__field">
+      <label for="cod-name-{{ section.id }}">{% render 'icon', name: 'user', px: 18 %}<span class="visually-hidden">{{ 'cod.name' | t }}</span></label>
+      <input id="cod-name-{{ section.id }}" name="name" type="text" autocomplete="name" placeholder="{{ 'cod.name' | t }} *" required>
+    </div>
+    <div class="cod__field">
+      <label for="cod-phone-{{ section.id }}">{% render 'icon', name: 'phone', px: 18 %}<span class="visually-hidden">{{ 'cod.phone' | t }}</span></label>
+      <input id="cod-phone-{{ section.id }}" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="{{ 'cod.phone' | t }} *" pattern="{{ settings.cod_phone_pattern | escape }}" required>
+    </div>
+    <div class="cod__grid">
+      <div class="cod__field">
+        <label for="cod-region-{{ section.id }}">{% render 'icon', name: 'pin', px: 18 %}<span class="visually-hidden">{{ settings.cod_region_label }}</span></label>
+        <select id="cod-region-{{ section.id }}" name="region" required data-cod-region>
+          <option value="" disabled selected>{{ settings.cod_region_label }} *</option>
+          {%- for line in regions -%}
+            {%- assign parts = line | strip | split: '|' -%}
+            {%- assign region_name = parts[0] | strip -%}
+            {%- if region_name != blank -%}
+              <option value="{{ region_name | escape }}" data-home="{{ parts[1] | strip }}" data-desk="{{ parts[2] | strip }}">{{ region_name }}</option>
+            {%- endif -%}
+          {%- endfor -%}
+        </select>
+      </div>
+      <div class="cod__field">
+        <label for="cod-city-{{ section.id }}">{% render 'icon', name: 'pin', px: 18 %}<span class="visually-hidden">{{ settings.cod_city_label }}</span></label>
+        <input id="cod-city-{{ section.id }}" name="city" type="text" autocomplete="address-level2" placeholder="{{ settings.cod_city_label }} *" required>
+      </div>
+    </div>
+    <div class="cod__field">
+      <label for="cod-address-{{ section.id }}">{% render 'icon', name: 'box', px: 18 %}<span class="visually-hidden">{{ 'cod.address' | t }}</span></label>
+      <input id="cod-address-{{ section.id }}" name="address" type="text" autocomplete="street-address" placeholder="{{ 'cod.address' | t }}{% if block.settings.address_required %} *{% endif %}"{% if block.settings.address_required %} required{% endif %}>
+    </div>
+
+    {%- if block.settings.show_delivery_type -%}
+      <fieldset class="cod__delivery">
+        <legend>{{ 'cod.delivery_type' | t }}</legend>
+        <label class="cod__radio"><input type="radio" name="delivery" value="home" checked><span>{% render 'icon', name: 'truck', px: 18 %} {{ 'cod.delivery_home' | t }}</span></label>
+        <label class="cod__radio"><input type="radio" name="delivery" value="desk"><span>{% render 'icon', name: 'box', px: 18 %} {{ 'cod.delivery_desk' | t }}</span></label>
+      </fieldset>
+    {%- endif -%}
+
     <dl class="cod__summary">
       <div><dt>{{ 'cod.subtotal' | t }}</dt><dd data-cod-subtotal>{{ current_variant.price | money }}</dd></div>
-      {%- assign fee = block.settings.fee_home | times: 100 -%}
-      <div><dt>{{ 'cod.shipping' | t }}</dt><dd data-cod-shipping>{% if fee == 0 %}{{ 'cod.free' | t }}{% else %}{{ fee | money }}{% endif %}</dd></div>
-      <div class="cod__total"><dt>{{ 'cod.total' | t }}</dt><dd data-cod-total>{{ current_variant.price | plus: fee | money }}</dd></div>
+      <div><dt>{{ 'cod.shipping' | t }}</dt><dd data-cod-shipping>{{ 'cod.shipping_choose' | t }}</dd></div>
+      <div class="cod__total"><dt>{{ 'cod.total' | t }}</dt><dd data-cod-total>{{ current_variant.price | money }}</dd></div>
     </dl>
 
     <button type="submit" class="btn btn--primary btn--full btn--cod" data-cod-submit {% unless current_variant.available %}disabled{% endunless %}>
