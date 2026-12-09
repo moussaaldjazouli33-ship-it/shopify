@@ -1,69 +1,63 @@
-# Éclat : thème Shopify santé & beauté avec paiement à la livraison
+# Éclat : thème Shopify santé & beauté, paiement à la livraison (Tchad, FCFA)
 
-Thème Shopify Online Store 2.0, en français, pensé pour une boutique avec un seul produit vedette (ou quelques produits) et le **paiement à la livraison (COD)**.
+Thème Shopify Online Store 2.0 en français, design « Glow » : dégradés rose et pêche, animations à l'apparition, cartes produit soignées, vidéos verticales façon TikTok. Pensé pour la vente en **paiement à la livraison** au Tchad.
 
-## Installation
+## 1. Régler la boutique (à faire en premier)
 
-1. Shopify Admin › **Boutique en ligne › Thèmes**
-2. **Ajouter un thème › Importer un fichier zip** › choisissez `eclat-theme.zip`
-3. Cliquez sur **Personnaliser** pour modifier les textes, couleurs et images, puis **Publier**.
+1. **Paramètres › Détails de la boutique › Devise de la boutique** : choisissez **Franc CFA BEAC (XAF)**. Faites-le *avant* d'importer les produits : les prix du fichier CSV sont en FCFA.
+2. **Paramètres › Paiements › Moyens de paiement manuels › Ajouter › Paiement à la livraison (COD)**.
+3. **Paramètres › Paiement (checkout) › Coordonnées du client** : choisissez **Téléphone ou e-mail**, pour qu'un client puisse commander avec son seul numéro.
+4. **Paramètres › Expédition et livraison** : créez une zone **Tchad** avec vos tarifs, par exemple N'Djamena 1 000 FCFA et provinces 2 000 FCFA. Ce sont ces tarifs qui sont réellement facturés : gardez les mêmes montants dans le formulaire du thème (voir point 5).
 
-## Importer les 4 produits
+## 2. Installer le thème
 
-Le fichier `produits-shopify.csv` contient les 4 produits avec leurs textes, prix en DA, prix barrés et variantes :
+**Boutique en ligne › Thèmes › Ajouter un thème › Importer un fichier zip** › `eclat-theme.zip` › **Personnaliser** › **Publier**.
 
-| Produit | Prix | Prix barré | Variantes |
+## 3. Importer les 4 produits
+
+**Produits › Importer** › `produits-shopify.csv`
+
+| Produit | Prix | Prix barré | Choix |
 |---|---|---|---|
-| Crème Dépilatoire Douce (100 g) | 2 900 DA | 4 500 DA | – |
-| Bandes de Blanchiment Dentaire | 3 500 / 5 900 DA | 5 500 / 9 000 DA | Cure 7 jours / 14 jours |
-| Huile de Romarin – Pousse & Force | 2 500 DA | 3 900 DA | – |
-| Correcteur de Posture Ajustable | 3 200 DA | 4 900 DA | S-M / L-XL |
+| Crème Dépilatoire Douce (100 g) | 7 500 FCFA | 12 000 FCFA | – |
+| Bandes de Blanchiment Dentaire | 10 000 / 17 500 FCFA | 15 000 / 25 000 FCFA | Cure 7 jours / 14 jours |
+| Huile de Romarin – Pousse & Force | 6 500 FCFA | 10 000 FCFA | – |
+| Correcteur de Posture Ajustable | 9 000 FCFA | 14 000 FCFA | S-M / L-XL |
 
-1. **Produits › Importer** › choisissez `produits-shopify.csv` › Importer.
-2. Ouvrez chaque produit et ajoutez **vos photos** (celles de votre fournisseur ou les vôtres).
-3. Toujours sur la fiche produit, dans **Modèle de thème** (colonne de droite), choisissez le modèle correspondant :
-   - Crème dépilatoire → `creme-depilatoire`
-   - Bandes de blanchiment → `bandes-blanchiment`
-   - Huile de romarin → `huile-romarin`
-   - Correcteur de posture → `correcteur-posture`
+Ensuite, sur chaque produit :
+- **Modèle de thème** (colonne de droite) : choisissez `creme-depilatoire`, `bandes-blanchiment`, `huile-romarin` ou `correcteur-posture`. Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
+- **Photos** : ajoutez-les au produit. Celles de `photos-produits.zip` sont prêtes à l'emploi. Tant qu'un produit n'a pas de photo, le thème affiche vos photos intégrées (crème, bandes) ou une illustration (romarin, posture). Les photos ajoutées sur le produit sont aussi celles qui apparaissent au panier, au paiement et sur Google.
 
-   Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
-4. Ajustez prix et stock (100 par défaut) selon vos coûts. Vérifiez que les descriptions correspondent bien à **votre** produit (composition, contenance, tailles).
+## 4. Ajouter vos vidéos
 
-Pour modifier les textes des produits en une fois : éditez `tools/products.py`, puis lancez `python3 tools/products.py`.
+Les vidéos ne peuvent pas être mises dans le ZIP. Ajoutez-les dans **Personnaliser** :
+- **Accueil › section « Vidéos clientes (reels) »** › cliquez sur chaque vidéo › **Sélectionner une vidéo** › importez. Le format idéal est vertical (9:16), de 5 à 20 secondes, en MP4. Liez chaque vidéo à son produit (« Produit lié »).
+- **Fiche produit** › **Ajouter un bloc › Vidéo** : la vidéo s'affiche à côté du formulaire de commande.
+- **Section « Vidéo avec texte »** : pour une démonstration, à partir d'un fichier ou d'un lien YouTube.
+- **Bannière d'accueil › Vidéo de fond** (optionnel).
 
-## Activer le paiement à la livraison (obligatoire)
+## 5. Réglages du paiement à la livraison
 
-Le thème affiche le formulaire COD, mais c'est Shopify qui encaisse :
+**Personnaliser › Paramètres du thème › Paiement à la livraison** :
+- **Liste des régions** : les 23 provinces du Tchad. Les frais optionnels se notent sur chaque ligne au format `Nom | domicile | point de retrait`, par exemple `N'Djamena | 1000 | 500`. Sans frais, ce sont ceux du bloc « Formulaire COD » qui s'appliquent (2 000 / 1 000 FCFA par défaut).
+- **Format du téléphone** : numéros tchadiens à 8 chiffres, avec ou sans +235.
 
-1. **Paramètres › Paiements › Moyens de paiement manuels › Ajouter › Paiement à la livraison (COD)**
-2. Si vous n'acceptez que le COD, désactivez les autres moyens de paiement.
-3. **Paramètres › Paiement (checkout)** : dans « Coordonnées du client », choisissez **Téléphone ou e-mail**, pour que vos clients puissent commander avec leur seul numéro.
-4. **Paramètres › Expédition et livraison** : créez une zone pour votre pays (Algérie par défaut) avec vos tarifs (domicile / bureau). Les frais affichés dans le formulaire sont indicatifs et doivent correspondre à ces tarifs.
+Fonctionnement : le client remplit son nom, son téléphone, sa province, sa ville et le mode de livraison. Le total se calcule en direct. Au clic, ses informations sont enregistrées dans la commande (« Attributs supplémentaires ») pour l'appel de confirmation. Le client arrive ensuite sur la page de paiement Shopify, avec ses coordonnées déjà remplies, et valide sa commande.
 
-## Fonctionnement du formulaire COD (fiche produit)
+> Pour une commande en **une seule étape**, sans passer par la page de paiement Shopify, il faut une application de formulaire COD (EasySell, Releasit…).
 
-- La cliente remplit : nom, téléphone, wilaya, commune, adresse et mode de livraison (domicile ou stop desk).
-- Le numéro est vérifié (format algérien 05/06/07 par défaut, modifiable dans *Paramètres du thème › Paiement à la livraison*).
-- Le total (produit + livraison estimée selon la wilaya) se calcule en direct.
-- Au clic, le produit est ajouté au panier et les informations sont enregistrées dans la commande (Nom, Téléphone, Wilaya, Commune, Livraison…). La cliente arrive ensuite sur la page de paiement Shopify avec son adresse pré-remplie : il ne lui reste qu'à valider.
-- Les informations apparaissent dans la commande, section « Attributs supplémentaires », pour l'appel de confirmation.
+## Astuces de mise en forme
 
-> Pour une commande en **une seule étape**, sans passer par la page de paiement Shopify, il faut une application COD (EasySell, Releasit COD Form…). Elle peut remplacer le bloc « Formulaire COD » ; le reste du thème reste compatible.
+- Dans les titres, mettez des mots **[entre crochets]** pour les afficher en dégradé. Exemple : `Votre beauté, [livrée chez vous]`.
+- Couleurs, polices et arrondis : **Paramètres du thème › Couleurs / Typographie / Mise en page**.
 
-## Contenu du thème
+## À faire avant le lancement
 
-| Page | Sections |
-|---|---|
-| Accueil | Bannière, bandeau de confiance, grille des 4 best-sellers avec bouton « Commander », « Comment commander ? », pourquoi nous choisir, avis clients, FAQ. Sections en plus : produit vedette, avant/après, chiffres, ingrédients, newsletter |
-| Produit | Galerie, badge, note, prix barré + % de réduction, bénéfices, variantes, stock, formulaire COD, offres groupées 1/2/3 (optionnel), bouton WhatsApp, badges de réassurance, onglets, barre « Commander » fixe sur mobile |
-| Autres | Panier (tiroir latéral + page), collection, recherche, blog, article, contact, 404, mot de passe |
+- Remplacez les avis d'exemple par de **vrais** avis clients, ou retirez la section.
+- Vérifiez chaque description par rapport au produit réel : contenance, composition, tailles.
+- Saisissez votre numéro WhatsApp dans le bloc WhatsApp (format international, ex. 23566123456).
+- Pied de page : votre téléphone et vos horaires.
 
-Réglages globaux (*Personnaliser › Paramètres du thème*) : couleurs, polices, arrondis, type de panier, livraison offerte, liste des wilayas avec frais par wilaya (`Nom | domicile | bureau`), réseaux sociaux.
+## Modifier les textes des produits
 
-## À personnaliser avant le lancement
-
-- Ajoutez vos photos (bannière, avant/après, ingrédients, avis).
-- Remplacez les avis, chiffres et notes d'exemple par vos **vrais** avis et résultats.
-- Bloc WhatsApp : saisissez votre numéro (format international, ex. 213555123456).
-- Offres groupées : si vous les activez, créez la réduction automatique correspondante (*Réductions › Montant sur les produits*, avec une quantité minimale) pour que le prix affiché soit celui facturé.
+Les textes des 4 fiches produit et le CSV sont générés par `tools/products.py`. Modifiez ce fichier, puis lancez `python3 tools/products.py`.
