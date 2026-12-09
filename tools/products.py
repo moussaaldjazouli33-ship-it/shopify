@@ -192,6 +192,72 @@ for p in PRODUCTS:
     with open(f"templates/product.{p['suffix']}.json", "w", encoding="utf-8") as f:
         json.dump(product_template(p), f, ensure_ascii=False, indent=2)
 
+# Modèle par défaut "product.json" : contient les textes des 6 produits.
+# Chaque bloc porte un réglage "only" (mot du lien du produit) : le thème n'affiche
+# que les textes du produit ouvert. Aucun modèle à choisir dans l'admin Shopify.
+MATCH = {"creme-depilatoire": "epilat", "bandes-blanchiment": "blanchiment", "huile-romarin": "romarin",
+         "correcteur-posture": "posture", "kit-barbe": "barbe", "minoxidil": "minoxidil"}
+SPECIFIC_MAIN = {"badge", "benefits", "trust"}
+
+def auto_template():
+    base = product_template(PRODUCTS[0])
+    secs = base["sections"]
+    main_b, main_o = {}, []
+    # blocs communs du main (titre, prix, formulaire…) + blocs propres à chaque produit
+    first = True
+    for p in PRODUCTS:
+        t = product_template(p)
+        m = t["sections"]["main"]
+        for k in m["block_order"]:
+            b = m["blocks"][k]
+            st = b["settings"]
+            specific = b["type"] in SPECIFIC_MAIN or (b["type"] == "collapsible" and st.get("heading") in ("Mode d'emploi", "Précautions"))
+            if specific:
+                nk = f"{MATCH[p['suffix']]}_{k}"
+                main_b[nk] = {"type": b["type"], "settings": dict(st, only=MATCH[p["suffix"]])}
+                main_o.append(nk)
+            elif first:
+                main_b[k] = b; main_o.append(k)
+        first = False
+    # remettre dans l'ordre logique : badge avant le titre, etc.
+    order_types = ["badge", "title", "price", "benefits", "variant_picker", "stock", "cod_form", "whatsapp", "cod_badges", "trust", "collapsible"]
+    def rank(k):
+        b = main_b[k]; r = order_types.index(b["type"])
+        if b["type"] == "collapsible":
+            h = b["settings"].get("heading"); r += {"Description": 0, "Mode d'emploi": .1, "Précautions": .2}.get(h, .3)
+        return (r, orig.index(k))
+    orig = list(main_o)
+    main_o.sort(key=rank)
+    secs["main"]["blocks"], secs["main"]["block_order"] = main_b, main_o
+
+    def merge(name):
+        bl, od = {}, []
+        for p in PRODUCTS:
+            sec = product_template(p)["sections"][name]
+            for k in sec["block_order"]:
+                nk = f"{MATCH[p['suffix']]}_{k}"
+                bl[nk] = {"type": sec["blocks"][k]["type"], "settings": dict(sec["blocks"][k]["settings"], only=MATCH[p["suffix"]])}
+                od.append(nk)
+        secs[name]["blocks"], secs[name]["block_order"] = bl, od
+    for name in ("how", "reviews", "faq"):
+        merge(name)
+
+    order = ["main", "marquee", "trust"]
+    del secs["why"]
+    for p in PRODUCTS:
+        why = product_template(p)["sections"]["why"]
+        why["settings"]["only"] = MATCH[p["suffix"]]
+        key = f"why_{MATCH[p['suffix']]}"
+        secs[key] = why; order.append(key)
+    order += ["how", "reviews", "order", "faq"]
+    for k in secs:
+        for b in secs[k].get("blocks", {}).values():
+            assert len(secs[k]["block_order"]) <= 50
+    return {"sections": secs, "order": order}
+
+with open("templates/product.json", "w", encoding="utf-8") as f:
+    json.dump(auto_template(), f, ensure_ascii=False, indent=2)
+
 # CSV d'import Shopify
 cols = ["Handle","Title","Body (HTML)","Vendor","Type","Tags","Published","Option1 Name","Option1 Value","Variant SKU","Variant Grams","Variant Inventory Tracker","Variant Inventory Qty","Variant Inventory Policy","Variant Fulfillment Service","Variant Price","Variant Compare At Price","Variant Requires Shipping","Variant Taxable","Image Src","Image Position","Image Alt Text","Gift Card","SEO Title","SEO Description","Status"]
 with open("produits-shopify.csv", "w", newline="", encoding="utf-8") as f:

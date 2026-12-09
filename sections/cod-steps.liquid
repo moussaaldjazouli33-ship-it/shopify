@@ -1,3 +1,13 @@
+{%- liquid
+  assign visible = 0
+  for block in section.blocks
+    if block.settings.only == blank or product.handle contains block.settings.only
+      assign visible = visible | plus: 1
+    endif
+  endfor
+-%}
+{%- if visible > 0 -%}
+{%- assign n = 0 -%}
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner">
     <div class="section__header">
@@ -6,8 +16,10 @@
     </div>
     <ol class="steps">
       {%- for block in section.blocks -%}
+        {%- if block.settings.only != blank -%}{%- unless product.handle contains block.settings.only -%}{%- continue -%}{%- endunless -%}{%- endif -%}
+        {%- assign n = n | plus: 1 -%}
         <li class="steps__item" data-reveal {{ block.shopify_attributes }}>
-          <span class="steps__icon">{% render 'icon', name: block.settings.icon, px: 30 %}<span class="steps__num">{{ forloop.index }}</span></span>
+          <span class="steps__icon">{% render 'icon', name: block.settings.icon, px: 30 %}<span class="steps__num">{{ n }}</span></span>
           <h3>{{ block.settings.title }}</h3>
           <p>{{ block.settings.text }}</p>
         </li>
@@ -18,36 +30,174 @@
     {%- endif -%}
   </div>
 </section>
+{%- endif -%}
 
 {% schema %}
 {
   "name": "Étapes de commande",
   "tag": "div",
   "class": "section-steps",
-  "max_blocks": 5,
+  "max_blocks": 50,
   "settings": [
-    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [
-      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "dark", "label": "Sombre" } ] },
-    { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "Simple & sans risque" },
-    { "type": "text", "id": "heading", "label": "Titre", "default": "Comment commander ?" },
-    { "type": "text", "id": "button_label", "label": "Texte du bouton", "default": "Je commande" },
-    { "type": "url", "id": "button_link", "label": "Lien du bouton" }
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Couleurs",
+      "default": "default",
+      "options": [
+        {
+          "value": "default",
+          "label": "Défaut"
+        },
+        {
+          "value": "alt",
+          "label": "Fond secondaire"
+        },
+        {
+          "value": "dark",
+          "label": "Sombre"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Sur-titre",
+      "default": "Simple & sans risque"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Titre",
+      "default": "Comment commander ?"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Texte du bouton",
+      "default": "Je commande"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien du bouton"
+    }
   ],
   "blocks": [
-    { "type": "step", "name": "Étape", "settings": [
-      { "type": "select", "id": "icon", "label": "Icône", "default": "box", "options": [
-        { "value": "box", "label": "Colis" }, { "value": "phone", "label": "Téléphone" }, { "value": "truck", "label": "Livraison" },
-        { "value": "cash", "label": "Paiement" }, { "value": "sparkle", "label": "Étincelle" }, { "value": "check-circle", "label": "Validation" },
-        { "value": "droplet", "label": "Goutte" }, { "value": "clock", "label": "Horloge" }, { "value": "leaf", "label": "Feuille" }, { "value": "refresh", "label": "Répéter" }, { "value": "heart", "label": "Cœur" }, { "value": "sun", "label": "Soleil" } ] },
-      { "type": "text", "id": "title", "label": "Titre", "default": "Remplissez le formulaire" },
-      { "type": "textarea", "id": "text", "label": "Texte", "default": "Nom, téléphone et ville : 30 secondes suffisent." }
-    ]}
+    {
+      "type": "step",
+      "name": "Étape",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icône",
+          "default": "box",
+          "options": [
+            {
+              "value": "box",
+              "label": "Colis"
+            },
+            {
+              "value": "phone",
+              "label": "Téléphone"
+            },
+            {
+              "value": "truck",
+              "label": "Livraison"
+            },
+            {
+              "value": "cash",
+              "label": "Paiement"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "check-circle",
+              "label": "Validation"
+            },
+            {
+              "value": "droplet",
+              "label": "Goutte"
+            },
+            {
+              "value": "clock",
+              "label": "Horloge"
+            },
+            {
+              "value": "leaf",
+              "label": "Feuille"
+            },
+            {
+              "value": "refresh",
+              "label": "Répéter"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titre",
+          "default": "Remplissez le formulaire"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Texte",
+          "default": "Nom, téléphone et ville : 30 secondes suffisent."
+        },
+        {
+          "type": "text",
+          "id": "only",
+          "label": "Afficher seulement pour",
+          "info": "Mot présent dans le lien du produit (ex. barbe). Vide = tous les produits."
+        }
+      ]
+    }
   ],
-  "presets": [{ "name": "Étapes de commande", "blocks": [
-    { "type": "step" },
-    { "type": "step", "settings": { "icon": "phone", "title": "On vous appelle", "text": "Notre équipe confirme votre commande par téléphone sous 24h." } },
-    { "type": "step", "settings": { "icon": "truck", "title": "Livraison rapide", "text": "Votre colis arrive chez vous ou au point de retrait le plus proche en 24 à 72h." } },
-    { "type": "step", "settings": { "icon": "cash", "title": "Payez à la réception", "text": "Vérifiez votre colis, puis payez en espèces au livreur." } }
-  ]}]
+  "presets": [
+    {
+      "name": "Étapes de commande",
+      "blocks": [
+        {
+          "type": "step"
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "phone",
+            "title": "On vous appelle",
+            "text": "Notre équipe confirme votre commande par téléphone sous 24h."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison rapide",
+            "text": "Votre colis arrive chez vous ou au point de retrait le plus proche en 24 à 72h."
+          }
+        },
+        {
+          "type": "step",
+          "settings": {
+            "icon": "cash",
+            "title": "Payez à la réception",
+            "text": "Vérifiez votre colis, puis payez en espèces au livreur."
+          }
+        }
+      ]
+    }
+  ]
 }
 {% endschema %}

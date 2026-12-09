@@ -1,3 +1,4 @@
+{%- if section.settings.only == blank or product.handle contains section.settings.only -%}
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner split{% if section.settings.image_position == 'right' %} split--reverse{% endif %}">
     <div class="split__media" data-reveal>
@@ -48,6 +49,7 @@
     </div>
   </div>
 </section>
+{%- endif -%}
 
 {% schema %}
 {
@@ -56,38 +58,213 @@
   "class": "section-image-text",
   "max_blocks": 6,
   "settings": [
-    { "type": "image_picker", "id": "image", "label": "Image" },
-    { "type": "select", "id": "fallback_art", "label": "Illustration sans image", "default": "collage", "options": [
-      { "value": "collage", "label": "Plusieurs produits" }, { "value": "mousse", "label": "Crème dépilatoire" },
-      { "value": "strips", "label": "Bandes blanchissantes" }, { "value": "romarin", "label": "Huile de romarin" },
-      { "value": "posture", "label": "Correcteur de posture" },
-      { "value": "barbe", "label": "Kit barbe" }, { "value": "minoxidil", "label": "Minoxidil 5 %" } ] },
-    { "type": "text", "id": "stat_value", "label": "Chiffre flottant (optionnel)" },
-    { "type": "text", "id": "stat_label", "label": "Texte du chiffre" },
-    { "type": "select", "id": "image_position", "label": "Position de l'image", "default": "left", "options": [
-      { "value": "left", "label": "Gauche" }, { "value": "right", "label": "Droite" } ] },
-    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [
-      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "dark", "label": "Sombre" } ] },
-    { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "Pourquoi l'adopter" },
-    { "type": "text", "id": "heading", "label": "Titre", "default": "Une formule pensée pour votre peau" },
-    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Développé avec des experts en dermatologie, notre soin associe l'efficacité des actifs scientifiques à la douceur des plantes.</p>" },
-    { "type": "text", "id": "button_label", "label": "Texte du bouton" },
-    { "type": "url", "id": "button_link", "label": "Lien du bouton" }
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image"
+    },
+    {
+      "type": "select",
+      "id": "fallback_art",
+      "label": "Illustration sans image",
+      "default": "collage",
+      "options": [
+        {
+          "value": "collage",
+          "label": "Plusieurs produits"
+        },
+        {
+          "value": "mousse",
+          "label": "Crème dépilatoire"
+        },
+        {
+          "value": "strips",
+          "label": "Bandes blanchissantes"
+        },
+        {
+          "value": "romarin",
+          "label": "Huile de romarin"
+        },
+        {
+          "value": "posture",
+          "label": "Correcteur de posture"
+        },
+        {
+          "value": "barbe",
+          "label": "Kit barbe"
+        },
+        {
+          "value": "minoxidil",
+          "label": "Minoxidil 5 %"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "stat_value",
+      "label": "Chiffre flottant (optionnel)"
+    },
+    {
+      "type": "text",
+      "id": "stat_label",
+      "label": "Texte du chiffre"
+    },
+    {
+      "type": "select",
+      "id": "image_position",
+      "label": "Position de l'image",
+      "default": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "Gauche"
+        },
+        {
+          "value": "right",
+          "label": "Droite"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Couleurs",
+      "default": "default",
+      "options": [
+        {
+          "value": "default",
+          "label": "Défaut"
+        },
+        {
+          "value": "alt",
+          "label": "Fond secondaire"
+        },
+        {
+          "value": "dark",
+          "label": "Sombre"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Sur-titre",
+      "default": "Pourquoi l'adopter"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Titre",
+      "default": "Une formule pensée pour votre peau"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Texte",
+      "default": "<p>Développé avec des experts en dermatologie, notre soin associe l'efficacité des actifs scientifiques à la douceur des plantes.</p>"
+    },
+    {
+      "type": "text",
+      "id": "button_label",
+      "label": "Texte du bouton"
+    },
+    {
+      "type": "url",
+      "id": "button_link",
+      "label": "Lien du bouton"
+    },
+    {
+      "type": "text",
+      "id": "only",
+      "label": "Afficher seulement pour",
+      "info": "Mot présent dans le lien du produit (ex. barbe). Vide = tous les produits."
+    }
   ],
   "blocks": [
-    { "type": "feature", "name": "Atout", "settings": [
-      { "type": "select", "id": "icon", "label": "Icône", "default": "droplet", "options": [
-        { "value": "droplet", "label": "Goutte" }, { "value": "leaf", "label": "Feuille" }, { "value": "sparkle", "label": "Étincelle" },
-        { "value": "sun", "label": "Soleil" }, { "value": "shield", "label": "Bouclier" }, { "value": "heart", "label": "Cœur" },
-        { "value": "flask", "label": "Flacon" }, { "value": "rabbit", "label": "Lapin" } ] },
-      { "type": "text", "id": "title", "label": "Titre", "default": "Hydratation 24h" },
-      { "type": "text", "id": "text", "label": "Texte", "default": "L'acide hyaluronique repulpe et retient l'eau dans la peau." }
-    ]}
+    {
+      "type": "feature",
+      "name": "Atout",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icône",
+          "default": "droplet",
+          "options": [
+            {
+              "value": "droplet",
+              "label": "Goutte"
+            },
+            {
+              "value": "leaf",
+              "label": "Feuille"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil"
+            },
+            {
+              "value": "shield",
+              "label": "Bouclier"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "flask",
+              "label": "Flacon"
+            },
+            {
+              "value": "rabbit",
+              "label": "Lapin"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titre",
+          "default": "Hydratation 24h"
+        },
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Texte",
+          "default": "L'acide hyaluronique repulpe et retient l'eau dans la peau."
+        }
+      ]
+    }
   ],
-  "presets": [{ "name": "Image avec texte", "blocks": [
-    { "type": "feature" },
-    { "type": "feature", "settings": { "icon": "sparkle", "title": "Teint unifié", "text": "La niacinamide atténue taches et rougeurs." } },
-    { "type": "feature", "settings": { "icon": "leaf", "title": "Actifs naturels", "text": "Aloe vera bio et huiles végétales nourrissantes." } }
-  ]}]
+  "presets": [
+    {
+      "name": "Image avec texte",
+      "blocks": [
+        {
+          "type": "feature"
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Teint unifié",
+            "text": "La niacinamide atténue taches et rougeurs."
+          }
+        },
+        {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Actifs naturels",
+            "text": "Aloe vera bio et huiles végétales nourrissantes."
+          }
+        }
+      ]
+    }
+  ]
 }
 {% endschema %}

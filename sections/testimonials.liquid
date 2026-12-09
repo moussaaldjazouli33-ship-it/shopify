@@ -1,3 +1,12 @@
+{%- liquid
+  assign visible = 0
+  for block in section.blocks
+    if block.settings.only == blank or product.handle contains block.settings.only
+      assign visible = visible | plus: 1
+    endif
+  endfor
+-%}
+{%- if visible > 0 -%}
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner">
     <div class="section__header">
@@ -7,6 +16,7 @@
     </div>
     <div class="testimonials" role="list">
       {%- for block in section.blocks -%}
+        {%- if block.settings.only != blank -%}{%- unless product.handle contains block.settings.only -%}{%- continue -%}{%- endunless -%}{%- endif -%}
         <figure class="review" role="listitem" data-reveal {{ block.shopify_attributes }}>
           {%- if block.settings.image != blank -%}
             <div class="review__photo">{{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 33vw, 80vw' }}</div>
@@ -26,6 +36,7 @@
     </div>
   </div>
 </section>
+{%- endif -%}
 
 {% schema %}
 {
@@ -33,29 +44,140 @@
   "tag": "div",
   "class": "section-testimonials",
   "settings": [
-    { "type": "paragraph", "content": "Publiez uniquement de vrais avis de vos clientes. Pour des avis vérifiés automatiquement, ajoutez une application d'avis (Judge.me, Loox…)." },
-    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "alt", "options": [
-      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" } ] },
-    { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "Elles l'ont adopté" },
-    { "type": "text", "id": "heading", "label": "Titre", "default": "Ce que disent nos clientes" },
-    { "type": "range", "id": "average", "label": "Note moyenne", "min": 1, "max": 5, "step": 0.1, "default": 4.8 },
-    { "type": "text", "id": "summary", "label": "Résumé", "default": "basé sur 1 287 avis" }
+    {
+      "type": "paragraph",
+      "content": "Publiez uniquement de vrais avis de vos clientes. Pour des avis vérifiés automatiquement, ajoutez une application d'avis (Judge.me, Loox…)."
+    },
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Couleurs",
+      "default": "alt",
+      "options": [
+        {
+          "value": "default",
+          "label": "Défaut"
+        },
+        {
+          "value": "alt",
+          "label": "Fond secondaire"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Sur-titre",
+      "default": "Elles l'ont adopté"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Titre",
+      "default": "Ce que disent nos clientes"
+    },
+    {
+      "type": "range",
+      "id": "average",
+      "label": "Note moyenne",
+      "min": 1,
+      "max": 5,
+      "step": 0.1,
+      "default": 4.8
+    },
+    {
+      "type": "text",
+      "id": "summary",
+      "label": "Résumé",
+      "default": "basé sur 1 287 avis"
+    }
   ],
   "blocks": [
-    { "type": "review", "name": "Avis", "settings": [
-      { "type": "image_picker", "id": "image", "label": "Photo (optionnel)" },
-      { "type": "range", "id": "rating", "label": "Note", "min": 1, "max": 5, "step": 1, "default": 5 },
-      { "type": "text", "id": "title", "label": "Titre", "default": "Ma peau n'a jamais été aussi belle" },
-      { "type": "textarea", "id": "quote", "label": "Avis", "default": "Après deux semaines, mon teint est plus lumineux et ma peau beaucoup plus douce. Livraison rapide et j'ai payé à la réception, très pratique !" },
-      { "type": "text", "id": "author", "label": "Prénom", "default": "Amina B." },
-      { "type": "text", "id": "location", "label": "Ville", "default": "N'Djamena" },
-      { "type": "checkbox", "id": "verified", "label": "Achat vérifié", "default": true }
-    ]}
+    {
+      "type": "review",
+      "name": "Avis",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Photo (optionnel)"
+        },
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Note",
+          "min": 1,
+          "max": 5,
+          "step": 1,
+          "default": 5
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Titre",
+          "default": "Ma peau n'a jamais été aussi belle"
+        },
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Avis",
+          "default": "Après deux semaines, mon teint est plus lumineux et ma peau beaucoup plus douce. Livraison rapide et j'ai payé à la réception, très pratique !"
+        },
+        {
+          "type": "text",
+          "id": "author",
+          "label": "Prénom",
+          "default": "Amina B."
+        },
+        {
+          "type": "text",
+          "id": "location",
+          "label": "Ville",
+          "default": "N'Djamena"
+        },
+        {
+          "type": "checkbox",
+          "id": "verified",
+          "label": "Achat vérifié",
+          "default": true
+        },
+        {
+          "type": "text",
+          "id": "only",
+          "label": "Afficher seulement pour",
+          "info": "Mot présent dans le lien du produit (ex. barbe). Vide = tous les produits."
+        }
+      ]
+    }
   ],
-  "presets": [{ "name": "Avis clients", "blocks": [
-    { "type": "review" },
-    { "type": "review", "settings": { "title": "Texture légère, non grasse", "quote": "Il pénètre très vite, aucune sensation collante. Je l'utilise sous mon maquillage tous les matins.", "author": "Zara K.", "location": "Moundou" } },
-    { "type": "review", "settings": { "title": "Service au top", "quote": "On m'a appelée le jour même pour confirmer, colis reçu en 2 jours au point de retrait. Produit conforme, je recommande.", "author": "Achta M.", "location": "Moundou" } }
-  ]}]
+  "presets": [
+    {
+      "name": "Avis clients",
+      "blocks": [
+        {
+          "type": "review"
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Texture légère, non grasse",
+            "quote": "Il pénètre très vite, aucune sensation collante. Je l'utilise sous mon maquillage tous les matins.",
+            "author": "Zara K.",
+            "location": "Moundou"
+          }
+        },
+        {
+          "type": "review",
+          "settings": {
+            "title": "Service au top",
+            "quote": "On m'a appelée le jour même pour confirmer, colis reçu en 2 jours au point de retrait. Produit conforme, je recommande.",
+            "author": "Achta M.",
+            "location": "Moundou"
+          }
+        }
+      ]
+    }
+  ],
+  "max_blocks": 50
 }
 {% endschema %}

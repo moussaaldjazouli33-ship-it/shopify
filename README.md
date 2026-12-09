@@ -27,7 +27,7 @@ Thème Shopify Online Store 2.0 en français, design « Glow » : dégradés ros
 | Minoxidil 5 % Kirkland | 35 000 / 8 000 FCFA | 50 000 / 10 000 FCFA | Kit 6 mois / 1 mois |
 
 Ensuite, sur chaque produit :
-- **Modèle de thème** (colonne de droite) : choisissez `creme-depilatoire`, `bandes-blanchiment`, `huile-romarin`, `correcteur-posture`, `kit-barbe` ou `minoxidil`. Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
+- **Modèle de thème** : rien à faire. Le modèle par défaut affiche automatiquement les bons textes (mode d'emploi, précautions, FAQ, avis) selon le lien du produit : il doit contenir `epilat`, `blanchiment`, `romarin`, `posture`, `barbe` ou `minoxidil`, ce qui est le cas après l'import du CSV. Les modèles séparés (`bandes-blanchiment`, etc.) restent disponibles si vous préférez.
 - **Photos** : ajoutez-les au produit. Celles de `photos-produits.zip` sont prêtes à l'emploi. Tant qu'un produit n'a pas de photo, le thème affiche vos photos intégrées (crème, bandes, posture, barbe, minoxidil) ou une illustration (romarin). Les photos ajoutées sur le produit sont aussi celles qui apparaissent au panier, au paiement et sur Google.
 
 > **Minoxidil :** c'est un médicament (traitement de la chute de cheveux). Avant de le vendre, vérifiez auprès des autorités sanitaires du Tchad s'il faut une autorisation. La fiche produit indique les précautions d'emploi (hommes adultes uniquement, effets à surveiller) : gardez-les.

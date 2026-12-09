@@ -3,6 +3,13 @@
     "main": {
       "type": "main-product",
       "blocks": {
+        "epilat_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Best-seller · Épilation sans douleur",
+            "only": "epilat"
+          }
+        },
         "title_1": {
           "type": "title",
           "settings": {}
@@ -10,6 +17,13 @@
         "price_2": {
           "type": "price",
           "settings": {}
+        },
+        "epilat_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Épilation rapide, sans douleur ni rasoir\nAgit en 3 à 5 minutes seulement\nPeau lisse et douce, sans irritation de rasoir\nFormule enrichie en actifs soin de la peau\nJambes, bras et aisselles · tube de 100 g",
+            "only": "epilat"
+          }
         },
         "variant_picker_4": {
           "type": "variant_picker",
@@ -33,6 +47,18 @@
           "type": "cod_badges",
           "settings": {}
         },
+        "epilat_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "leaf",
+            "text_1": "Soin de la peau",
+            "icon_2": "clock",
+            "text_2": "3 à 5 min",
+            "icon_3": "heart",
+            "text_3": "Sans douleur",
+            "only": "epilat"
+          }
+        },
         "collapsible_10": {
           "type": "collapsible",
           "settings": {
@@ -43,6 +69,24 @@
             "open": true
           }
         },
+        "epilat_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Appliquez une couche épaisse et uniforme de crème sur une peau propre et sèche, sans frotter.</li><li>Laissez agir 3 à 5 minutes. Si les poils ne partent pas encore facilement, attendez un peu plus, sans jamais dépasser 10 minutes.</li><li>Retirez la crème avec une spatule ou un gant humide, à rebrousse-poil, puis rincez abondamment à l'eau tiède.</li></ol>",
+            "only": "epilat"
+          }
+        },
+        "epilat_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Faites un test sur une petite zone 24h avant la première utilisation.</li><li>Ne pas utiliser sur le visage, les zones intimes, une peau irritée, blessée ou récemment rasée.</li><li>Évitez le soleil, le parfum et le déodorant dans les 24h suivant l'application.</li><li>Tenir hors de portée des enfants. Usage externe uniquement.</li></ul>",
+            "only": "epilat"
+          }
+        },
         "collapsible_13": {
           "type": "collapsible",
           "settings": {
@@ -50,17 +94,267 @@
             "heading": "Livraison & paiement",
             "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
           }
+        },
+        "blanchiment_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Tendance · Sourire plus blanc à la maison",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Atténue les taches de café, thé et cigarette\n30 minutes par jour, à la maison\nAdhère bien, ne glisse pas\nBandes haut et bas, discrètes\nFormule douce pour l'émail",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "sparkle",
+            "text_1": "Sourire éclatant",
+            "icon_2": "clock",
+            "text_2": "30 min / jour",
+            "icon_3": "shield",
+            "text_3": "Douce pour l'émail",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Brossez-vous les dents, puis séchez-les légèrement avec un mouchoir.</li><li>Appliquez la bande du haut et celle du bas côté gel contre les dents, et pressez pour bien les faire adhérer.</li><li>Laissez poser 30 minutes, retirez les bandes et rincez-vous la bouche.</li><li>Une application par jour pendant toute la cure.</li></ol>",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Réservé aux adultes. Déconseillé aux femmes enceintes ou allaitantes.</li><li>Ne pas utiliser en cas de caries, de gencives irritées ou d'appareil dentaire.</li><li>N'agit pas sur les couronnes, facettes et plombages.</li><li>En cas de sensibilité dentaire, espacez les applications ou arrêtez la cure.</li><li>Ne pas avaler. Tenir hors de portée des enfants.</li></ul>",
+            "only": "blanchiment"
+          }
+        },
+        "romarin_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Naturel · Le secret des cheveux longs",
+            "only": "romarin"
+          }
+        },
+        "romarin_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Fortifie les cheveux et réduit la casse\nStimule le cuir chevelu par le massage\nCheveux plus brillants et plus doux\nIngrédients d'origine naturelle\nCompte-gouttes précis, sans gaspillage",
+            "only": "romarin"
+          }
+        },
+        "romarin_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "leaf",
+            "text_1": "Origine naturelle",
+            "icon_2": "droplet",
+            "text_2": "Compte-gouttes",
+            "icon_3": "heart",
+            "text_3": "Tous types de cheveux",
+            "only": "romarin"
+          }
+        },
+        "romarin_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Appliquez quelques gouttes directement sur le cuir chevelu, raie par raie.</li><li>Massez du bout des doigts pendant 2 à 3 minutes.</li><li>Laissez poser au moins 1 heure, ou toute la nuit, puis faites votre shampoing.</li><li>Utilisez 2 à 3 fois par semaine. Les effets apparaissent avec une utilisation régulière sur plusieurs semaines.</li></ol>",
+            "only": "romarin"
+          }
+        },
+        "romarin_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Usage externe uniquement. Évitez le contact avec les yeux.</li><li>Faites un test dans le pli du coude 24h avant la première utilisation.</li><li>Femmes enceintes ou allaitantes : demandez l'avis d'un professionnel de santé.</li><li>En cas de chute de cheveux importante ou soudaine, consultez un médecin.</li></ul>",
+            "only": "romarin"
+          }
+        },
+        "posture_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Bien-être · Fini le dos voûté",
+            "only": "posture"
+          }
+        },
+        "posture_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Ramène les épaules en arrière\nAide à garder le dos droit au quotidien\nDiscret sous les vêtements\nRespirant, léger et rembourré\nSangles réglables, homme et femme",
+            "only": "posture"
+          }
+        },
+        "posture_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "heart",
+            "text_1": "Homme & femme",
+            "icon_2": "refresh",
+            "text_2": "Réglable",
+            "icon_3": "shield",
+            "text_3": "Discret",
+            "only": "posture"
+          }
+        },
+        "posture_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Enfilez le correcteur comme un sac à dos, la partie centrale entre les omoplates.</li><li>Ajustez les sangles pour que les épaules soient légèrement tirées en arrière, sans gêne ni douleur.</li><li>Portez-le 20 à 30 minutes par jour au début, puis augmentez progressivement jusqu'à 2 heures.</li></ol>",
+            "only": "posture"
+          }
+        },
+        "posture_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Ne serrez pas trop : vous devez pouvoir respirer et bouger librement.</li><li>Ne le portez pas pour dormir.</li><li>Ce produit ne remplace pas un avis médical. En cas de douleurs persistantes, de scoliose ou de blessure, consultez un médecin.</li></ul>",
+            "only": "posture"
+          }
+        },
+        "barbe_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Homme · Pour une barbe plus fournie",
+            "only": "barbe"
+          }
+        },
+        "barbe_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Nourrit la barbe et la peau en dessous\nBarbe plus douce, plus brillante\nAspect plus dense et plus soigné\nDermaroller inclus pour masser la peau\nSérum 30 ml avec compte-gouttes",
+            "only": "barbe"
+          }
+        },
+        "barbe_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "heart",
+            "text_1": "Spécial homme",
+            "icon_2": "droplet",
+            "text_2": "Sérum 30 ml",
+            "icon_3": "check-circle",
+            "text_3": "Dermaroller inclus",
+            "only": "barbe"
+          }
+        },
+        "barbe_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Lavez et séchez la barbe et la peau du visage.</li><li>Dermaroller (1 à 2 fois par semaine maximum) : roulez doucement sur les zones clairsemées, sans appuyer, dans plusieurs directions. Désinfectez-le à l'alcool avant et après chaque utilisation.</li><li>Sérum (chaque jour) : appliquez 4 à 6 gouttes et massez jusqu'à la racine des poils. Évitez d'appliquer le sérum juste après le dermaroller si la peau est irritée.</li><li>Utilisez régulièrement pendant plusieurs semaines pour voir la différence.</li></ol>",
+            "only": "barbe"
+          }
+        },
+        "barbe_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Faites un test sur une petite zone 24h avant la première utilisation.</li><li>N'utilisez pas le dermaroller sur une peau irritée, blessée, avec des boutons ou de l'acné.</li><li>Le dermaroller est personnel : ne le prêtez pas. Remplacez-le s'il est abîmé.</li><li>Évitez le contact avec les yeux. Usage externe uniquement.</li></ul>",
+            "only": "barbe"
+          }
+        },
+        "minoxidil_badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Homme · Chute de cheveux héréditaire",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Minoxidil 5 %, l'actif de référence pour l'homme\nAide à faire repousser les cheveux sur le sommet du crâne\nCure complète de 6 mois (6 flacons de 60 ml)\nPipette doseuse 1 ml et dermaroller inclus\nRésultats visibles en général après 2 à 4 mois",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "flask",
+            "text_1": "Minoxidil 5 %",
+            "icon_2": "clock",
+            "text_2": "Cure 6 mois",
+            "icon_3": "check-circle",
+            "text_3": "Kit complet",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Sur cheveux et cuir chevelu secs, remplissez la pipette jusqu'au trait de 1 ml.</li><li>Appliquez 1 ml sur les zones dégarnies, 2 fois par jour (matin et soir), et étalez du bout des doigts.</li><li>Lavez-vous les mains après l'application. Attendez 2 à 4 heures avant de mouiller les cheveux ou de dormir.</li><li>Dermaroller : 1 fois par semaine maximum, sur un cuir chevelu propre. N'appliquez pas le Minoxidil dans les 24h qui suivent l'utilisation du dermaroller.</li><li>Ne dépassez pas 2 ml par jour : en mettre plus n'accélère pas les résultats.</li></ol>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li><strong>Réservé aux hommes adultes.</strong> Ne pas utiliser chez la femme (la concentration à 5 % est destinée aux hommes), ni chez les moins de 18 ans.</li><li>Ne convient pas si votre chute de cheveux est soudaine, en plaques, sans antécédent familial, ou si le cuir chevelu est rouge, irrité ou douloureux.</li><li>Arrêtez et consultez un médecin en cas de douleurs dans la poitrine, de battements de cœur rapides, de vertiges ou d'évanouissement, de gonflement des mains ou des pieds, ou de prise de poids soudaine.</li><li>Une chute de cheveux temporaire est possible pendant les premières semaines : c'est normal, continuez le traitement.</li><li>Si vous avez un problème de cœur ou de tension, demandez l'avis d'un médecin avant utilisation.</li><li>Produit inflammable (contient de l'alcool). Évitez les yeux. Tenir hors de portée des enfants et des animaux.</li></ul>",
+            "only": "minoxidil"
+          }
         }
       },
       "block_order": [
+        "epilat_badge_0",
+        "blanchiment_badge_0",
+        "romarin_badge_0",
+        "posture_badge_0",
+        "barbe_badge_0",
+        "minoxidil_badge_0",
         "title_1",
         "price_2",
+        "epilat_benefits_3",
+        "blanchiment_benefits_3",
+        "romarin_benefits_3",
+        "posture_benefits_3",
+        "barbe_benefits_3",
+        "minoxidil_benefits_3",
         "variant_picker_4",
         "stock_5",
         "cod_form_6",
         "whatsapp_7",
         "cod_badges_8",
+        "epilat_trust_9",
+        "blanchiment_trust_9",
+        "romarin_trust_9",
+        "posture_trust_9",
+        "barbe_trust_9",
+        "minoxidil_trust_9",
         "collapsible_10",
+        "epilat_collapsible_11",
+        "blanchiment_collapsible_11",
+        "romarin_collapsible_11",
+        "posture_collapsible_11",
+        "barbe_collapsible_11",
+        "minoxidil_collapsible_11",
+        "epilat_collapsible_12",
+        "blanchiment_collapsible_12",
+        "romarin_collapsible_12",
+        "posture_collapsible_12",
+        "barbe_collapsible_12",
+        "minoxidil_collapsible_12",
         "collapsible_13"
       ],
       "settings": {
@@ -112,7 +406,448 @@
         "item_3"
       ],
       "settings": {
+        "color_scheme": "default"
+      }
+    },
+    "how": {
+      "type": "cod-steps",
+      "blocks": {
+        "epilat_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "Appliquez",
+            "text": "Une couche épaisse de crème sur la zone à épiler, sans frotter.",
+            "only": "epilat"
+          }
+        },
+        "epilat_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Patientez",
+            "text": "3 à 5 minutes, le temps que la formule agisse.",
+            "only": "epilat"
+          }
+        },
+        "epilat_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Retirez & rincez",
+            "text": "Avec une spatule, puis à l'eau tiède : la peau est lisse.",
+            "only": "epilat"
+          }
+        },
+        "blanchiment_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Brossez",
+            "text": "Brossez et séchez légèrement vos dents.",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "check-circle",
+            "title": "Appliquez",
+            "text": "Collez une bande en haut, une en bas, et pressez.",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "30 minutes",
+            "text": "Retirez, rincez : c'est tout pour aujourd'hui.",
+            "only": "blanchiment"
+          }
+        },
+        "romarin_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "Quelques gouttes",
+            "text": "Directement sur le cuir chevelu, raie par raie.",
+            "only": "romarin"
+          }
+        },
+        "romarin_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "title": "Massez",
+            "text": "2 à 3 minutes pour stimuler le cuir chevelu.",
+            "only": "romarin"
+          }
+        },
+        "romarin_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Laissez agir",
+            "text": "1 heure ou toute la nuit, puis shampoing.",
+            "only": "romarin"
+          }
+        },
+        "posture_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "check-circle",
+            "title": "Enfilez",
+            "text": "Comme un sac à dos, centré entre les omoplates.",
+            "only": "posture"
+          }
+        },
+        "posture_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Ajustez",
+            "text": "Épaules légèrement en arrière, sans serrer.",
+            "only": "posture"
+          }
+        },
+        "posture_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "Progressivement",
+            "text": "20 à 30 min par jour au début, puis plus longtemps.",
+            "only": "posture"
+          }
+        },
+        "barbe_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "Nettoyez",
+            "text": "Barbe et peau propres et sèches.",
+            "only": "barbe"
+          }
+        },
+        "barbe_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Roulez",
+            "text": "Dermaroller 1 à 2 fois par semaine, sans appuyer.",
+            "only": "barbe"
+          }
+        },
+        "barbe_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "title": "Massez le sérum",
+            "text": "Quelques gouttes chaque jour, jusqu'à la racine.",
+            "only": "barbe"
+          }
+        },
+        "minoxidil_step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "1 ml",
+            "text": "Avec la pipette, sur les zones dégarnies, cuir chevelu sec.",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "2 fois par jour",
+            "text": "Matin et soir, chaque jour, sans interruption.",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Patience",
+            "text": "Premiers résultats en général après 2 à 4 mois.",
+            "only": "minoxidil"
+          }
+        }
+      },
+      "block_order": [
+        "epilat_step_0",
+        "epilat_step_1",
+        "epilat_step_2",
+        "blanchiment_step_0",
+        "blanchiment_step_1",
+        "blanchiment_step_2",
+        "romarin_step_0",
+        "romarin_step_1",
+        "romarin_step_2",
+        "posture_step_0",
+        "posture_step_1",
+        "posture_step_2",
+        "barbe_step_0",
+        "barbe_step_1",
+        "barbe_step_2",
+        "minoxidil_step_0",
+        "minoxidil_step_1",
+        "minoxidil_step_2"
+      ],
+      "settings": {
+        "eyebrow": "Simple et rapide",
+        "heading": "Comment [l'utiliser] ?",
+        "button_label": "",
         "color_scheme": "alt"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "epilat_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Très efficace",
+            "quote": "Mes jambes sont toutes douces et sans douleur. Je ne reviens plus au rasoir.",
+            "author": "Fatimé",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "epilat"
+          }
+        },
+        "epilat_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Pratique et rapide",
+            "quote": "5 minutes sous la douche et c'est fini. Colis reçu en 3 jours, payé au livreur.",
+            "author": "Achta",
+            "location": "Abéché",
+            "verified": true,
+            "only": "epilat"
+          }
+        },
+        "epilat_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Bon produit",
+            "quote": "Aucune irritation sur mes aisselles alors que j'ai la peau sensible.",
+            "author": "Hawa",
+            "location": "Sarh",
+            "verified": true,
+            "only": "epilat"
+          }
+        },
+        "blanchiment_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Résultat visible",
+            "quote": "Mes dents sont plus blanches, je fume et ça a vraiment aidé. Je reprends la cure de 14 jours.",
+            "author": "Mahamat",
+            "location": "Moundou",
+            "verified": true,
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Facile à utiliser",
+            "quote": "Les bandes collent bien, je les mets le soir devant la télé.",
+            "author": "Zénaba",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Satisfaite",
+            "quote": "Livraison rapide au point de retrait, on m'a appelée pour confirmer. Produit conforme.",
+            "author": "Khadidja",
+            "location": "Sarh",
+            "verified": true,
+            "only": "blanchiment"
+          }
+        },
+        "romarin_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Mes cheveux cassent moins",
+            "quote": "Après un mois, moins de cheveux dans la brosse et ils sont plus brillants.",
+            "author": "Halimé",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "romarin"
+          }
+        },
+        "romarin_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Odeur agréable",
+            "quote": "Je l'applique le soir avant de dormir, l'odeur est fraîche grâce au romarin.",
+            "author": "Mariam",
+            "location": "Moundou",
+            "verified": true,
+            "only": "romarin"
+          }
+        },
+        "romarin_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je recommande",
+            "quote": "Commande confirmée par téléphone, livrée à domicile en 4 jours.",
+            "author": "Ruth",
+            "location": "Doba",
+            "verified": true,
+            "only": "romarin"
+          }
+        },
+        "posture_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je me tiens plus droit",
+            "quote": "Je travaille sur ordinateur toute la journée, ça m'aide à garder les épaules en arrière.",
+            "author": "Abakar",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "posture"
+          }
+        },
+        "posture_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Confortable",
+            "quote": "Bien rembourré, je le porte sous ma chemise et personne ne le voit.",
+            "author": "Djimet",
+            "location": "Moundou",
+            "verified": true,
+            "only": "posture"
+          }
+        },
+        "posture_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Bon rapport qualité-prix",
+            "quote": "Reçu en 3 jours, payé à la livraison. Taille L-XL parfaite.",
+            "author": "Esther",
+            "location": "Mongo",
+            "verified": true,
+            "only": "posture"
+          }
+        },
+        "barbe_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Barbe plus douce",
+            "quote": "Ma barbe ne gratte plus et elle est plus brillante. J'utilise le rouleau une fois par semaine.",
+            "author": "Abakar",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "barbe"
+          }
+        },
+        "barbe_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Kit complet",
+            "quote": "Sérum et rouleau dans le même colis, livré en 2 jours. Payé à la livraison.",
+            "author": "Djimet",
+            "location": "Moundou",
+            "verified": true,
+            "only": "barbe"
+          }
+        },
+        "barbe_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je recommande",
+            "quote": "Bon produit, l'odeur est agréable et ça pénètre bien.",
+            "author": "Mahamat",
+            "location": "Abéché",
+            "verified": true,
+            "only": "barbe"
+          }
+        },
+        "minoxidil_review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Kit complet",
+            "quote": "Tout est dans le colis : 6 flacons, la pipette et le rouleau. Livré à N'Djamena en 48h.",
+            "author": "Abdelkerim",
+            "location": "N'Djamena",
+            "verified": true,
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je suis le traitement",
+            "quote": "Je l'utilise matin et soir depuis 3 mois, je commence à voir du duvet sur le sommet.",
+            "author": "Moussa",
+            "location": "Sarh",
+            "verified": true,
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Service sérieux",
+            "quote": "On m'a appelé pour confirmer et bien expliquer comment l'utiliser.",
+            "author": "Idriss",
+            "location": "Moundou",
+            "verified": true,
+            "only": "minoxidil"
+          }
+        }
+      },
+      "block_order": [
+        "epilat_review_0",
+        "epilat_review_1",
+        "epilat_review_2",
+        "blanchiment_review_0",
+        "blanchiment_review_1",
+        "blanchiment_review_2",
+        "romarin_review_0",
+        "romarin_review_1",
+        "romarin_review_2",
+        "posture_review_0",
+        "posture_review_1",
+        "posture_review_2",
+        "barbe_review_0",
+        "barbe_review_1",
+        "barbe_review_2",
+        "minoxidil_review_0",
+        "minoxidil_review_1",
+        "minoxidil_review_2"
+      ],
+      "settings": {
+        "eyebrow": "Avis clients",
+        "heading": "Ils l'ont [adopté]",
+        "average": 4.8,
+        "summary": "avis de nos clients",
+        "color_scheme": "default"
       }
     },
     "order": {
@@ -153,7 +888,7 @@
       },
       "settings": {
         "eyebrow": "Paiement à la livraison",
-        "heading": "Comment commander ?",
+        "heading": "Commander en [4 étapes]",
         "button_label": "Je commande maintenant",
         "button_link": "#commander",
         "color_scheme": "dark"
@@ -168,59 +903,625 @@
     "faq": {
       "type": "faq",
       "blocks": {
-        "question_0": {
+        "epilat_question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce que ça fait mal ?",
+            "answer": "<p>Non. La crème agit sur le poil sans arrachage : l'épilation est indolore.</p>",
+            "only": "epilat"
+          }
+        },
+        "epilat_question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Combien de temps dure le résultat ?",
+            "answer": "<p>Plus longtemps qu'un rasage, en général une à deux semaines selon la pilosité de chacun. Les poils repoussent plus doux qu'après un rasoir.</p>",
+            "only": "epilat"
+          }
+        },
+        "epilat_question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Puis-je l'utiliser sur le visage ou le maillot ?",
+            "answer": "<p>Non. Elle est conçue pour les jambes, les bras et les aisselles uniquement.</p>",
+            "only": "epilat"
+          }
+        },
+        "epilat_question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Combien d'utilisations dans un tube ?",
+            "answer": "<p>Un tube de 100 g permet plusieurs applications, selon la surface à épiler (par exemple les deux jambes ou les aisselles).</p>",
+            "only": "epilat"
+          }
+        },
+        "epilat_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "J'ai la peau sensible, est-ce adapté ?",
+            "answer": "<p>Faites toujours un test sur une petite zone 24h avant. S'il n'y a ni rougeur ni picotement, vous pouvez l'utiliser normalement.</p>",
+            "only": "epilat"
+          }
+        },
+        "epilat_question_5": {
           "type": "question",
           "settings": {
             "question": "Comment se passe le paiement ?",
-            "answer": "<p>Vous payez en espèces directement au livreur, à la réception de votre colis. Aucun paiement en ligne n'est demandé.</p>"
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis. Aucun paiement en ligne.</p>",
+            "only": "epilat"
           }
         },
-        "question_1": {
+        "blanchiment_question_0": {
           "type": "question",
           "settings": {
-            "question": "Quels sont les délais de livraison ?",
-            "answer": "<p>Nous livrons partout au Tchad : en 24 à 48h à N'Djamena et en 3 à 7 jours dans les provinces, à domicile ou en point de retrait.</p>"
+            "question": "Quand vais-je voir un résultat ?",
+            "answer": "<p>L'effet est progressif. Beaucoup de personnes voient une différence après quelques jours. Le résultat dépend de la teinte de départ et de la régularité.</p>",
+            "only": "blanchiment"
           }
         },
-        "question_2": {
+        "blanchiment_question_1": {
           "type": "question",
           "settings": {
-            "question": "Combien coûte la livraison ?",
-            "answer": "<p>Les frais dépendent de votre ville et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
+            "question": "Est-ce que ça abîme les dents ?",
+            "answer": "<p>Utilisées comme indiqué (30 minutes, une fois par jour), les bandes sont conçues pour un usage à domicile. En cas de sensibilité, espacez les applications.</p>",
+            "only": "blanchiment"
           }
         },
-        "question_3": {
+        "blanchiment_question_2": {
           "type": "question",
           "settings": {
-            "question": "Puis-je vérifier le colis avant de payer ?",
-            "answer": "<p>Oui, vous pouvez vérifier l'état du colis à la réception avant de régler le livreur.</p>"
+            "question": "Quelle cure choisir ?",
+            "answer": "<p>La cure de 7 jours convient pour un coup d'éclat. Pour des dents plus teintées (café, cigarette), choisissez la cure de 14 jours.</p>",
+            "only": "blanchiment"
           }
         },
-        "question_4": {
+        "blanchiment_question_3": {
           "type": "question",
           "settings": {
-            "question": "Comment confirmer ma commande ?",
-            "answer": "<p>Après votre commande, notre équipe vous appelle pour confirmer l'adresse et le produit. Gardez votre téléphone à portée de main.</p>"
+            "question": "Puis-je manger avec les bandes ?",
+            "answer": "<p>Non. Retirez-les avant de manger ou de boire autre chose que de l'eau.</p>",
+            "only": "blanchiment"
+          }
+        },
+        "blanchiment_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>",
+            "only": "blanchiment"
+          }
+        },
+        "romarin_question_0": {
+          "type": "question",
+          "settings": {
+            "question": "En combien de temps vais-je voir des résultats ?",
+            "answer": "<p>La brillance et la douceur se voient rapidement. Pour la force et la densité, comptez plusieurs semaines d'utilisation régulière (2 à 3 fois par semaine).</p>",
+            "only": "romarin"
+          }
+        },
+        "romarin_question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Convient-elle à tous les types de cheveux ?",
+            "answer": "<p>Oui : cheveux lisses, bouclés, frisés, colorés. Sur les cheveux gras, appliquez-la uniquement sur le cuir chevelu, avant le shampoing.</p>",
+            "only": "romarin"
+          }
+        },
+        "romarin_question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Les hommes peuvent-ils l'utiliser ?",
+            "answer": "<p>Oui, elle convient aussi bien aux hommes qu'aux femmes, y compris sur la barbe.</p>",
+            "only": "romarin"
+          }
+        },
+        "romarin_question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Combien de temps dure un flacon ?",
+            "answer": "<p>À raison de 2 à 3 applications par semaine, un flacon dure environ un mois.</p>",
+            "only": "romarin"
+          }
+        },
+        "romarin_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>",
+            "only": "romarin"
+          }
+        },
+        "posture_question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Quelle taille choisir ?",
+            "answer": "<p>S-M pour un tour de poitrine d'environ 70 à 95 cm, L-XL pour environ 95 à 120 cm. Les sangles sont réglables dans chaque taille. En cas de doute, contactez-nous.</p>",
+            "only": "posture"
+          }
+        },
+        "posture_question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Combien de temps le porter par jour ?",
+            "answer": "<p>Commencez par 20 à 30 minutes, puis augmentez progressivement jusqu'à 2 heures par jour.</p>",
+            "only": "posture"
+          }
+        },
+        "posture_question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce visible sous les vêtements ?",
+            "answer": "<p>Il est fin et se porte discrètement sous un t-shirt, une chemise ou un pull.</p>",
+            "only": "posture"
+          }
+        },
+        "posture_question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Est-ce que ça soigne le mal de dos ?",
+            "answer": "<p>C'est un accessoire de bien-être qui aide à adopter une meilleure posture. Il ne remplace pas un traitement : en cas de douleurs, consultez un médecin.</p>",
+            "only": "posture"
+          }
+        },
+        "posture_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>",
+            "only": "posture"
+          }
+        },
+        "barbe_question_0": {
+          "type": "question",
+          "settings": {
+            "question": "En combien de temps vais-je voir un résultat ?",
+            "answer": "<p>La barbe est plus douce dès les premiers jours. Pour l'aspect plus fourni, comptez plusieurs semaines d'utilisation régulière. Les résultats varient d'une personne à l'autre.</p>",
+            "only": "barbe"
+          }
+        },
+        "barbe_question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Le dermaroller fait-il mal ?",
+            "answer": "<p>Non, utilisé doucement et sans appuyer, il donne une simple sensation de picotement.</p>",
+            "only": "barbe"
+          }
+        },
+        "barbe_question_2": {
+          "type": "question",
+          "settings": {
+            "question": "À quelle fréquence utiliser le dermaroller ?",
+            "answer": "<p>Une à deux fois par semaine maximum. Le sérum, lui, s'utilise tous les jours.</p>",
+            "only": "barbe"
+          }
+        },
+        "barbe_question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Convient-il aux peaux sensibles ?",
+            "answer": "<p>Faites un test 24h avant. En cas de rougeur ou d'irritation, espacez ou arrêtez l'utilisation.</p>",
+            "only": "barbe"
+          }
+        },
+        "barbe_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>",
+            "only": "barbe"
+          }
+        },
+        "minoxidil_question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Pour qui est ce produit ?",
+            "answer": "<p>Pour les hommes adultes qui perdent leurs cheveux progressivement sur le sommet du crâne, avec souvent des antécédents dans la famille (chute héréditaire).</p>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Quand verrai-je des résultats ?",
+            "answer": "<p>Il faut en général 2 à 4 mois d'utilisation deux fois par jour. Les résultats varient selon les personnes. Si rien ne change après 4 mois, arrêtez et demandez conseil à un médecin.</p>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Mes cheveux tombent plus au début, est-ce normal ?",
+            "answer": "<p>Oui, une chute temporaire peut se produire les premières semaines : les cheveux affaiblis laissent la place à de nouveaux. Continuez le traitement.</p>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Que se passe-t-il si j'arrête ?",
+            "answer": "<p>Les cheveux qui ont repoussé grâce au traitement peuvent retomber dans les mois qui suivent l'arrêt. Il faut continuer pour garder les résultats.</p>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Les femmes peuvent-elles l'utiliser ?",
+            "answer": "<p>Non, pas cette concentration à 5 %. Elle est destinée aux hommes.</p>",
+            "only": "minoxidil"
+          }
+        },
+        "minoxidil_question_5": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>",
+            "only": "minoxidil"
           }
         }
       },
       "block_order": [
-        "question_0",
-        "question_1",
-        "question_2",
-        "question_3",
-        "question_4"
+        "epilat_question_0",
+        "epilat_question_1",
+        "epilat_question_2",
+        "epilat_question_3",
+        "epilat_question_4",
+        "epilat_question_5",
+        "blanchiment_question_0",
+        "blanchiment_question_1",
+        "blanchiment_question_2",
+        "blanchiment_question_3",
+        "blanchiment_question_4",
+        "romarin_question_0",
+        "romarin_question_1",
+        "romarin_question_2",
+        "romarin_question_3",
+        "romarin_question_4",
+        "posture_question_0",
+        "posture_question_1",
+        "posture_question_2",
+        "posture_question_3",
+        "posture_question_4",
+        "barbe_question_0",
+        "barbe_question_1",
+        "barbe_question_2",
+        "barbe_question_3",
+        "barbe_question_4",
+        "minoxidil_question_0",
+        "minoxidil_question_1",
+        "minoxidil_question_2",
+        "minoxidil_question_3",
+        "minoxidil_question_4",
+        "minoxidil_question_5"
       ],
       "settings": {
         "eyebrow": "Vos questions",
-        "heading": "Questions fréquentes",
-        "color_scheme": "alt"
+        "heading": "Questions [fréquentes]",
+        "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
+      }
+    },
+    "why_epilat": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Zéro douleur",
+            "text": "Contrairement à la cire et à l'épilateur électrique."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Zéro coupure",
+            "text": "Pas de lame, pas de risque de vous couper."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "Douce pour la peau",
+            "text": "Formule avec des actifs soin de la peau."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Pourquoi elle va remplacer [votre rasoir]",
+        "text": "<p>Le rasoir coupe le poil à la surface : il repousse vite et pique. La crème dépilatoire agit plus près de la racine, pour une peau douce plus longtemps, sans coupure ni bouton de rasage.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "mousse",
+        "only": "epilat"
+      }
+    },
+    "why_blanchiment": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Effet progressif",
+            "text": "Votre sourire s'éclaircit jour après jour."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "clock",
+            "title": "Seulement 30 min",
+            "text": "Pendant que vous faites autre chose."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Plus de confiance",
+            "text": "Souriez sur toutes vos photos."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Un sourire plus blanc, [sans dentiste]",
+        "text": "<p>Le café, le thé et la cigarette ternissent l'émail jour après jour. Les bandes déposent un gel blanchissant directement au contact des dents, pour un sourire plus lumineux au fil de la cure.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "strips",
+        "only": "blanchiment"
+      }
+    },
+    "why_romarin": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "leaf",
+            "title": "100 % rituel naturel",
+            "text": "Un soin simple, sans produits agressifs."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Régularité = résultats",
+            "text": "2 à 3 fois par semaine, pendant plusieurs semaines."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Brillance",
+            "text": "Des cheveux plus doux et lumineux."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Le rituel naturel pour des cheveux [plus forts]",
+        "text": "<p>Le romarin est utilisé depuis toujours pour prendre soin des cheveux. Associé à un massage régulier du cuir chevelu, il aide à garder des cheveux plus forts, plus brillants et moins cassants.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "romarin",
+        "only": "romarin"
+      }
+    },
+    "why_posture": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "heart",
+            "title": "Plus de confiance",
+            "text": "Une silhouette droite et des épaules ouvertes."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "shield",
+            "title": "Discret",
+            "text": "Invisible sous vos vêtements."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Confortable",
+            "text": "Léger, respirant et entièrement réglable."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Votre rappel de posture [au quotidien]",
+        "text": "<p>Téléphone, ordinateur, voiture : nous passons la journée penchés en avant. Le correcteur maintient doucement vos épaules en arrière et habitue votre corps à se tenir droit.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "posture",
+        "only": "posture"
+      }
+    },
+    "why_barbe": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Effet soigné",
+            "text": "Une barbe plus brillante et disciplinée."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Nourrit",
+            "text": "Fini les poils secs qui grattent."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Routine simple",
+            "text": "Quelques minutes par jour."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Le duo pour une barbe [bien entretenue]",
+        "text": "<p>Une barbe soignée commence par la peau en dessous. Le dermaroller la stimule doucement, le sérum nourrit les poils : votre barbe paraît plus dense, plus douce et plus nette.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "barbe",
+        "only": "barbe"
+      }
+    },
+    "why_minoxidil": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "flask",
+            "title": "Actif de référence",
+            "text": "Minoxidil 5 %, formule homme."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "clock",
+            "title": "6 mois de traitement",
+            "text": "6 flacons de 60 ml, 1 par mois."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "check-circle",
+            "title": "Accessoires inclus",
+            "text": "Pipette 1 ml et dermaroller."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Une cure complète pour toute la durée [du traitement]",
+        "text": "<p>Le Minoxidil agit dans la durée : il faut l'appliquer deux fois par jour pendant plusieurs mois pour voir des résultats. Avec ce kit de 6 mois, vous avez tout ce qu'il faut du début à la fin.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "minoxidil",
+        "only": "minoxidil"
       }
     }
   },
   "order": [
     "main",
+    "marquee",
     "trust",
+    "why_epilat",
+    "why_blanchiment",
+    "why_romarin",
+    "why_posture",
+    "why_barbe",
+    "why_minoxidil",
+    "how",
+    "reviews",
     "order",
     "faq"
   ]
