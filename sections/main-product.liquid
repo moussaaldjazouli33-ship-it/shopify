@@ -200,20 +200,20 @@
         {
           "type": "checkbox",
           "id": "show_delivery_type",
-          "label": "Choix domicile / bureau (stop desk)",
+          "label": "Choix domicile / point de retrait",
           "default": true
         },
         {
           "type": "number",
           "id": "fee_home",
           "label": "Frais de livraison à domicile par défaut",
-          "default": 600
+          "default": 2000
         },
         {
           "type": "number",
           "id": "fee_desk",
-          "label": "Frais de livraison en bureau par défaut",
-          "default": 400
+          "label": "Frais de livraison en point de retrait par défaut",
+          "default": 1000
         },
         {
           "type": "paragraph",
@@ -322,7 +322,7 @@
           "type": "text",
           "id": "phone",
           "label": "Numéro WhatsApp (format international)",
-          "placeholder": "213555123456"
+          "placeholder": "23566123456"
         },
         {
           "type": "text",
@@ -347,13 +347,13 @@
           "type": "text",
           "id": "delivery_title",
           "label": "Titre livraison",
-          "default": "Livraison 58 wilayas"
+          "default": "Livraison partout au Tchad"
         },
         {
           "type": "text",
           "id": "delivery_text",
           "label": "Texte livraison",
-          "default": "Expédié sous 24h · 2 à 5 jours"
+          "default": "N'Djamena 24-48h · provinces 3-7 j"
         },
         {
           "type": "text",
@@ -746,6 +746,23 @@
           "id": "open",
           "label": "Ouvert par défaut",
           "default": false
+        }
+      ]
+    },
+    {
+      "type": "video",
+      "name": "Vidéo",
+      "settings": [
+        {
+          "type": "video",
+          "id": "video",
+          "label": "Vidéo"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "Légende",
+          "default": "Démonstration en vidéo"
         }
       ]
     }

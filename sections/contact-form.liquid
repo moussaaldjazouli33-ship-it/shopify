@@ -1,9 +1,9 @@
 <div class="section">
   <div class="page-width page-width--narrow section__inner section__inner--tight">
-    {%- if section.settings.heading != blank -%}<h2 class="section__title text-center">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- if section.settings.heading != blank -%}<h2 class="section__title text-center" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
     {%- form 'contact', class: 'contact-form' -%}
       {%- if form.posted_successfully? -%}
-        <p class="form-success">{% render 'icon', name: 'check-circle', size: 18 %} {{ 'contact.success' | t }}</p>
+        <p class="form-success">{% render 'icon', name: 'check-circle', px: 18 %} {{ 'contact.success' | t }}</p>
       {%- endif -%}
       {{ form.errors | default_errors }}
       <div class="cod__grid">

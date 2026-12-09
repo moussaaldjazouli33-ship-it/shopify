@@ -1,23 +1,25 @@
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner">
     <div class="section__header">
-      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
-      <h2 class="section__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
       <p class="testimonials__summary">{% render 'stars', rating: section.settings.average %} <strong>{{ section.settings.average }}/5</strong> · {{ section.settings.summary }}</p>
     </div>
     <div class="testimonials" role="list">
       {%- for block in section.blocks -%}
-        <figure class="review" role="listitem" {{ block.shopify_attributes }}>
+        <figure class="review" role="listitem" data-reveal {{ block.shopify_attributes }}>
           {%- if block.settings.image != blank -%}
             <div class="review__photo">{{ block.settings.image | image_url: width: 600 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 33vw, 80vw' }}</div>
           {%- endif -%}
+          <span class="review__quote-mark" aria-hidden="true">“</span>
           {% render 'stars', rating: block.settings.rating %}
           {%- if block.settings.title != blank -%}<p class="review__title">{{ block.settings.title }}</p>{%- endif -%}
           <blockquote>{{ block.settings.quote }}</blockquote>
           <figcaption>
+            <span class="review__avatar" aria-hidden="true">{{ block.settings.author | slice: 0 }}</span>
             <span class="review__author">{{ block.settings.author }}</span>
-            {%- if block.settings.location != blank -%}<span class="review__location">{% render 'icon', name: 'pin', size: 14 %} {{ block.settings.location }}</span>{%- endif -%}
-            {%- if block.settings.verified -%}<span class="review__verified">{% render 'icon', name: 'check-circle', size: 14 %} {{ 'general.verified_buyer' | t }}</span>{%- endif -%}
+            {%- if block.settings.location != blank -%}<span class="review__location">{% render 'icon', name: 'pin', px: 14 %} {{ block.settings.location }}</span>{%- endif -%}
+            {%- if block.settings.verified -%}<span class="review__verified">{% render 'icon', name: 'check-circle', px: 14 %} {{ 'general.verified_buyer' | t }}</span>{%- endif -%}
           </figcaption>
         </figure>
       {%- endfor -%}
@@ -46,14 +48,14 @@
       { "type": "text", "id": "title", "label": "Titre", "default": "Ma peau n'a jamais été aussi belle" },
       { "type": "textarea", "id": "quote", "label": "Avis", "default": "Après deux semaines, mon teint est plus lumineux et ma peau beaucoup plus douce. Livraison rapide et j'ai payé à la réception, très pratique !" },
       { "type": "text", "id": "author", "label": "Prénom", "default": "Amina B." },
-      { "type": "text", "id": "location", "label": "Ville", "default": "Alger" },
+      { "type": "text", "id": "location", "label": "Ville", "default": "N'Djamena" },
       { "type": "checkbox", "id": "verified", "label": "Achat vérifié", "default": true }
     ]}
   ],
   "presets": [{ "name": "Avis clients", "blocks": [
     { "type": "review" },
-    { "type": "review", "settings": { "title": "Texture légère, non grasse", "quote": "Il pénètre très vite, aucune sensation collante. Je l'utilise sous mon maquillage tous les matins.", "author": "Sarah K.", "location": "Oran" } },
-    { "type": "review", "settings": { "title": "Service au top", "quote": "On m'a appelée le jour même pour confirmer, colis reçu en 3 jours au bureau de livraison. Produit conforme, je recommande.", "author": "Lina M.", "location": "Constantine" } }
+    { "type": "review", "settings": { "title": "Texture légère, non grasse", "quote": "Il pénètre très vite, aucune sensation collante. Je l'utilise sous mon maquillage tous les matins.", "author": "Zara K.", "location": "Moundou" } },
+    { "type": "review", "settings": { "title": "Service au top", "quote": "On m'a appelée le jour même pour confirmer, colis reçu en 2 jours au point de retrait. Produit conforme, je recommande.", "author": "Achta M.", "location": "Moundou" } }
   ]}]
 }
 {% endschema %}

@@ -1,0 +1,52 @@
+<section class="section scheme-{{ section.settings.color_scheme }}">
+  <div class="page-width section__inner split{% if section.settings.video_position == 'right' %} split--reverse{% endif %}">
+    <div class="split__media" data-reveal>
+      <div class="video-frame video-frame--{{ section.settings.ratio }}">
+        {%- if section.settings.video != blank -%}
+          {{ section.settings.video | video_tag: autoplay: section.settings.autoplay, loop: true, muted: section.settings.autoplay, playsinline: true, controls: true, preload: 'metadata', image_size: '1200x' }}
+        {%- elsif section.settings.video_url != blank -%}
+          {%- if section.settings.video_url.type == 'youtube' -%}
+            <iframe src="https://www.youtube.com/embed/{{ section.settings.video_url.id }}?rel=0" title="{{ section.settings.heading | escape }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+          {%- else -%}
+            <iframe src="https://player.vimeo.com/video/{{ section.settings.video_url.id }}" title="{{ section.settings.heading | escape }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+          {%- endif -%}
+        {%- else -%}
+          <div class="reel__empty">{% render 'icon', name: 'play', px: 48 %}<span>{{ 'general.add_video' | t }}</span></div>
+        {%- endif -%}
+      </div>
+    </div>
+    <div class="split__content">
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
+      <div class="rte" data-reveal>{{ section.settings.text }}</div>
+      {%- if section.settings.button_label != blank -%}
+        <a class="btn btn--primary" href="{{ section.settings.button_link | default: '#commander' }}" data-reveal>{{ section.settings.button_label }}</a>
+      {%- endif -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Vidéo avec texte",
+  "tag": "div",
+  "class": "section-video-feature",
+  "settings": [
+    { "type": "video", "id": "video", "label": "Vidéo (importée sur Shopify)" },
+    { "type": "video_url", "id": "video_url", "label": "Ou lien YouTube / Vimeo", "accept": ["youtube", "vimeo"] },
+    { "type": "checkbox", "id": "autoplay", "label": "Lecture automatique sans son", "default": true },
+    { "type": "select", "id": "ratio", "label": "Format", "default": "portrait", "options": [
+      { "value": "portrait", "label": "Vertical (9:16)" }, { "value": "square", "label": "Carré" }, { "value": "landscape", "label": "Horizontal (16:9)" } ] },
+    { "type": "select", "id": "video_position", "label": "Position de la vidéo", "default": "left", "options": [
+      { "value": "left", "label": "Gauche" }, { "value": "right", "label": "Droite" } ] },
+    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "alt", "options": [
+      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "dark", "label": "Sombre" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "En vidéo" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Voyez [le résultat] par vous-même" },
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Une démonstration vaut mieux que mille mots : regardez comment l'utiliser et le résultat obtenu.</p>" },
+    { "type": "text", "id": "button_label", "label": "Texte du bouton", "default": "Je commande" },
+    { "type": "url", "id": "button_link", "label": "Lien du bouton" }
+  ],
+  "presets": [{ "name": "Vidéo avec texte" }]
+}
+{% endschema %}

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Bandes de blanchiment dentaire">
+  <defs>
+    <linearGradient id="sbox" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#EAF3FB"/></linearGradient>
+    <linearGradient id="sband" x1="0" x2="1"><stop offset="0" stop-color="#4FA3E0"/><stop offset="1" stop-color="#7C6FE0"/></linearGradient>
+    <linearGradient id="sstrip" x1="0" x2="1"><stop offset="0" stop-color="#DDF0FF" stop-opacity=".95"/><stop offset="1" stop-color="#B8DDF7" stop-opacity=".95"/></linearGradient>
+    <radialGradient id="sglow"><stop offset="0" stop-color="#D6ECFF"/><stop offset="1" stop-color="#D6ECFF" stop-opacity="0"/></radialGradient>
+    <filter id="ssh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#2D5A8C" flood-opacity=".22"/></filter>
+  </defs>
+  <circle cx="400" cy="410" r="330" fill="url(#sglow)"/>
+  <ellipse cx="380" cy="700" rx="200" ry="22" fill="#2D5A8C" opacity=".12"/>
+  <g filter="url(#ssh)">
+    <path d="M220 220l260-40 90 70v420l-260 30-90-60z" fill="#DCE8F3"/>
+    <path d="M220 220l260-40v460l-260 50z" fill="url(#sbox)"/>
+    <path d="M480 180l90 70v420l-90-30z" fill="#C9DAEA"/>
+    <path d="M220 300l260-40v80l-260 40z" fill="url(#sband)"/>
+    <text x="350" y="318" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff" letter-spacing="2" transform="rotate(-8 350 318)">WHITE SMILE</text>
+    <g transform="translate(350 470) rotate(-8)">
+      <path d="M-48-40c-30 0-40 30-30 60 8 24 10 56 22 72 8 10 18 4 20-10 4-24 8-34 16-34s12 10 16 34c2 14 12 20 20 10 12-16 14-48 22-72 10-30 0-60-30-60-14 0-20 8-28 8s-14-8-28-8z" fill="#fff" stroke="#4FA3E0" stroke-width="6"/>
+      <path d="M50-70l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#7C6FE0"/>
+    </g>
+    <text x="350" y="600" text-anchor="middle" font-family="Georgia,serif" font-size="30" font-style="italic" fill="#2A1A2E" transform="rotate(-8 350 600)">Éclat</text>
+    <text x="350" y="630" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" fill="#5B6B7B" letter-spacing="2" transform="rotate(-8 350 630)">14 BANDES · 7 JOURS</text>
+  </g>
+  <g filter="url(#ssh)">
+    <path d="M470 520c60-30 170-30 230 0 6 22-4 40-14 44-60-26-150-26-204 0-10-4-18-24-12-44z" fill="url(#sstrip)" stroke="#9CCBEE" stroke-width="3"/>
+    <path d="M480 600c55-26 155-26 210 0 6 20-4 36-14 40-54-22-136-22-184 0-10-4-16-22-12-40z" fill="url(#sstrip)" stroke="#9CCBEE" stroke-width="3"/>
+  </g>
+  <g fill="#7C6FE0"><path d="M640 200l9 22 22 9-22 9-9 22-9-22-22-9 22-9z"/><path d="M160 560l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#4FA3E0"/><circle cx="690" cy="300" r="7" fill="#4FA3E0"/></g>
+</svg>

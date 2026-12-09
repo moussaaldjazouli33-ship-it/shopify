@@ -1,8 +1,8 @@
 <div class="trust-bar scheme-{{ section.settings.color_scheme }}">
-  <ul class="page-width trust-bar__list">
+  <ul class="page-width trust-bar__list" style="--n: {{ section.blocks.size }};">
     {%- for block in section.blocks -%}
-      <li {{ block.shopify_attributes }}>
-        {% render 'icon', name: block.settings.icon, size: 28 %}
+      <li data-reveal {{ block.shopify_attributes }}>
+        {% render 'icon', name: block.settings.icon, px: 28 %}
         <span><strong>{{ block.settings.title }}</strong>{% if block.settings.text != blank %}<small>{{ block.settings.text }}</small>{% endif %}</span>
       </li>
     {%- endfor -%}
@@ -33,7 +33,7 @@
   ],
   "presets": [{ "name": "Bandeau de confiance", "blocks": [
     { "type": "item" },
-    { "type": "item", "settings": { "icon": "truck", "title": "Livraison 58 wilayas", "text": "À domicile ou au bureau" } },
+    { "type": "item", "settings": { "icon": "truck", "title": "Livraison partout au Tchad", "text": "À domicile ou en point de retrait" } },
     { "type": "item", "settings": { "icon": "leaf", "title": "Formule naturelle", "text": "Sans parabènes ni sulfates" } },
     { "type": "item", "settings": { "icon": "shield", "title": "Qualité garantie", "text": "Produit authentique" } }
   ]}]

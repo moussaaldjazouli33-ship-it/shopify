@@ -1,32 +1,53 @@
-<section class="hero scheme-{{ section.settings.color_scheme }} hero--{{ section.settings.layout }}">
+<section class="hero scheme-{{ section.settings.color_scheme }} hero--{{ section.settings.layout }}{% if section.settings.bg_video != blank %} hero--has-video{% endif %}">
+  {%- if section.settings.bg_video != blank -%}
+    <div class="hero__video" aria-hidden="true">{{ section.settings.bg_video | video_tag: autoplay: true, loop: true, muted: true, playsinline: true, controls: false, preload: 'metadata' }}</div>
+  {%- endif -%}
+  <div class="hero__bg" aria-hidden="true"><span class="blob blob--1"></span><span class="blob blob--2"></span><span class="blob blob--3"></span></div>
   <div class="page-width hero__inner">
     <div class="hero__content">
-      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
-      <h2 class="hero__title">{{ section.settings.heading }}</h2>
-      {%- if section.settings.text != blank -%}<div class="hero__text rte">{{ section.settings.text }}</div>{%- endif -%}
-      <div class="hero__rating">
-        {% render 'stars', rating: 4.9 %}
-        <span>{{ section.settings.rating_text }}</span>
-      </div>
-      <div class="hero__buttons">
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{% render 'icon', name: 'sparkle', px: 14 %} {{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="hero__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
+      {%- if section.settings.text != blank -%}<div class="hero__text rte" data-reveal>{{ section.settings.text }}</div>{%- endif -%}
+      <div class="hero__buttons" data-reveal>
         {%- if section.settings.button_label != blank -%}
-          <a href="{{ section.settings.button_link | default: '#commander' }}" class="btn btn--primary btn--lg">{{ section.settings.button_label }} {% render 'icon', name: 'arrow', size: 18 %}</a>
+          <a href="{{ section.settings.button_link | default: '#produits' }}" class="btn btn--primary btn--lg">{{ section.settings.button_label }} {% render 'icon', name: 'arrow', px: 18 %}</a>
         {%- endif -%}
+        <div class="hero__rating">
+          <span class="hero__avatars" aria-hidden="true"><span>A</span><span>S</span><span>L</span><span>+</span></span>
+          <span>{% render 'stars', rating: 5 %}<small>{{ section.settings.rating_text }}</small></span>
+        </div>
       </div>
-      <ul class="hero__perks">
-        {%- if section.settings.perk_1 != blank -%}<li>{% render 'icon', name: 'cash', size: 18 %} {{ section.settings.perk_1 }}</li>{%- endif -%}
-        {%- if section.settings.perk_2 != blank -%}<li>{% render 'icon', name: 'truck', size: 18 %} {{ section.settings.perk_2 }}</li>{%- endif -%}
-        {%- if section.settings.perk_3 != blank -%}<li>{% render 'icon', name: 'leaf', size: 18 %} {{ section.settings.perk_3 }}</li>{%- endif -%}
+      <ul class="hero__perks" data-reveal>
+        {%- if section.settings.perk_1 != blank -%}<li>{% render 'icon', name: 'cash', px: 18 %} {{ section.settings.perk_1 }}</li>{%- endif -%}
+        {%- if section.settings.perk_2 != blank -%}<li>{% render 'icon', name: 'truck', px: 18 %} {{ section.settings.perk_2 }}</li>{%- endif -%}
+        {%- if section.settings.perk_3 != blank -%}<li>{% render 'icon', name: 'phone', px: 18 %} {{ section.settings.perk_3 }}</li>{%- endif -%}
       </ul>
     </div>
-    <div class="hero__media">
-      {%- if section.settings.image != blank -%}
-        {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1600' }}
-      {%- else -%}
-        {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder' }}
-      {%- endif -%}
+    <div class="hero__media" data-reveal>
+      <div class="hero__frame">
+        {%- if section.settings.image != blank -%}
+          {{ section.settings.image | image_url: width: 1600 | image_tag: loading: 'eager', fetchpriority: 'high', sizes: '(min-width: 990px) 50vw, 100vw', widths: '600, 900, 1200, 1600', class: 'hero__photo' }}
+        {%- else -%}
+          <div class="hero__collage">
+            <img src="{{ 'product-romarin.svg' | asset_url }}" alt="" class="hero__item hero__item--1" width="800" height="800">
+            <img src="{{ 'creme-1.jpg' | asset_url }}" alt="" class="hero__item hero__item--2 hero__item--photo" width="800" height="800">
+            <img src="{{ 'product-strips.svg' | asset_url }}" alt="" class="hero__item hero__item--3" width="800" height="800">
+            <img src="{{ 'product-posture.svg' | asset_url }}" alt="" class="hero__item hero__item--4" width="800" height="800">
+          </div>
+        {%- endif -%}
+      </div>
       {%- if section.settings.floating_badge != blank -%}
-        <div class="hero__badge">{% render 'icon', name: 'sparkle', size: 18 %} {{ section.settings.floating_badge }}</div>
+        <div class="float-card float-card--top">
+          <span class="float-card__icon">{% render 'icon', name: 'truck', px: 20 %}</span>
+          <span><strong>{{ section.settings.floating_badge }}</strong><small>{{ 'cod.badge_cod_title' | t }}</small></span>
+        </div>
+      {%- endif -%}
+      {%- if section.settings.review_quote != blank -%}
+        <div class="float-card float-card--bottom">
+          {% render 'stars', rating: 5 %}
+          <p>« {{ section.settings.review_quote }} »</p>
+          <small>{{ section.settings.review_author }}</small>
+        </div>
       {%- endif -%}
     </div>
   </div>
@@ -39,20 +60,23 @@
   "class": "section-hero",
   "settings": [
     { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "video", "id": "bg_video", "label": "Vidéo de fond (optionnel)", "info": "Courte, sans son, en boucle. Le texte passe en blanc sur un voile sombre." },
     { "type": "select", "id": "layout", "label": "Disposition", "default": "image-right", "options": [
       { "value": "image-right", "label": "Image à droite" }, { "value": "image-left", "label": "Image à gauche" } ] },
     { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "alt", "options": [
       { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "dark", "label": "Sombre" } ] },
     { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "Nouveau · Soin éclat" },
-    { "type": "textarea", "id": "heading", "label": "Titre", "default": "Révélez l'éclat naturel de votre peau" },
+    { "type": "textarea", "id": "heading", "label": "Titre", "info": "Mettez un mot entre [crochets] pour l'afficher en dégradé.", "default": "Révélez votre [beauté naturelle]" },
     { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Notre sérum concentré hydrate en profondeur, unifie le teint et redonne de la luminosité dès 7 jours.</p>" },
     { "type": "text", "id": "rating_text", "label": "Texte de la note", "default": "4,9/5 · +2 300 clientes satisfaites" },
     { "type": "text", "id": "button_label", "label": "Texte du bouton", "default": "Commander maintenant" },
     { "type": "url", "id": "button_link", "label": "Lien du bouton", "info": "Laissez vide pour défiler jusqu'au produit en vedette." },
     { "type": "text", "id": "perk_1", "label": "Avantage 1", "default": "Paiement à la livraison" },
-    { "type": "text", "id": "perk_2", "label": "Avantage 2", "default": "Livraison 58 wilayas" },
+    { "type": "text", "id": "perk_2", "label": "Avantage 2", "default": "Livraison partout au Tchad" },
     { "type": "text", "id": "perk_3", "label": "Avantage 3", "default": "100 % naturel" },
-    { "type": "text", "id": "floating_badge", "label": "Badge flottant", "default": "Résultats visibles en 7 jours" }
+    { "type": "text", "id": "floating_badge", "label": "Carte flottante (haut)", "default": "Livré en 24 à 72h" },
+    { "type": "text", "id": "review_quote", "label": "Avis flottant (bas)", "default": "Colis reçu en 3 jours, payé au livreur. Top !" },
+    { "type": "text", "id": "review_author", "label": "Auteur de l'avis", "default": "Amina · N'Djamena" }
   ],
   "presets": [{ "name": "Bannière principale" }]
 }

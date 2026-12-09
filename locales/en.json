@@ -15,7 +15,9 @@
     "rights": "All rights reserved.",
     "search": "Search",
     "verified_buyer": "Verified buyer",
-    "view_all": "View all"
+    "view_all": "View all",
+    "sound": "Toggle sound",
+    "add_video": "Add your video"
   },
   "cart": {
     "title": "Your cart",

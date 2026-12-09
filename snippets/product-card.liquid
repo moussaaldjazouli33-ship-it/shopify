@@ -1,38 +1,54 @@
-{%- comment -%} Usage : {% render 'product-card', product: product %} {%- endcomment -%}
-<div class="card">
-  <a href="{{ product.url | default: '#' }}" class="card__media">
+{%- comment -%} Usage : {% render 'product-card', product: product, index: forloop.index0 %} {%- endcomment -%}
+{%- liquid
+  assign url = product.url | default: '#'
+  assign variant = product.selected_or_first_available_variant
+  assign saving = 0
+  if variant.compare_at_price > variant.price
+    assign saving = variant.compare_at_price | minus: variant.price | times: 100 | divided_by: variant.compare_at_price
+  endif
+  assign tint = index | default: 0 | modulo: 4
+-%}
+<article class="card card--tint-{{ tint }}" data-reveal>
+  <a href="{{ url }}" class="card__media" tabindex="-1" aria-hidden="true">
+    <span class="card__glow"></span>
     {%- if product.featured_media -%}
       {{ product.featured_media | image_url: width: 800 | image_tag:
         loading: 'lazy',
+        class: 'card__img',
         sizes: '(min-width: 990px) 25vw, 50vw',
         widths: '300, 400, 600, 800',
-        alt: product.featured_media.alt | default: product.title | escape
+        alt: product.featured_media.alt
       }}
       {%- if product.media[1] -%}
         {{ product.media[1] | image_url: width: 800 | image_tag:
           loading: 'lazy',
-          class: 'card__media-hover',
+          class: 'card__img card__media-hover',
           sizes: '(min-width: 990px) 25vw, 50vw',
           widths: '300, 400, 600, 800',
           alt: ''
         }}
       {%- endif -%}
     {%- else -%}
-      {{ 'product-1' | placeholder_svg_tag: 'placeholder' }}
+      {% render 'product-fallback-image', product: product, class: 'card__img', art_index: index %}
     {%- endif -%}
-    {%- if product.available == false -%}
-      <span class="card__tag">{{ 'products.product.sold_out' | t }}</span>
-    {%- elsif product.compare_at_price > product.price -%}
-      <span class="card__tag card__tag--sale">{{ 'products.product.on_sale' | t }}</span>
+    {%- if product.id and product.available == false -%}
+      <span class="card__tag card__tag--dark">{{ 'products.product.sold_out' | t }}</span>
+    {%- elsif saving > 0 -%}
+      <span class="card__tag">-{{ saving }}%</span>
     {%- endif -%}
   </a>
   <div class="card__info">
-    <h3 class="card__title"><a href="{{ product.url | default: '#' }}">{{ product.title | default: 'Votre produit' }}</a></h3>
+    <div class="card__rating">{% render 'stars', rating: 5 %}</div>
+    <h3 class="card__title"><a href="{{ url }}">{{ product.title | default: 'Votre produit' }}</a></h3>
     {%- if product.id -%}
       {% render 'price', product: product, show_from: true %}
     {%- endif -%}
-    <a href="{{ product.url | default: '#' }}" class="btn btn--primary btn--full card__btn">
-      {%- if product.available == false and product.id -%}{{ 'products.product.sold_out' | t }}{%- else -%}{% render 'icon', name: 'cash', size: 18 %} {{ 'cod.order_now' | t }}{%- endif -%}
+    <a href="{{ url }}" class="btn btn--primary btn--full card__btn">
+      {%- if product.id and product.available == false -%}
+        {{ 'products.product.sold_out' | t }}
+      {%- else -%}
+        {{ 'cod.order_now' | t }} {% render 'icon', name: 'arrow', px: 16 %}
+      {%- endif -%}
     </a>
   </div>
-</div>
+</article>

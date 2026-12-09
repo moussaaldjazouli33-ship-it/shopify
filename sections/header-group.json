@@ -5,8 +5,8 @@
     "announcement": {
       "type": "announcement-bar",
       "blocks": {
-        "a1": { "type": "announcement", "settings": { "icon": "cash", "text": "Paiement à la livraison partout en Algérie" } },
-        "a2": { "type": "announcement", "settings": { "icon": "truck", "text": "Livraison rapide dans les 58 wilayas" } }
+        "a1": { "type": "announcement", "settings": { "icon": "cash", "text": "Paiement à la livraison partout au Tchad" } },
+        "a2": { "type": "announcement", "settings": { "icon": "truck", "text": "Livraison rapide partout au Tchad" } }
       },
       "block_order": ["a1", "a2"]
     },

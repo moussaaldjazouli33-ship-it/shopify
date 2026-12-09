@@ -40,9 +40,9 @@
           <p class="drawer__row drawer__total"><span>{{ 'cart.subtotal' | t }}</span><span>{{ cart.total_price | money_with_currency }}</span></p>
           <p class="drawer__taxes">{{ 'cart.shipping_at_checkout' | t }}</p>
           <button type="submit" name="checkout" class="btn btn--primary btn--full btn--lg">
-            {%- if settings.cod_enabled -%}{% render 'icon', name: 'cash', size: 20 %} {{ 'cart.checkout_cod' | t }}{%- else -%}{{ 'cart.checkout' | t }}{%- endif -%}
+            {%- if settings.cod_enabled -%}{% render 'icon', name: 'cash', px: 20 %} {{ 'cart.checkout_cod' | t }}{%- else -%}{{ 'cart.checkout' | t }}{%- endif -%}
           </button>
-          {%- if settings.cod_enabled -%}<p class="drawer__cod">{% render 'icon', name: 'check-circle', size: 16 %} {{ 'cod.cart_reassurance' | t }}</p>{%- endif -%}
+          {%- if settings.cod_enabled -%}<p class="drawer__cod">{% render 'icon', name: 'check-circle', px: 16 %} {{ 'cod.cart_reassurance' | t }}</p>{%- endif -%}
         </aside>
       </form>
     {%- else -%}

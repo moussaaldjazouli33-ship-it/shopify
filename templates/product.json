@@ -48,7 +48,7 @@
           "settings": {
             "icon": "truck",
             "heading": "Livraison & paiement",
-            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+            "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
           }
         }
       },
@@ -84,8 +84,8 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "title": "Livraison 58 wilayas",
-            "text": "À domicile ou au bureau"
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
           }
         },
         "item_2": {
@@ -123,7 +123,7 @@
           "settings": {
             "icon": "box",
             "title": "Remplissez le formulaire",
-            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+            "text": "Nom, téléphone et ville : 30 secondes suffisent."
           }
         },
         "step_1": {
@@ -139,7 +139,7 @@
           "settings": {
             "icon": "truck",
             "title": "Livraison rapide",
-            "text": "À domicile ou au bureau, en 2 à 5 jours."
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
           }
         },
         "step_3": {
@@ -179,14 +179,14 @@
           "type": "question",
           "settings": {
             "question": "Quels sont les délais de livraison ?",
-            "answer": "<p>Nous livrons dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau de livraison le plus proche.</p>"
+            "answer": "<p>Nous livrons partout au Tchad : en 24 à 48h à N'Djamena et en 3 à 7 jours dans les provinces, à domicile ou en point de retrait.</p>"
           }
         },
         "question_2": {
           "type": "question",
           "settings": {
             "question": "Combien coûte la livraison ?",
-            "answer": "<p>Les frais dépendent de votre wilaya et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
+            "answer": "<p>Les frais dépendent de votre ville et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
           }
         },
         "question_3": {

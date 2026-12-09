@@ -14,7 +14,7 @@ Le fichier `produits-shopify.csv` contient les 4 produits avec leurs textes, pri
 
 | Produit | Prix | Prix barré | Variantes |
 |---|---|---|---|
-| Mousse Épilatoire Douce | 2 900 DA | 4 500 DA | – |
+| Crème Dépilatoire Douce (100 g) | 2 900 DA | 4 500 DA | – |
 | Bandes de Blanchiment Dentaire | 3 500 / 5 900 DA | 5 500 / 9 000 DA | Cure 7 jours / 14 jours |
 | Huile de Romarin – Pousse & Force | 2 500 DA | 3 900 DA | – |
 | Correcteur de Posture Ajustable | 3 200 DA | 4 900 DA | S-M / L-XL |
@@ -22,7 +22,7 @@ Le fichier `produits-shopify.csv` contient les 4 produits avec leurs textes, pri
 1. **Produits › Importer** › choisissez `produits-shopify.csv` › Importer.
 2. Ouvrez chaque produit et ajoutez **vos photos** (celles de votre fournisseur ou les vôtres).
 3. Toujours sur la fiche produit, dans **Modèle de thème** (colonne de droite), choisissez le modèle correspondant :
-   - Mousse épilatoire → `mousse-epilatoire`
+   - Crème dépilatoire → `creme-depilatoire`
    - Bandes de blanchiment → `bandes-blanchiment`
    - Huile de romarin → `huile-romarin`
    - Correcteur de posture → `correcteur-posture`

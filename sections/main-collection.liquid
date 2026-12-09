@@ -7,7 +7,7 @@
     </header>
     {%- if collection.products.size > 0 -%}
       <div class="grid grid--products">
-        {%- for product in collection.products -%}{% render 'product-card', product: product %}{%- endfor -%}
+        {%- for product in collection.products -%}{% render 'product-card', product: product, index: forloop.index0 %}{%- endfor -%}
       </div>
       {% render 'pagination', paginate: paginate %}
     {%- else -%}

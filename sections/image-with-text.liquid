@@ -1,20 +1,38 @@
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner split{% if section.settings.image_position == 'right' %} split--reverse{% endif %}">
-    <div class="split__media">
+    <div class="split__media" data-reveal>
       {%- if section.settings.image != blank -%}
         {{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 50vw, 100vw', widths: '500, 800, 1100, 1400' }}
       {%- else -%}
-        {{ 'lifestyle-2' | placeholder_svg_tag: 'placeholder' }}
+        <div class="art-frame art-frame--{{ section.settings.fallback_art }}">
+          {%- if section.settings.fallback_art == 'collage' -%}
+            <img src="{{ 'creme-1.jpg' | asset_url }}" alt="" class="art-frame__a art-frame__blend" width="800" height="800" loading="lazy">
+            <img src="{{ 'product-romarin.svg' | asset_url }}" alt="" class="art-frame__b" width="800" height="800" loading="lazy">
+          {%- else -%}
+            {%- case section.settings.fallback_art -%}
+              {%- when 'mousse' -%}{%- assign art_file = 'creme-1.jpg' -%}
+              {%- when 'strips' -%}{%- assign art_file = 'strips-1.jpg' -%}
+              {%- else -%}{%- assign art_file = 'product-' | append: section.settings.fallback_art | append: '.svg' -%}
+            {%- endcase -%}
+            <img src="{{ art_file | asset_url }}" alt="" width="800" height="800" loading="lazy"{% if art_file contains '.jpg' %} class="art-frame__photo"{% endif %}>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+      {%- if section.settings.stat_value != blank -%}
+        <div class="float-card float-card--stat">
+          <strong>{{ section.settings.stat_value }}</strong>
+          <small>{{ section.settings.stat_label }}</small>
+        </div>
       {%- endif -%}
     </div>
     <div class="split__content">
-      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
-      <h2 class="section__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
       <div class="rte">{{ section.settings.text }}</div>
       {%- if section.blocks.size > 0 -%}
         <ul class="feature-list">
           {%- for block in section.blocks -%}
-            <li {{ block.shopify_attributes }}>
+            <li data-reveal {{ block.shopify_attributes }}>
               <span class="feature-list__icon">{% render 'icon', name: block.settings.icon %}</span>
               <span><strong>{{ block.settings.title }}</strong>{{ block.settings.text }}</span>
             </li>
@@ -36,6 +54,12 @@
   "max_blocks": 6,
   "settings": [
     { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "select", "id": "fallback_art", "label": "Illustration sans image", "default": "collage", "options": [
+      { "value": "collage", "label": "Plusieurs produits" }, { "value": "mousse", "label": "Crème dépilatoire" },
+      { "value": "strips", "label": "Bandes blanchissantes" }, { "value": "romarin", "label": "Huile de romarin" },
+      { "value": "posture", "label": "Correcteur de posture" } ] },
+    { "type": "text", "id": "stat_value", "label": "Chiffre flottant (optionnel)" },
+    { "type": "text", "id": "stat_label", "label": "Texte du chiffre" },
     { "type": "select", "id": "image_position", "label": "Position de l'image", "default": "left", "options": [
       { "value": "left", "label": "Gauche" }, { "value": "right", "label": "Droite" } ] },
     { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [

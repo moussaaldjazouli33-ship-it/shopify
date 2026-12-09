@@ -10,7 +10,7 @@
         {%- assign remaining_money = remaining | money -%}
         {{ 'cart.free_shipping_remaining_html' | t: amount: remaining_money }}
       {%- else -%}
-        {% render 'icon', name: 'gift', size: 16 %} {{ 'cart.free_shipping_reached' | t }}
+        {% render 'icon', name: 'gift', px: 16 %} {{ 'cart.free_shipping_reached' | t }}
       {%- endif -%}
     </p>
     <div class="ship-bar__track"><span style="width: {{ pct }}%"></span></div>

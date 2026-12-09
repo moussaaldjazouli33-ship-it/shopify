@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Huile de romarin">
+  <defs>
+    <linearGradient id="rglass" x1="0" x2="1"><stop offset="0" stop-color="#8A4B12"/><stop offset=".3" stop-color="#C8782A"/><stop offset=".55" stop-color="#A65E1C"/><stop offset="1" stop-color="#5E3009"/></linearGradient>
+    <linearGradient id="rcap" x1="0" x2="1"><stop offset="0" stop-color="#1D1A1C"/><stop offset=".4" stop-color="#4A4448"/><stop offset="1" stop-color="#121012"/></linearGradient>
+    <radialGradient id="rglow"><stop offset="0" stop-color="#E4F1DC"/><stop offset="1" stop-color="#E4F1DC" stop-opacity="0"/></radialGradient>
+    <filter id="rsh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#5E3009" flood-opacity=".3"/></filter>
+    <g id="sprig"><path d="M0 0C20-120 40-220 60-320" stroke="#4F7A43" stroke-width="7" fill="none" stroke-linecap="round"/><g fill="#6E9E5C"><ellipse cx="6" cy="-40" rx="7" ry="30" transform="rotate(-35 6 -40)"/><ellipse cx="22" cy="-50" rx="7" ry="30" transform="rotate(30 22 -50)"/><ellipse cx="14" cy="-100" rx="7" ry="30" transform="rotate(-35 14 -100)"/><ellipse cx="32" cy="-112" rx="7" ry="30" transform="rotate(30 32 -112)"/><ellipse cx="26" cy="-160" rx="7" ry="28" transform="rotate(-35 26 -160)"/><ellipse cx="42" cy="-172" rx="7" ry="28" transform="rotate(30 42 -172)"/><ellipse cx="36" cy="-215" rx="6" ry="26" transform="rotate(-35 36 -215)"/><ellipse cx="52" cy="-226" rx="6" ry="26" transform="rotate(30 52 -226)"/><ellipse cx="48" cy="-268" rx="6" ry="22" transform="rotate(-35 48 -268)"/><ellipse cx="60" cy="-280" rx="6" ry="22" transform="rotate(30 60 -280)"/></g></g>
+  </defs>
+  <circle cx="400" cy="420" r="330" fill="url(#rglow)"/>
+  <ellipse cx="400" cy="705" rx="170" ry="22" fill="#5E3009" opacity=".14"/>
+  <use href="#sprig" transform="translate(200 690) rotate(-22)"/>
+  <use href="#sprig" transform="translate(560 700) rotate(14) scale(.9)"/>
+  <g filter="url(#rsh)">
+    <rect x="370" y="140" width="60" height="90" rx="28" fill="url(#rcap)"/>
+    <rect x="340" y="220" width="120" height="80" rx="10" fill="url(#rcap)"/>
+    <path d="M320 300h160c30 0 50 22 50 50v300c0 30-22 52-52 52H322c-30 0-52-22-52-52V350c0-28 22-50 50-50z" fill="url(#rglass)"/>
+    <rect x="292" y="330" width="16" height="320" rx="8" fill="#fff" opacity=".28"/>
+    <rect x="300" y="420" width="200" height="190" rx="12" fill="#F6EBDD"/>
+    <text x="400" y="470" text-anchor="middle" font-family="Georgia,serif" font-size="34" font-style="italic" fill="#2A1A2E">Éclat</text>
+    <text x="400" y="510" text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="2" fill="#4F7A43">ROMARIN</text>
+    <text x="400" y="534" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" fill="#6B5A4B">HUILE CAPILLAIRE</text>
+    <path d="M380 560c10-20 30-20 40 0" stroke="#4F7A43" stroke-width="3" fill="none"/>
+    <text x="400" y="590" text-anchor="middle" font-family="Arial,sans-serif" font-size="12" fill="#6B5A4B">60 ml</text>
+  </g>
+  <path d="M600 260c0 0 30 40 30 62a30 30 0 0 1-60 0c0-22 30-62 30-62z" fill="#E0A24A" opacity=".9"/>
+  <path d="M590 300a10 14 0 0 0 4 22" stroke="#fff" stroke-width="5" fill="none" opacity=".7" stroke-linecap="round"/>
+  <g fill="#E0A24A"><path d="M180 240l7 16 16 7-16 7-7 16-7-16-16-7 16-7z"/></g>
+</svg>

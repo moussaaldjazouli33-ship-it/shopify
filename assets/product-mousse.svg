@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Mousse épilatoire">
+  <defs>
+    <linearGradient id="mcan" x1="0" x2="1"><stop offset="0" stop-color="#F7B6C6"/><stop offset=".35" stop-color="#FFE4EA"/><stop offset=".6" stop-color="#F59AB1"/><stop offset="1" stop-color="#D9577A"/></linearGradient>
+    <linearGradient id="mcap" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#F4F0F2"/><stop offset="1" stop-color="#CFC6CC"/></linearGradient>
+    <linearGradient id="mlab" x1="0" x2="1"><stop offset="0" stop-color="#2A1A2E"/><stop offset="1" stop-color="#4A2D4F"/></linearGradient>
+    <radialGradient id="mglow"><stop offset="0" stop-color="#FFD3DD" stop-opacity=".9"/><stop offset="1" stop-color="#FFD3DD" stop-opacity="0"/></radialGradient>
+    <filter id="msh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="24" stdDeviation="22" flood-color="#B03A5B" flood-opacity=".28"/></filter>
+  </defs>
+  <circle cx="400" cy="420" r="330" fill="url(#mglow)"/>
+  <ellipse cx="400" cy="705" rx="150" ry="22" fill="#B03A5B" opacity=".14"/>
+  <g transform="translate(560 270) rotate(18)"><path d="M0 0c40-70 110-80 130-60-40 10-80 40-110 90z" fill="#7FB77E"/><path d="M10 10c20-50 70-70 100-62" stroke="#5E9A5E" stroke-width="4" fill="none"/></g>
+  <g transform="translate(170 420) rotate(-30)"><path d="M0 0c40-70 110-80 130-60-40 10-80 40-110 90z" fill="#9ACD8F"/></g>
+  <g filter="url(#msh)">
+    <rect x="300" y="250" width="200" height="450" rx="44" fill="url(#mcan)"/>
+    <rect x="300" y="250" width="200" height="40" rx="20" fill="#E07A95" opacity=".5"/>
+    <rect x="318" y="380" width="164" height="210" rx="18" fill="url(#mlab)"/>
+    <text x="400" y="438" text-anchor="middle" font-family="Georgia,serif" font-size="40" font-style="italic" fill="#FFD3DD">Éclat</text>
+    <text x="400" y="486" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" letter-spacing="3" font-weight="700" fill="#fff">MOUSSE</text>
+    <text x="400" y="512" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="2" fill="#fff" opacity=".8">ÉPILATOIRE</text>
+    <rect x="360" y="535" width="80" height="2" fill="#FF9A76"/>
+    <text x="400" y="565" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#fff" opacity=".7">ALOE VERA</text>
+    <path d="M322 190h156v70H322z" fill="url(#mcap)"/>
+    <rect x="322" y="180" width="156" height="22" rx="10" fill="#fff"/>
+    <path d="M370 140h60v42h-60z" fill="url(#mcap)"/>
+    <path d="M430 150h50l8 14h-58z" fill="#E9E2E6"/>
+    <rect x="335" y="300" width="14" height="380" rx="7" fill="#fff" opacity=".45"/>
+  </g>
+  <g fill="#fff" stroke="#F7C9D4" stroke-width="3">
+    <circle cx="520" cy="150" r="34"/><circle cx="560" cy="120" r="26"/><circle cx="555" cy="170" r="22"/><circle cx="598" cy="150" r="20"/>
+  </g>
+  <g fill="#FF9A76"><path d="M640 300l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/><path d="M170 250l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#E5486F"/></g>
+</svg>

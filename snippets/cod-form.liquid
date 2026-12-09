@@ -15,7 +15,7 @@
   data-bundle-discounts="{{ block.settings.bundle_2_discount }},{{ block.settings.bundle_3_discount }}"
   {{ block.shopify_attributes }}>
   <div class="cod__head">
-    {% render 'icon', name: 'cash', size: 26 %}
+    {% render 'icon', name: 'cash', px: 26 %}
     <div>
       <p class="cod__title">{{ block.settings.heading }}</p>
       <p class="cod__subtitle">{{ block.settings.subheading }}</p>
@@ -62,16 +62,16 @@
     {%- endif -%}
 
     <div class="cod__field">
-      <label for="cod-name-{{ section.id }}">{% render 'icon', name: 'user', size: 18 %}<span class="visually-hidden">{{ 'cod.name' | t }}</span></label>
+      <label for="cod-name-{{ section.id }}">{% render 'icon', name: 'user', px: 18 %}<span class="visually-hidden">{{ 'cod.name' | t }}</span></label>
       <input id="cod-name-{{ section.id }}" name="name" type="text" autocomplete="name" placeholder="{{ 'cod.name' | t }} *" required>
     </div>
     <div class="cod__field">
-      <label for="cod-phone-{{ section.id }}">{% render 'icon', name: 'phone', size: 18 %}<span class="visually-hidden">{{ 'cod.phone' | t }}</span></label>
+      <label for="cod-phone-{{ section.id }}">{% render 'icon', name: 'phone', px: 18 %}<span class="visually-hidden">{{ 'cod.phone' | t }}</span></label>
       <input id="cod-phone-{{ section.id }}" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="{{ 'cod.phone' | t }} *" pattern="{{ settings.cod_phone_pattern | escape }}" required>
     </div>
     <div class="cod__grid">
       <div class="cod__field">
-        <label for="cod-region-{{ section.id }}">{% render 'icon', name: 'pin', size: 18 %}<span class="visually-hidden">{{ settings.cod_region_label }}</span></label>
+        <label for="cod-region-{{ section.id }}">{% render 'icon', name: 'pin', px: 18 %}<span class="visually-hidden">{{ settings.cod_region_label }}</span></label>
         <select id="cod-region-{{ section.id }}" name="region" required data-cod-region>
           <option value="" disabled selected>{{ settings.cod_region_label }} *</option>
           {%- for line in regions -%}
@@ -84,20 +84,20 @@
         </select>
       </div>
       <div class="cod__field">
-        <label for="cod-city-{{ section.id }}">{% render 'icon', name: 'pin', size: 18 %}<span class="visually-hidden">{{ settings.cod_city_label }}</span></label>
+        <label for="cod-city-{{ section.id }}">{% render 'icon', name: 'pin', px: 18 %}<span class="visually-hidden">{{ settings.cod_city_label }}</span></label>
         <input id="cod-city-{{ section.id }}" name="city" type="text" autocomplete="address-level2" placeholder="{{ settings.cod_city_label }} *" required>
       </div>
     </div>
     <div class="cod__field">
-      <label for="cod-address-{{ section.id }}">{% render 'icon', name: 'box', size: 18 %}<span class="visually-hidden">{{ 'cod.address' | t }}</span></label>
+      <label for="cod-address-{{ section.id }}">{% render 'icon', name: 'box', px: 18 %}<span class="visually-hidden">{{ 'cod.address' | t }}</span></label>
       <input id="cod-address-{{ section.id }}" name="address" type="text" autocomplete="street-address" placeholder="{{ 'cod.address' | t }}{% if block.settings.address_required %} *{% endif %}"{% if block.settings.address_required %} required{% endif %}>
     </div>
 
     {%- if block.settings.show_delivery_type -%}
       <fieldset class="cod__delivery">
         <legend>{{ 'cod.delivery_type' | t }}</legend>
-        <label class="cod__radio"><input type="radio" name="delivery" value="home" checked><span>{% render 'icon', name: 'truck', size: 18 %} {{ 'cod.delivery_home' | t }}</span></label>
-        <label class="cod__radio"><input type="radio" name="delivery" value="desk"><span>{% render 'icon', name: 'box', size: 18 %} {{ 'cod.delivery_desk' | t }}</span></label>
+        <label class="cod__radio"><input type="radio" name="delivery" value="home" checked><span>{% render 'icon', name: 'truck', px: 18 %} {{ 'cod.delivery_home' | t }}</span></label>
+        <label class="cod__radio"><input type="radio" name="delivery" value="desk"><span>{% render 'icon', name: 'box', px: 18 %} {{ 'cod.delivery_desk' | t }}</span></label>
       </fieldset>
     {%- endif -%}
 
@@ -112,6 +112,6 @@
       <span class="spinner" aria-hidden="true"></span>
     </button>
     <p class="form-error" role="alert" data-cod-error hidden></p>
-    <p class="cod__note">{% render 'icon', name: 'lock', size: 14 %} {{ block.settings.note }}</p>
+    <p class="cod__note">{% render 'icon', name: 'lock', px: 14 %} {{ block.settings.note }}</p>
   </form>
 </div>

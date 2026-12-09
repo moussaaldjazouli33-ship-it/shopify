@@ -1,0 +1,36 @@
+{%- capture items -%}
+  {%- for block in section.blocks -%}
+    <span class="marquee__item" {{ block.shopify_attributes }}>{{ block.settings.text }}</span>
+    <span class="marquee__sep" aria-hidden="true">{% render 'icon', name: 'sparkle', px: 20 %}</span>
+  {%- endfor -%}
+{%- endcapture -%}
+<div class="marquee marquee--{{ section.settings.style }}" style="--speed: {{ section.settings.speed }}s;">
+  <div class="marquee__track">
+    <div class="marquee__group">{{ items }}</div>
+    <div class="marquee__group" aria-hidden="true">{{ items }}</div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Bandeau défilant",
+  "tag": "div",
+  "class": "section-marquee",
+  "max_blocks": 8,
+  "settings": [
+    { "type": "select", "id": "style", "label": "Style", "default": "gradient", "options": [
+      { "value": "gradient", "label": "Dégradé" }, { "value": "dark", "label": "Sombre" }, { "value": "light", "label": "Clair" } ] },
+    { "type": "range", "id": "speed", "label": "Durée d'un tour", "min": 10, "max": 60, "step": 2, "unit": "s", "default": 30 }
+  ],
+  "blocks": [
+    { "type": "item", "name": "Texte", "settings": [ { "type": "text", "id": "text", "label": "Texte", "default": "Paiement à la livraison" } ] }
+  ],
+  "presets": [{ "name": "Bandeau défilant", "blocks": [
+    { "type": "item" },
+    { "type": "item", "settings": { "text": "Livraison partout au Tchad" } },
+    { "type": "item", "settings": { "text": "Confirmation par téléphone" } },
+    { "type": "item", "settings": { "text": "Produits testés & approuvés" } },
+    { "type": "item", "settings": { "text": "Échange facile" } }
+  ]}]
+}
+{% endschema %}

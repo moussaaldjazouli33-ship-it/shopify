@@ -20,7 +20,7 @@
         "benefits_3": {
           "type": "benefits",
           "settings": {
-            "items": "Épilation sans douleur ni rasoir\nAgit en 5 à 10 minutes seulement\nPeau lisse et douce, sans irritation de rasoir\nFormule enrichie à l'aloe vera\nJambes, bras et aisselles"
+            "items": "Épilation rapide, sans douleur ni rasoir\nAgit en 3 à 5 minutes seulement\nPeau lisse et douce, sans irritation de rasoir\nFormule enrichie en actifs soin de la peau\nJambes, bras et aisselles · tube de 100 g"
           }
         },
         "variant_picker_4": {
@@ -49,9 +49,9 @@
           "type": "trust",
           "settings": {
             "icon_1": "leaf",
-            "text_1": "Aloe vera",
+            "text_1": "Soin de la peau",
             "icon_2": "clock",
-            "text_2": "5 à 10 min",
+            "text_2": "3 à 5 min",
             "icon_3": "heart",
             "text_3": "Sans douleur"
           }
@@ -71,7 +71,7 @@
           "settings": {
             "icon": "check-circle",
             "heading": "Mode d'emploi",
-            "content": "<ol><li>Agitez le flacon et appliquez une couche épaisse de mousse sur une peau propre et sèche, sans frotter.</li><li>Laissez agir 5 à 10 minutes. Ne dépassez jamais 10 minutes.</li><li>Retirez la mousse avec la spatule, à rebrousse-poil, puis rincez abondamment à l'eau tiède.</li></ol>"
+            "content": "<ol><li>Appliquez une couche épaisse et uniforme de crème sur une peau propre et sèche, sans frotter.</li><li>Laissez agir 3 à 5 minutes. Si les poils ne partent pas encore facilement, attendez un peu plus, sans jamais dépasser 10 minutes.</li><li>Retirez la crème avec une spatule ou un gant humide, à rebrousse-poil, puis rincez abondamment à l'eau tiède.</li></ol>"
           }
         },
         "collapsible_12": {
@@ -87,7 +87,7 @@
           "settings": {
             "icon": "truck",
             "heading": "Livraison & paiement",
-            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+            "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
           }
         }
       },
@@ -128,8 +128,8 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "title": "Livraison 58 wilayas",
-            "text": "À domicile ou au bureau"
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
           }
         },
         "item_2": {
@@ -156,7 +156,7 @@
         "item_3"
       ],
       "settings": {
-        "color_scheme": "alt"
+        "color_scheme": "default"
       }
     },
     "why": {
@@ -183,7 +183,7 @@
           "settings": {
             "icon": "leaf",
             "title": "Douce pour la peau",
-            "text": "Formule à l'aloe vera, apaisante."
+            "text": "Formule avec des actifs soin de la peau."
           }
         }
       },
@@ -194,12 +194,13 @@
       ],
       "settings": {
         "eyebrow": "Pourquoi l'adopter",
-        "heading": "Pourquoi elle va remplacer votre rasoir",
-        "text": "<p>Le rasoir coupe le poil à la surface : il repousse vite et pique. La mousse agit plus en profondeur, pour une peau douce plus longtemps, sans coupure ni bouton de rasage.</p>",
+        "heading": "Pourquoi elle va remplacer [votre rasoir]",
+        "text": "<p>Le rasoir coupe le poil à la surface : il repousse vite et pique. La crème dépilatoire agit plus près de la racine, pour une peau douce plus longtemps, sans coupure ni bouton de rasage.</p>",
         "button_label": "Je commande",
         "button_link": "#commander",
         "image_position": "left",
-        "color_scheme": "default"
+        "color_scheme": "default",
+        "fallback_art": "mousse"
       }
     },
     "how": {
@@ -210,7 +211,7 @@
           "settings": {
             "icon": "droplet",
             "title": "Appliquez",
-            "text": "Une couche épaisse de mousse sur la zone à épiler, sans frotter."
+            "text": "Une couche épaisse de crème sur la zone à épiler, sans frotter."
           }
         },
         "step_1": {
@@ -218,7 +219,7 @@
           "settings": {
             "icon": "clock",
             "title": "Patientez",
-            "text": "5 à 10 minutes, le temps que la formule agisse."
+            "text": "3 à 5 minutes, le temps que la formule agisse."
           }
         },
         "step_2": {
@@ -226,7 +227,7 @@
           "settings": {
             "icon": "sparkle",
             "title": "Retirez & rincez",
-            "text": "Avec la spatule, puis à l'eau tiède : la peau est lisse."
+            "text": "Avec une spatule, puis à l'eau tiède : la peau est lisse."
           }
         }
       },
@@ -237,7 +238,7 @@
       ],
       "settings": {
         "eyebrow": "Simple et rapide",
-        "heading": "Comment l'utiliser ?",
+        "heading": "Comment [l'utiliser] ?",
         "button_label": "",
         "color_scheme": "alt"
       }
@@ -251,8 +252,8 @@
             "rating": 5,
             "title": "Très efficace",
             "quote": "Mes jambes sont toutes douces et sans douleur. Je ne reviens plus au rasoir.",
-            "author": "Yasmine",
-            "location": "Alger",
+            "author": "Fatimé",
+            "location": "N'Djamena",
             "verified": true
           }
         },
@@ -262,8 +263,8 @@
             "rating": 5,
             "title": "Pratique et rapide",
             "quote": "5 minutes sous la douche et c'est fini. Colis reçu en 3 jours, payé au livreur.",
-            "author": "Nesrine",
-            "location": "Blida",
+            "author": "Achta",
+            "location": "Abéché",
             "verified": true
           }
         },
@@ -273,8 +274,8 @@
             "rating": 5,
             "title": "Bon produit",
             "quote": "Aucune irritation sur mes aisselles alors que j'ai la peau sensible.",
-            "author": "Meriem",
-            "location": "Sétif",
+            "author": "Hawa",
+            "location": "Sarh",
             "verified": true
           }
         }
@@ -286,7 +287,7 @@
       ],
       "settings": {
         "eyebrow": "Avis clients",
-        "heading": "Ils l'ont adopté",
+        "heading": "Ils l'ont [adopté]",
         "average": 4.8,
         "summary": "avis de nos clients",
         "color_scheme": "default"
@@ -300,7 +301,7 @@
           "settings": {
             "icon": "box",
             "title": "Remplissez le formulaire",
-            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+            "text": "Nom, téléphone et ville : 30 secondes suffisent."
           }
         },
         "step_1": {
@@ -316,7 +317,7 @@
           "settings": {
             "icon": "truck",
             "title": "Livraison rapide",
-            "text": "À domicile ou au bureau, en 2 à 5 jours."
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
           }
         },
         "step_3": {
@@ -330,7 +331,7 @@
       },
       "settings": {
         "eyebrow": "Paiement à la livraison",
-        "heading": "Comment commander ?",
+        "heading": "Commander en [4 étapes]",
         "button_label": "Je commande maintenant",
         "button_link": "#commander",
         "color_scheme": "dark"
@@ -349,7 +350,7 @@
           "type": "question",
           "settings": {
             "question": "Est-ce que ça fait mal ?",
-            "answer": "<p>Non. La mousse agit sur le poil sans arrachage : l'épilation est indolore.</p>"
+            "answer": "<p>Non. La crème agit sur le poil sans arrachage : l'épilation est indolore.</p>"
           }
         },
         "question_1": {
@@ -369,11 +370,18 @@
         "question_3": {
           "type": "question",
           "settings": {
+            "question": "Combien d'utilisations dans un tube ?",
+            "answer": "<p>Un tube de 100 g permet plusieurs applications, selon la surface à épiler (par exemple les deux jambes ou les aisselles).</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
             "question": "J'ai la peau sensible, est-ce adapté ?",
             "answer": "<p>Faites toujours un test sur une petite zone 24h avant. S'il n'y a ni rougeur ni picotement, vous pouvez l'utiliser normalement.</p>"
           }
         },
-        "question_4": {
+        "question_5": {
           "type": "question",
           "settings": {
             "question": "Comment se passe le paiement ?",
@@ -386,17 +394,58 @@
         "question_1",
         "question_2",
         "question_3",
-        "question_4"
+        "question_4",
+        "question_5"
       ],
       "settings": {
         "eyebrow": "Vos questions",
-        "heading": "Questions fréquentes",
+        "heading": "Questions [fréquentes]",
         "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
       }
     }
   },
   "order": [
     "main",
+    "marquee",
     "trust",
     "why",
     "how",

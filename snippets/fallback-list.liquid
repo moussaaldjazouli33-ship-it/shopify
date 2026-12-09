@@ -1,0 +1,28 @@
+{%- comment -%}
+  Images du thème utilisées tant que le produit n'a pas de photo dans Shopify.
+  Renvoie une liste séparée par des virgules. Pour ajouter vos photos : placez-les dans assets/ et ajoutez-les ici.
+{%- endcomment -%}
+{%- liquid
+  assign h = product.handle | default: ''
+  if h contains 'blanch' or h contains 'dent' or h contains 'strip'
+    echo 'strips-3.jpg,strips-1.jpg,strips-2.jpg'
+  elsif h contains 'romarin' or h contains 'huile' or h contains 'cheveu'
+    echo 'product-romarin.svg'
+  elsif h contains 'posture' or h contains 'dos'
+    echo 'product-posture.svg'
+  elsif h contains 'creme' or h contains 'mousse' or h contains 'epil'
+    echo 'creme-1.jpg'
+  else
+    assign i = art_index | default: 0 | modulo: 4
+    case i
+      when 1
+        echo 'strips-3.jpg'
+      when 2
+        echo 'product-romarin.svg'
+      when 3
+        echo 'product-posture.svg'
+      else
+        echo 'creme-1.jpg'
+    endcase
+  endif
+-%}

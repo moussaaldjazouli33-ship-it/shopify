@@ -4,17 +4,19 @@
       "type": "hero",
       "settings": {
         "eyebrow": "Beauté & bien-être",
-        "heading": "Prenez soin de vous, payez à la livraison",
-        "text": "<p>Nos produits beauté et bien-être les plus demandés, livrés partout en Algérie. Vous ne payez qu'à la réception de votre colis.</p>",
-        "rating_text": "Clientes satisfaites partout en Algérie",
+        "heading": "Votre beauté, [livrée chez vous]",
+        "text": "<p>Nos soins les plus demandés, sélectionnés et testés. Livraison partout au Tchad : vous ne payez qu'à la réception.</p>",
+        "rating_text": "+2 000 clientes satisfaites",
         "button_label": "Découvrir nos produits",
         "button_link": "#produits",
         "perk_1": "Paiement à la livraison",
-        "perk_2": "Livraison 58 wilayas",
+        "perk_2": "Livraison partout au Tchad",
         "perk_3": "Confirmation par téléphone",
-        "floating_badge": "Livraison en 2 à 5 jours",
+        "floating_badge": "Livré en 24 à 72h",
         "color_scheme": "alt",
-        "layout": "image-right"
+        "layout": "image-right",
+        "review_quote": "Colis reçu en 3 jours, payé au livreur. Top !",
+        "review_author": "Amina · N'Djamena"
       }
     },
     "trust": {
@@ -32,8 +34,8 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "title": "Livraison 58 wilayas",
-            "text": "À domicile ou au bureau"
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
           }
         },
         "item_2": {
@@ -66,7 +68,7 @@
     "products": {
       "type": "featured-collection",
       "settings": {
-        "heading": "Nos best-sellers",
+        "heading": "Nos [best-sellers]",
         "limit": 4,
         "show_view_all": false,
         "color_scheme": "default"
@@ -80,7 +82,7 @@
           "settings": {
             "icon": "box",
             "title": "Choisissez votre produit",
-            "text": "Remplissez le formulaire : nom, téléphone et wilaya."
+            "text": "Remplissez le formulaire : nom, téléphone et ville."
           }
         },
         "step_1": {
@@ -96,7 +98,7 @@
           "settings": {
             "icon": "truck",
             "title": "Livraison rapide",
-            "text": "À domicile ou au bureau, en 2 à 5 jours ouvrés."
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
           }
         },
         "step_3": {
@@ -116,7 +118,7 @@
       ],
       "settings": {
         "eyebrow": "Simple et sans risque",
-        "heading": "Comment commander ?",
+        "heading": "Commander en [4 étapes]",
         "button_label": "Voir les produits",
         "button_link": "#produits",
         "color_scheme": "dark"
@@ -157,12 +159,15 @@
       ],
       "settings": {
         "eyebrow": "Pourquoi nous choisir",
-        "heading": "Des produits qui tiennent leurs promesses",
+        "heading": "Des produits qui [tiennent leurs promesses]",
         "text": "<p>Nous ne vendons que des produits que nous avons testés et que nos clientes redemandent.</p>",
         "image_position": "left",
         "color_scheme": "alt",
         "button_label": "",
-        "button_link": ""
+        "button_link": "",
+        "fallback_art": "collage",
+        "stat_value": "98 %",
+        "stat_label": "de commandes livrées"
       }
     },
     "reviews": {
@@ -172,10 +177,10 @@
           "type": "review",
           "settings": {
             "rating": 5,
-            "title": "Mousse épilatoire top",
+            "title": "Crème dépilatoire top",
             "quote": "Mes jambes sont toutes douces et sans douleur. Je ne reviens plus au rasoir.",
-            "author": "Yasmine",
-            "location": "Alger",
+            "author": "Fatimé",
+            "location": "N'Djamena",
             "verified": true
           }
         },
@@ -185,8 +190,8 @@
             "rating": 5,
             "title": "Sourire plus blanc",
             "quote": "Les bandes collent bien et mes dents sont plus claires. Livraison rapide.",
-            "author": "Karim",
-            "location": "Oran",
+            "author": "Mahamat",
+            "location": "Moundou",
             "verified": true
           }
         },
@@ -196,8 +201,8 @@
             "rating": 5,
             "title": "Service sérieux",
             "quote": "On m'a appelée pour confirmer, colis reçu en 3 jours et payé au livreur.",
-            "author": "Amel",
-            "location": "Tizi Ouzou",
+            "author": "Halimé",
+            "location": "N'Djamena",
             "verified": true
           }
         }
@@ -209,7 +214,7 @@
       ],
       "settings": {
         "eyebrow": "Avis clients",
-        "heading": "Ils nous font confiance",
+        "heading": "Ils nous font [confiance]",
         "average": 4.8,
         "summary": "avis de nos clients",
         "color_scheme": "default"
@@ -229,14 +234,14 @@
           "type": "question",
           "settings": {
             "question": "Quels sont les délais de livraison ?",
-            "answer": "<p>Nous livrons dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau de livraison le plus proche.</p>"
+            "answer": "<p>Nous livrons partout au Tchad : en 24 à 48h à N'Djamena et en 3 à 7 jours dans les provinces, à domicile ou en point de retrait.</p>"
           }
         },
         "question_2": {
           "type": "question",
           "settings": {
             "question": "Combien coûte la livraison ?",
-            "answer": "<p>Les frais dépendent de votre wilaya et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
+            "answer": "<p>Les frais dépendent de votre ville et du mode de livraison (domicile ou bureau). Ils s'affichent dans le formulaire avant de commander.</p>"
           }
         },
         "question_3": {
@@ -263,15 +268,108 @@
       ],
       "settings": {
         "eyebrow": "Vos questions",
-        "heading": "Questions fréquentes",
-        "color_scheme": "alt"
+        "heading": "Questions [fréquentes]",
+        "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Produits testés & approuvés"
+          }
+        },
+        "m4": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
+      }
+    },
+    "reels": {
+      "type": "video-reels",
+      "blocks": {
+        "r0": {
+          "type": "reel",
+          "settings": {
+            "author": "@amina",
+            "caption": "Mes jambes après la crème 😍"
+          }
+        },
+        "r1": {
+          "type": "reel",
+          "settings": {
+            "author": "@mahamat",
+            "caption": "Résultat après 7 jours de bandes"
+          }
+        },
+        "r2": {
+          "type": "reel",
+          "settings": {
+            "author": "@zara",
+            "caption": "Ma routine cheveux au romarin"
+          }
+        },
+        "r3": {
+          "type": "reel",
+          "settings": {
+            "author": "@djimet",
+            "caption": "Fini le dos voûté au bureau"
+          }
+        }
+      },
+      "block_order": [
+        "r0",
+        "r1",
+        "r2",
+        "r3"
+      ],
+      "settings": {
+        "eyebrow": "Vu sur TikTok",
+        "heading": "Elles l'ont [testé pour vous]",
+        "text": "De vraies clientes, de vrais résultats.",
+        "color_scheme": "default"
       }
     }
   },
   "order": [
     "hero",
+    "marquee",
     "trust",
     "products",
+    "reels",
     "how",
     "why",
     "reviews",

@@ -27,6 +27,11 @@
     --color-accent-hover: {{ settings.color_accent | color_darken: 8 }};
     --color-accent-soft: {{ settings.color_accent | color_modify: 'alpha', 0.12 }};
     --color-accent-text: {{ settings.color_accent_text }};
+    --color-accent-2: {{ settings.color_accent_2 }};
+    --color-accent-glow: {{ settings.color_accent | color_modify: 'alpha', 0.35 }};
+    --color-secondary-text: {{ settings.color_secondary }};
+    --grad: linear-gradient(120deg, {{ settings.color_accent }} 0%, {{ settings.color_accent_2 }} 100%);
+    --grad-soft: linear-gradient(135deg, {{ settings.color_background_alt }} 0%, {{ settings.color_background }} 60%, {{ settings.color_secondary | color_modify: 'alpha', 0.12 }} 100%);
     --color-secondary: {{ settings.color_secondary }};
     --color-secondary-soft: {{ settings.color_secondary | color_modify: 'alpha', 0.18 }};
     --color-dark: {{ settings.color_dark }};

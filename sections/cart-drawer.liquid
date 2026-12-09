@@ -23,9 +23,9 @@
               </div>
               <div class="cart-line__actions">
                 <div class="qty qty--sm">
-                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | minus: 1 }}" aria-label="{{ 'products.product.quantity_decrease' | t }}">{% render 'icon', name: 'minus', size: 14 %}</button>
+                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | minus: 1 }}" aria-label="{{ 'products.product.quantity_decrease' | t }}">{% render 'icon', name: 'minus', px: 14 %}</button>
                   <span class="qty__value">{{ item.quantity }}</span>
-                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | plus: 1 }}" aria-label="{{ 'products.product.quantity_increase' | t }}">{% render 'icon', name: 'plus', size: 14 %}</button>
+                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | plus: 1 }}" aria-label="{{ 'products.product.quantity_increase' | t }}">{% render 'icon', name: 'plus', px: 14 %}</button>
                 </div>
                 <button type="button" class="link-btn" data-line-change="{{ forloop.index }}" data-quantity="0">{{ 'cart.remove' | t }}</button>
               </div>
@@ -43,14 +43,14 @@
         <p class="drawer__taxes">{{ 'cart.shipping_at_checkout' | t }}</p>
         <form action="{{ routes.cart_url }}" method="post">
           <button type="submit" name="checkout" class="btn btn--primary btn--full btn--lg">
-            {%- if settings.cod_enabled -%}{% render 'icon', name: 'cash', size: 20 %} {{ 'cart.checkout_cod' | t }}{%- else -%}{% render 'icon', name: 'lock', size: 18 %} {{ 'cart.checkout' | t }}{%- endif -%}
+            {%- if settings.cod_enabled -%}{% render 'icon', name: 'cash', px: 20 %} {{ 'cart.checkout_cod' | t }}{%- else -%}{% render 'icon', name: 'lock', px: 18 %} {{ 'cart.checkout' | t }}{%- endif -%}
           </button>
         </form>
-        {%- if settings.cod_enabled -%}<p class="drawer__cod">{% render 'icon', name: 'check-circle', size: 16 %} {{ 'cod.cart_reassurance' | t }}</p>{%- endif -%}
+        {%- if settings.cod_enabled -%}<p class="drawer__cod">{% render 'icon', name: 'check-circle', px: 16 %} {{ 'cod.cart_reassurance' | t }}</p>{%- endif -%}
       </div>
     {%- else -%}
       <div class="drawer__empty">
-        {% render 'icon', name: 'cart', size: 48 %}
+        {% render 'icon', name: 'cart', px: 48 %}
         <p>{{ 'cart.empty' | t }}</p>
         <a href="{{ routes.all_products_collection_url }}" class="btn btn--primary">{{ 'cart.continue' | t }}</a>
       </div>

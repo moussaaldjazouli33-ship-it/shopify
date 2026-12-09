@@ -15,7 +15,9 @@
     "rights": "Tous droits réservés.",
     "search": "Recherche",
     "verified_buyer": "Achat vérifié",
-    "view_all": "Tout voir"
+    "view_all": "Tout voir",
+    "sound": "Activer le son",
+    "add_video": "Ajoutez votre vidéo"
   },
   "cart": {
     "title": "Votre panier",
@@ -36,7 +38,7 @@
     "badge_cod_text": "Payez en espèces à la réception",
     "badge_cod_title": "Paiement à la livraison",
     "cart_reassurance": "Aucun paiement en ligne : vous payez au livreur.",
-    "delivery_desk": "Bureau (stop desk)",
+    "delivery_desk": "Point de retrait",
     "delivery_home": "À domicile",
     "delivery_type": "Mode de livraison",
     "name": "Nom et prénom",
@@ -44,7 +46,7 @@
     "phone": "Numéro de téléphone",
     "quantity": "Quantité",
     "shipping": "Livraison",
-    "shipping_choose": "Choisissez votre wilaya",
+    "shipping_choose": "Choisissez votre province",
     "subtotal": "Produit",
     "total": "Total à payer",
     "invalid_phone": "Veuillez saisir un numéro de téléphone valide.",

@@ -4,7 +4,7 @@
     {%- for block in section.blocks -%}
       <p class="announcement__item{% if forloop.first %} is-active{% endif %}" {{ block.shopify_attributes }}>
         {%- if block.settings.link != blank -%}<a href="{{ block.settings.link }}">{%- endif -%}
-        {% render 'icon', name: block.settings.icon, size: 16 %} {{ block.settings.text }}
+        {% render 'icon', name: block.settings.icon, px: 16 %} {{ block.settings.text }}
         {%- if block.settings.link != blank -%}</a>{%- endif -%}
       </p>
     {%- endfor -%}
@@ -27,7 +27,7 @@
           { "value": "truck", "label": "Livraison" }, { "value": "cash", "label": "Paiement" },
           { "value": "gift", "label": "Cadeau" }, { "value": "sparkle", "label": "Étincelle" },
           { "value": "clock", "label": "Horloge" }, { "value": "heart", "label": "Cœur" } ] },
-        { "type": "text", "id": "text", "label": "Texte", "default": "Livraison dans les 58 wilayas" },
+        { "type": "text", "id": "text", "label": "Texte", "default": "Livraison partout au Tchad" },
         { "type": "url", "id": "link", "label": "Lien" }
       ]
     }

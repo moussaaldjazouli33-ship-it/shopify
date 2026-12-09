@@ -283,7 +283,7 @@
       var last = parts.join(' ') || first;
       var city = form.elements.city.value.trim();
       var address = form.elements.address.value.trim();
-      var deliveryLabel = s.delivery === 'desk' ? 'Bureau (stop desk)' : 'Domicile';
+      var deliveryLabel = s.delivery === 'desk' ? 'Point de retrait' : 'Domicile';
 
       btn.classList.add('is-loading');
       btn.disabled = true;
@@ -304,7 +304,7 @@
               'Mode de paiement': 'Paiement à la livraison',
               'Nom': name,
               'Téléphone': phoneValue,
-              'Wilaya': s.region,
+              'Province': s.region,
               'Commune': city,
               'Adresse': address,
               'Livraison': deliveryLabel,
@@ -359,4 +359,51 @@
   $$('[data-mobile-nav] a').forEach(function (a) {
     a.addEventListener('click', function () { a.closest('details').removeAttribute('open'); });
   });
+  /* ---------- Apparition au défilement ---------- */
+  var reveals = $$('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    var groups = new Map();
+    reveals.forEach(function (el) {
+      var parent = el.parentElement;
+      var i = groups.get(parent) || 0;
+      el.style.setProperty('--delay', Math.min(i, 6) * 0.09 + 's');
+      groups.set(parent, i + 1);
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-visible'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    reveals.forEach(function (el) { io.observe(el); });
+  } else {
+    reveals.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  /* ---------- En-tête : ombre au défilement ---------- */
+  var header = $('[data-header]');
+  if (header) {
+    var onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 10); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Vidéos : son et lecture à l'écran ---------- */
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-reel-sound]');
+    if (!btn) return;
+    var video = btn.parentElement.querySelector('video');
+    if (!video) return;
+    $$('[data-reels] video').forEach(function (v) { if (v !== video) v.muted = true; });
+    video.muted = !video.muted;
+    if (!video.muted) video.play();
+  });
+  if ('IntersectionObserver' in window) {
+    var vio = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else { v.pause(); }
+      });
+    }, { threshold: 0.25 });
+    $$('video[autoplay]').forEach(function (v) { vio.observe(v); });
+  }
 })();

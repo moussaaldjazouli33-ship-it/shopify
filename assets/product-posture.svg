@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Correcteur de posture">
+  <defs>
+    <linearGradient id="pskin" x1="0" x2="1"><stop offset="0" stop-color="#E9C2A6"/><stop offset=".5" stop-color="#F6D9C4"/><stop offset="1" stop-color="#DDB091"/></linearGradient>
+    <linearGradient id="pstrap" x1="0" x2="1"><stop offset="0" stop-color="#2A1A2E"/><stop offset="1" stop-color="#4E3555"/></linearGradient>
+    <radialGradient id="pglow"><stop offset="0" stop-color="#EDE4FA"/><stop offset="1" stop-color="#EDE4FA" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pfade" x1="0" y1="0" x2="0" y2="1"><stop offset=".7" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="pmask"><rect width="800" height="800" fill="url(#pfade)"/></mask>
+    <filter id="psh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#3B2A55" flood-opacity=".22"/></filter>
+  </defs>
+  <circle cx="400" cy="420" r="330" fill="url(#pglow)"/>
+  <g filter="url(#psh)" mask="url(#pmask)">
+    <path d="M360 150c0-30 80-30 80 0v60c40 6 120 20 150 40 30 20 40 60 40 100v330H170V350c0-40 10-80 40-100 30-20 110-34 150-40z" fill="url(#pskin)"/>
+    <path d="M400 230v470" stroke="#C99A7C" stroke-width="4" opacity=".6"/>
+    <path d="M300 330c30 20 40 40 40 60M500 330c-30 20-40 40-40 60" stroke="#C99A7C" stroke-width="4" fill="none" opacity=".5"/>
+    <path d="M232 262c40-10 90-6 110 30l40 120c4 12-6 20-18 16L250 380c-40-14-58-104-18-118z" fill="url(#pstrap)"/>
+    <path d="M568 262c-40-10-90-6-110 30l-40 120c-4 12 6 20 18 16l114-48c40-14 58-104 18-118z" fill="url(#pstrap)"/>
+    <rect x="340" y="380" width="120" height="160" rx="22" fill="url(#pstrap)"/>
+    <rect x="356" y="396" width="88" height="128" rx="14" fill="none" stroke="#E5486F" stroke-width="3" stroke-dasharray="7 6"/>
+    <text x="400" y="468" text-anchor="middle" font-family="Georgia,serif" font-size="24" font-style="italic" fill="#FFD3DD">Éclat</text>
+    <path d="M250 300c30 0 70 10 86 40M550 300c-30 0-70 10-86 40" stroke="#E5486F" stroke-width="3" stroke-dasharray="7 6" fill="none"/>
+  </g>
+  <g stroke="#9B7BD4" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8">
+    <path d="M140 300c-20 40-20 80 0 120M660 300c20 40 20 80 0 120"/>
+    <path d="M128 300l12-14 14 10M672 300l-12-14-14 10"/>
+  </g>
+  <g fill="#9B7BD4"><path d="M660 180l8 20 20 8-20 8-8 20-8-20-20-8 20-8z"/><path d="M150 560l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#E5486F"/></g>
+</svg>

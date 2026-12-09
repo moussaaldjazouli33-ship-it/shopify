@@ -1,7 +1,7 @@
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width page-width--narrow section__inner text-center">
-    {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
-    {%- if section.settings.heading != blank -%}<h2 class="section__title">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{{ section.settings.eyebrow }}</p>{%- endif -%}
+    {%- if section.settings.heading != blank -%}<h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>{%- endif -%}
     <div class="rte section__lead">{{ section.settings.text }}</div>
     {%- if section.settings.button_label != blank -%}
       <a class="btn btn--primary" href="{{ section.settings.button_link | default: '#commander' }}">{{ section.settings.button_label }}</a>

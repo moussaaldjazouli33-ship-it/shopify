@@ -1,0 +1,9 @@
+{%- comment -%}
+  Image affichée tant que le produit n'a pas de photo dans Shopify.
+  Usage : {% render 'product-fallback-image', product: product, class: 'x', art_index: 0, position: 0 %}
+{%- endcomment -%}
+{%- capture list -%}{% render 'fallback-list', product: product, art_index: art_index %}{%- endcapture -%}
+{%- assign files = list | strip | split: ',' -%}
+{%- assign pos = position | default: 0 -%}
+{%- assign file = files[pos] | default: files[0] -%}
+<img src="{{ file | asset_url }}" alt="{{ product.title | default: '' | escape }}" class="fallback-art{% if file contains '.jpg' %} fallback-art--photo{% endif %} {{ class }}" width="800" height="800" loading="lazy">

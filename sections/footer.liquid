@@ -21,7 +21,7 @@
                 {%- for network in networks -%}
                   {%- assign key = 'social_' | append: network -%}
                   {%- if settings[key] != blank -%}
-                    <li><a href="{{ settings[key] }}" target="_blank" rel="noopener" aria-label="{{ network | capitalize }}">{% render 'icon', name: network, size: 20 %}</a></li>
+                    <li><a href="{{ settings[key] }}" target="_blank" rel="noopener" aria-label="{{ network | capitalize }}">{% render 'icon', name: network, px: 20 %}</a></li>
                   {%- endif -%}
                 {%- endfor -%}
               </ul>
@@ -33,9 +33,9 @@
             {%- when 'contact' -%}
               <p class="footer__heading">{{ block.settings.title }}</p>
               <ul class="footer__links">
-                {%- if block.settings.phone != blank -%}<li><a href="tel:{{ block.settings.phone | remove: ' ' }}">{% render 'icon', name: 'phone', size: 16 %} {{ block.settings.phone }}</a></li>{%- endif -%}
+                {%- if block.settings.phone != blank -%}<li><a href="tel:{{ block.settings.phone | remove: ' ' }}">{% render 'icon', name: 'phone', px: 16 %} {{ block.settings.phone }}</a></li>{%- endif -%}
                 {%- if block.settings.email != blank -%}<li><a href="mailto:{{ block.settings.email }}">{{ block.settings.email }}</a></li>{%- endif -%}
-                {%- if block.settings.hours != blank -%}<li>{% render 'icon', name: 'clock', size: 16 %} {{ block.settings.hours }}</li>{%- endif -%}
+                {%- if block.settings.hours != blank -%}<li>{% render 'icon', name: 'clock', px: 16 %} {{ block.settings.hours }}</li>{%- endif -%}
               </ul>
           {%- endcase -%}
         </div>
@@ -45,7 +45,7 @@
     <div class="footer__bottom">
       <p>&copy; {{ 'now' | date: '%Y' }} {{ shop.name | link_to: routes.root_url }}. {{ 'general.rights' | t }}</p>
       <ul class="footer__payments">
-        {%- if settings.cod_enabled -%}<li class="pay-cod">{% render 'icon', name: 'cash', size: 18 %} {{ 'cod.badge_cod_title' | t }}</li>{%- endif -%}
+        {%- if settings.cod_enabled -%}<li class="pay-cod">{% render 'icon', name: 'cash', px: 18 %} {{ 'cod.badge_cod_title' | t }}</li>{%- endif -%}
         {%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag: class: 'payment-icon' }}</li>{%- endfor -%}
       </ul>
     </div>
@@ -60,7 +60,7 @@
   "settings": [
     { "type": "header", "content": "Bandeau de réassurance" },
     { "type": "text", "id": "delivery_title", "label": "Livraison – titre", "default": "Livraison rapide" },
-    { "type": "text", "id": "delivery_text", "label": "Livraison – texte", "default": "Partout en Algérie, 2 à 5 jours" },
+    { "type": "text", "id": "delivery_text", "label": "Livraison – texte", "default": "N'Djamena 24-48h · provinces 3-7 j" },
     { "type": "text", "id": "support_title", "label": "Service client – titre", "default": "Service client" },
     { "type": "text", "id": "support_text", "label": "Service client – texte", "default": "À votre écoute 7j/7" },
     { "type": "text", "id": "return_title", "label": "Retour – titre", "default": "Échange garanti" },
@@ -77,9 +77,9 @@
     ]},
     { "type": "contact", "name": "Contact", "limit": 1, "settings": [
       { "type": "text", "id": "title", "label": "Titre", "default": "Contact" },
-      { "type": "text", "id": "phone", "label": "Téléphone", "default": "0555 00 00 00" },
+      { "type": "text", "id": "phone", "label": "Téléphone", "default": "+235 66 00 00 00" },
       { "type": "text", "id": "email", "label": "E-mail" },
-      { "type": "text", "id": "hours", "label": "Horaires", "default": "Sam – Jeu · 9h – 18h" }
+      { "type": "text", "id": "hours", "label": "Horaires", "default": "Lun – Sam · 8h – 18h" }
     ]}
   ]
 }

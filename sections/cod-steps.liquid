@@ -1,13 +1,13 @@
 <section class="section scheme-{{ section.settings.color_scheme }}">
   <div class="page-width section__inner">
     <div class="section__header">
-      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
-      <h2 class="section__title">{{ section.settings.heading }}</h2>
+      {%- if section.settings.eyebrow != blank -%}<p class="eyebrow" data-reveal>{{ section.settings.eyebrow }}</p>{%- endif -%}
+      <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
     </div>
     <ol class="steps">
       {%- for block in section.blocks -%}
-        <li class="steps__item" {{ block.shopify_attributes }}>
-          <span class="steps__icon">{% render 'icon', name: block.settings.icon, size: 30 %}<span class="steps__num">{{ forloop.index }}</span></span>
+        <li class="steps__item" data-reveal {{ block.shopify_attributes }}>
+          <span class="steps__icon">{% render 'icon', name: block.settings.icon, px: 30 %}<span class="steps__num">{{ forloop.index }}</span></span>
           <h3>{{ block.settings.title }}</h3>
           <p>{{ block.settings.text }}</p>
         </li>
@@ -40,13 +40,13 @@
         { "value": "cash", "label": "Paiement" }, { "value": "sparkle", "label": "Étincelle" }, { "value": "check-circle", "label": "Validation" },
         { "value": "droplet", "label": "Goutte" }, { "value": "clock", "label": "Horloge" }, { "value": "leaf", "label": "Feuille" }, { "value": "refresh", "label": "Répéter" }, { "value": "heart", "label": "Cœur" }, { "value": "sun", "label": "Soleil" } ] },
       { "type": "text", "id": "title", "label": "Titre", "default": "Remplissez le formulaire" },
-      { "type": "textarea", "id": "text", "label": "Texte", "default": "Nom, téléphone et wilaya : 30 secondes suffisent." }
+      { "type": "textarea", "id": "text", "label": "Texte", "default": "Nom, téléphone et ville : 30 secondes suffisent." }
     ]}
   ],
   "presets": [{ "name": "Étapes de commande", "blocks": [
     { "type": "step" },
     { "type": "step", "settings": { "icon": "phone", "title": "On vous appelle", "text": "Notre équipe confirme votre commande par téléphone sous 24h." } },
-    { "type": "step", "settings": { "icon": "truck", "title": "Livraison rapide", "text": "Votre colis arrive chez vous ou au bureau le plus proche en 2 à 5 jours." } },
+    { "type": "step", "settings": { "icon": "truck", "title": "Livraison rapide", "text": "Votre colis arrive chez vous ou au point de retrait le plus proche en 24 à 72h." } },
     { "type": "step", "settings": { "icon": "cash", "title": "Payez à la réception", "text": "Vérifiez votre colis, puis payez en espèces au livreur." } }
   ]}]
 }

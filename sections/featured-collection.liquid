@@ -1,16 +1,16 @@
 <section class="section scheme-{{ section.settings.color_scheme }}" id="produits">
   <div class="page-width section__inner">
     <div class="section__header">
-      <h2 class="section__title">{{ section.settings.heading }}</h2>
+      <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
     </div>
     <div class="grid grid--products">
       {%- assign source = section.settings.collection | default: collections.all -%}
       {%- if source.products.size > 0 -%}
         {%- for product in source.products limit: section.settings.limit -%}
-          {% render 'product-card', product: product %}
+          {% render 'product-card', product: product, index: forloop.index0 %}
         {%- endfor -%}
       {%- else -%}
-        {%- for i in (1..4) -%}{% render 'product-card', product: blank %}{%- endfor -%}
+        {%- for i in (1..4) -%}{% render 'product-card', product: blank, index: forloop.index0 %}{%- endfor -%}
       {%- endif -%}
     </div>
     {%- if section.settings.collection != blank and section.settings.show_view_all -%}

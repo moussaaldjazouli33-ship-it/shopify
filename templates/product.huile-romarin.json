@@ -87,7 +87,7 @@
           "settings": {
             "icon": "truck",
             "heading": "Livraison & paiement",
-            "content": "<p>Livraison dans les 58 wilayas en 2 à 5 jours ouvrés, à domicile ou au bureau (stop desk). Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+            "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
           }
         }
       },
@@ -128,8 +128,8 @@
           "type": "item",
           "settings": {
             "icon": "truck",
-            "title": "Livraison 58 wilayas",
-            "text": "À domicile ou au bureau"
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
           }
         },
         "item_2": {
@@ -156,7 +156,7 @@
         "item_3"
       ],
       "settings": {
-        "color_scheme": "alt"
+        "color_scheme": "default"
       }
     },
     "why": {
@@ -194,12 +194,13 @@
       ],
       "settings": {
         "eyebrow": "Pourquoi l'adopter",
-        "heading": "Le rituel naturel pour des cheveux plus forts",
+        "heading": "Le rituel naturel pour des cheveux [plus forts]",
         "text": "<p>Le romarin est utilisé depuis toujours pour prendre soin des cheveux. Associé à un massage régulier du cuir chevelu, il aide à garder des cheveux plus forts, plus brillants et moins cassants.</p>",
         "button_label": "Je commande",
         "button_link": "#commander",
         "image_position": "left",
-        "color_scheme": "default"
+        "color_scheme": "default",
+        "fallback_art": "romarin"
       }
     },
     "how": {
@@ -237,7 +238,7 @@
       ],
       "settings": {
         "eyebrow": "Simple et rapide",
-        "heading": "Comment l'utiliser ?",
+        "heading": "Comment [l'utiliser] ?",
         "button_label": "",
         "color_scheme": "alt"
       }
@@ -251,8 +252,8 @@
             "rating": 5,
             "title": "Mes cheveux cassent moins",
             "quote": "Après un mois, moins de cheveux dans la brosse et ils sont plus brillants.",
-            "author": "Amel",
-            "location": "Tizi Ouzou",
+            "author": "Halimé",
+            "location": "N'Djamena",
             "verified": true
           }
         },
@@ -262,8 +263,8 @@
             "rating": 5,
             "title": "Odeur agréable",
             "quote": "Je l'applique le soir avant de dormir, l'odeur est fraîche grâce au romarin.",
-            "author": "Rania",
-            "location": "Constantine",
+            "author": "Mariam",
+            "location": "Moundou",
             "verified": true
           }
         },
@@ -273,8 +274,8 @@
             "rating": 5,
             "title": "Je recommande",
             "quote": "Commande confirmée par téléphone, livrée à domicile en 4 jours.",
-            "author": "Hiba",
-            "location": "Béjaïa",
+            "author": "Ruth",
+            "location": "Doba",
             "verified": true
           }
         }
@@ -286,7 +287,7 @@
       ],
       "settings": {
         "eyebrow": "Avis clients",
-        "heading": "Ils l'ont adopté",
+        "heading": "Ils l'ont [adopté]",
         "average": 4.8,
         "summary": "avis de nos clients",
         "color_scheme": "default"
@@ -300,7 +301,7 @@
           "settings": {
             "icon": "box",
             "title": "Remplissez le formulaire",
-            "text": "Nom, téléphone et wilaya : 30 secondes suffisent."
+            "text": "Nom, téléphone et ville : 30 secondes suffisent."
           }
         },
         "step_1": {
@@ -316,7 +317,7 @@
           "settings": {
             "icon": "truck",
             "title": "Livraison rapide",
-            "text": "À domicile ou au bureau, en 2 à 5 jours."
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
           }
         },
         "step_3": {
@@ -330,7 +331,7 @@
       },
       "settings": {
         "eyebrow": "Paiement à la livraison",
-        "heading": "Comment commander ?",
+        "heading": "Commander en [4 étapes]",
         "button_label": "Je commande maintenant",
         "button_link": "#commander",
         "color_scheme": "dark"
@@ -390,13 +391,53 @@
       ],
       "settings": {
         "eyebrow": "Vos questions",
-        "heading": "Questions fréquentes",
+        "heading": "Questions [fréquentes]",
         "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
       }
     }
   },
   "order": [
     "main",
+    "marquee",
     "trust",
     "why",
     "how",
