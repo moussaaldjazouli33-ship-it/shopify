@@ -1,0 +1,251 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "Éclat",
+    "theme_version": "1.0.0",
+    "theme_author": "Éclat",
+    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/manual/online-store/themes"
+  },
+  {
+    "name": "Couleurs",
+    "settings": [
+      {
+        "type": "header",
+        "content": "Palette principale"
+      },
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "Fond",
+        "default": "#FBF7F3"
+      },
+      {
+        "type": "color",
+        "id": "color_background_alt",
+        "label": "Fond secondaire (sections alternées)",
+        "default": "#F3E9E2"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Texte",
+        "default": "#2E3330"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Accent (boutons, prix)",
+        "default": "#B9776A"
+      },
+      {
+        "type": "color",
+        "id": "color_accent_text",
+        "label": "Texte sur accent",
+        "default": "#FFFFFF"
+      },
+      {
+        "type": "color",
+        "id": "color_secondary",
+        "label": "Couleur secondaire (sauge)",
+        "default": "#8FA596"
+      },
+      {
+        "type": "color",
+        "id": "color_dark",
+        "label": "Fond sombre",
+        "default": "#2E3330"
+      }
+    ]
+  },
+  {
+    "name": "Typographie",
+    "settings": [
+      {
+        "type": "font_picker",
+        "id": "type_heading_font",
+        "label": "Police des titres",
+        "default": "playfair_display_n4"
+      },
+      {
+        "type": "font_picker",
+        "id": "type_body_font",
+        "label": "Police du texte",
+        "default": "assistant_n4"
+      },
+      {
+        "type": "range",
+        "id": "heading_scale",
+        "label": "Taille des titres",
+        "min": 80,
+        "max": 130,
+        "step": 5,
+        "unit": "%",
+        "default": 100
+      }
+    ]
+  },
+  {
+    "name": "Mise en page",
+    "settings": [
+      {
+        "type": "range",
+        "id": "page_width",
+        "label": "Largeur de page",
+        "min": 1000,
+        "max": 1600,
+        "step": 20,
+        "unit": "px",
+        "default": 1240
+      },
+      {
+        "type": "range",
+        "id": "border_radius",
+        "label": "Arrondi des images et cartes",
+        "min": 0,
+        "max": 32,
+        "step": 2,
+        "unit": "px",
+        "default": 16
+      },
+      {
+        "type": "range",
+        "id": "button_radius",
+        "label": "Arrondi des boutons",
+        "min": 0,
+        "max": 40,
+        "step": 2,
+        "unit": "px",
+        "default": 40
+      }
+    ]
+  },
+  {
+    "name": "Panier",
+    "settings": [
+      {
+        "type": "select",
+        "id": "cart_type",
+        "label": "Type de panier",
+        "options": [
+          {
+            "value": "drawer",
+            "label": "Tiroir latéral"
+          },
+          {
+            "value": "page",
+            "label": "Page panier"
+          }
+        ],
+        "default": "drawer"
+      },
+      {
+        "type": "number",
+        "id": "free_shipping_threshold",
+        "label": "Seuil de livraison offerte",
+        "info": "Montant dans la devise de la boutique. Laisser 0 pour masquer la barre de progression.",
+        "default": 0
+      },
+      {
+        "type": "checkbox",
+        "id": "show_cart_note",
+        "label": "Afficher la note de commande",
+        "default": false
+      }
+    ]
+  },
+  {
+    "name": "Paiement à la livraison",
+    "settings": [
+      {
+        "type": "paragraph",
+        "content": "Pour encaisser à la livraison, activez aussi « Paiement à la livraison (COD) » dans Paramètres › Paiements › Moyens de paiement manuels."
+      },
+      {
+        "type": "checkbox",
+        "id": "cod_enabled",
+        "label": "Afficher les mentions « Paiement à la livraison » (panier, pied de page)",
+        "default": true
+      },
+      {
+        "type": "text",
+        "id": "cod_country_code",
+        "label": "Code pays de livraison (ISO)",
+        "default": "DZ",
+        "info": "Ex. : DZ, MA, TN, FR"
+      },
+      {
+        "type": "text",
+        "id": "cod_region_label",
+        "label": "Nom de la région",
+        "default": "Wilaya"
+      },
+      {
+        "type": "text",
+        "id": "cod_city_label",
+        "label": "Nom de la ville",
+        "default": "Commune"
+      },
+      {
+        "type": "textarea",
+        "id": "cod_regions",
+        "label": "Liste des régions",
+        "info": "Une par ligne. Frais optionnels : « Nom | domicile | bureau ». Sans frais, ceux du bloc formulaire s'appliquent.",
+        "default": "01 - Adrar | 1200 | 900\n02 - Chlef\n03 - Laghouat\n04 - Oum El Bouaghi\n05 - Batna\n06 - Béjaïa\n07 - Biskra\n08 - Béchar\n09 - Blida\n10 - Bouira\n11 - Tamanrasset | 1200 | 900\n12 - Tébessa\n13 - Tlemcen\n14 - Tiaret\n15 - Tizi Ouzou\n16 - Alger | 400 | 300\n17 - Djelfa\n18 - Jijel\n19 - Sétif\n20 - Saïda\n21 - Skikda\n22 - Sidi Bel Abbès\n23 - Annaba\n24 - Guelma\n25 - Constantine\n26 - Médéa\n27 - Mostaganem\n28 - M'Sila\n29 - Mascara\n30 - Ouargla\n31 - Oran\n32 - El Bayadh\n33 - Illizi | 1200 | 900\n34 - Bordj Bou Arréridj\n35 - Boumerdès\n36 - El Tarf\n37 - Tindouf | 1200 | 900\n38 - Tissemsilt\n39 - El Oued\n40 - Khenchela\n41 - Souk Ahras\n42 - Tipaza\n43 - Mila\n44 - Aïn Defla\n45 - Naâma\n46 - Aïn Témouchent\n47 - Ghardaïa\n48 - Relizane\n49 - Timimoun | 1200 | 900\n50 - Bordj Badji Mokhtar | 1200 | 900\n51 - Ouled Djellal\n52 - Béni Abbès | 1200 | 900\n53 - In Salah | 1200 | 900\n54 - In Guezzam | 1200 | 900\n55 - Touggourt\n56 - Djanet | 1200 | 900\n57 - El M'Ghair\n58 - El Meniaa"
+      },
+      {
+        "type": "text",
+        "id": "cod_phone_pattern",
+        "label": "Format du téléphone (expression régulière)",
+        "default": "^(\\+213|00213|0)(5|6|7)[0-9]{8}$",
+        "info": "Laisser vide pour accepter tout numéro."
+      }
+    ]
+  },
+  {
+    "name": "Réseaux sociaux",
+    "settings": [
+      {
+        "type": "text",
+        "id": "social_instagram",
+        "label": "Instagram",
+        "placeholder": "https://instagram.com/..."
+      },
+      {
+        "type": "text",
+        "id": "social_tiktok",
+        "label": "TikTok",
+        "placeholder": "https://tiktok.com/@..."
+      },
+      {
+        "type": "text",
+        "id": "social_facebook",
+        "label": "Facebook",
+        "placeholder": "https://facebook.com/..."
+      },
+      {
+        "type": "text",
+        "id": "social_youtube",
+        "label": "YouTube",
+        "placeholder": "https://youtube.com/..."
+      },
+      {
+        "type": "text",
+        "id": "social_pinterest",
+        "label": "Pinterest",
+        "placeholder": "https://pinterest.com/..."
+      }
+    ]
+  },
+  {
+    "name": "Favicon",
+    "settings": [
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Image favicon",
+        "info": "32 × 32 px recommandé"
+      }
+    ]
+  }
+]

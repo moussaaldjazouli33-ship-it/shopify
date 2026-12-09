@@ -1,0 +1,117 @@
+{
+  "accessibility": {
+    "skip_to_content": "Aller au contenu"
+  },
+  "general": {
+    "account": "Mon compte",
+    "cart": "Panier",
+    "close": "Fermer",
+    "compare": "Comparer avant / après",
+    "menu": "Menu",
+    "next": "Suivant",
+    "previous": "Précédent",
+    "page": "Page {{ page }}",
+    "pagination": "Pagination",
+    "rights": "Tous droits réservés.",
+    "search": "Recherche",
+    "verified_buyer": "Achat vérifié",
+    "view_all": "Tout voir"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "checkout": "Passer la commande",
+    "checkout_cod": "Commander – Paiement à la livraison",
+    "continue": "Continuer mes achats",
+    "empty": "Votre panier est vide.",
+    "free_shipping_reached": "Bravo ! La livraison est offerte.",
+    "free_shipping_remaining_html": "Plus que <strong>{{ amount }}</strong> pour la livraison offerte",
+    "note": "Note de commande",
+    "remove": "Retirer",
+    "shipping_at_checkout": "Frais de livraison calculés à l'étape suivante.",
+    "subtotal": "Sous-total",
+    "update": "Mettre à jour"
+  },
+  "cod": {
+    "address": "Adresse (quartier, rue…)",
+    "badge_cod_text": "Payez en espèces à la réception",
+    "badge_cod_title": "Paiement à la livraison",
+    "cart_reassurance": "Aucun paiement en ligne : vous payez au livreur.",
+    "delivery_desk": "Bureau (stop desk)",
+    "delivery_home": "À domicile",
+    "delivery_type": "Mode de livraison",
+    "name": "Nom et prénom",
+    "order_now": "Commander",
+    "phone": "Numéro de téléphone",
+    "quantity": "Quantité",
+    "shipping": "Livraison",
+    "shipping_choose": "Choisissez votre wilaya",
+    "subtotal": "Produit",
+    "total": "Total à payer",
+    "invalid_phone": "Veuillez saisir un numéro de téléphone valide.",
+    "required": "Veuillez remplir les champs obligatoires.",
+    "free": "Gratuite"
+  },
+  "collections": {
+    "all": "Toutes nos collections",
+    "empty": "Aucun produit dans cette collection."
+  },
+  "contact": {
+    "message": "Votre message",
+    "send": "Envoyer",
+    "success": "Merci ! Nous vous répondrons très vite."
+  },
+  "newsletter": {
+    "button": "S'inscrire",
+    "label": "Votre e-mail",
+    "success": "Merci pour votre inscription !"
+  },
+  "onboarding": {
+    "product_title": "Votre produit",
+    "product_text": "Choisissez un produit dans les réglages de cette section."
+  },
+  "password": {
+    "enter": "Entrer",
+    "label": "Mot de passe",
+    "title": "Bientôt disponible"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "Ajouter au panier",
+      "error": "Une erreur est survenue, veuillez réessayer.",
+      "from_price": "À partir de {{ price }}",
+      "in_stock": "En stock, expédié sous 24h",
+      "low_stock": {
+        "one": "Plus que {{ count }} en stock !",
+        "other": "Plus que {{ count }} en stock !"
+      },
+      "media": "Afficher l'image {{ index }}",
+      "on_sale": "Promo",
+      "quantity": "Quantité",
+      "quantity_decrease": "Diminuer la quantité",
+      "quantity_increase": "Augmenter la quantité",
+      "rating": "Note : {{ rating }} sur 5",
+      "regular_price": "Prix habituel",
+      "reviews_count": {
+        "one": "{{ count }} avis",
+        "other": "{{ count }} avis"
+      },
+      "shipping_policy_html": "<a href=\"{{ link }}\">Frais d'expédition</a> calculés à l'étape suivante.",
+      "sold_out": "Épuisé",
+      "taxes_included": "Taxes incluses.",
+      "unavailable": "Indisponible"
+    }
+  },
+  "search": {
+    "placeholder": "Rechercher un produit…",
+    "results_count": {
+      "one": "{{ count }} résultat pour « {{ terms }} »",
+      "other": "{{ count }} résultats pour « {{ terms }} »"
+    }
+  },
+  "templates": {
+    "404": {
+      "title": "Page introuvable",
+      "subtext": "La page que vous cherchez n'existe pas ou a été déplacée."
+    }
+  }
+}

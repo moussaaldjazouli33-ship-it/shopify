@@ -1,0 +1,748 @@
+{%- liquid
+  assign current_variant = product.selected_or_first_available_variant
+-%}
+<div class="section scheme-{{ section.settings.color_scheme }}{% if section.settings.sticky_info %} product--sticky{% endif %}">
+  <div class="page-width section__inner section__inner--tight">
+    {% render 'product-main', product: product, section: section, is_main: true %}
+  </div>
+</div>
+
+{%- if section.settings.sticky_bar -%}
+  <div class="sticky-cta" data-sticky-cta hidden>
+    <div class="sticky-cta__info">
+      <span class="sticky-cta__title">{{ product.title | escape }}</span>
+      <span class="sticky-cta__price" data-sticky-price>{{ current_variant.price | money }}</span>
+    </div>
+    <button type="button" class="btn btn--primary" data-sticky-cta-button {% unless current_variant.available %}disabled{% endunless %}>
+      {%- if current_variant.available -%}{{ 'cod.order_now' | t }}{%- else -%}{{ 'products.product.sold_out' | t }}{%- endif -%}
+    </button>
+  </div>
+{%- endif -%}
+
+{%- comment -%} Données structurées pour Google {%- endcomment -%}
+<script type="application/ld+json">
+  {{ product | structured_data }}
+</script>
+
+{% schema %}
+{
+  "name": "Fiche produit",
+  "tag": "section",
+  "class": "section-main-product",
+  "settings": [
+    {
+      "type": "select",
+      "id": "color_scheme",
+      "label": "Couleurs",
+      "options": [
+        {
+          "value": "default",
+          "label": "Défaut"
+        },
+        {
+          "value": "alt",
+          "label": "Fond secondaire"
+        }
+      ],
+      "default": "default"
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_info",
+      "label": "Infos fixes au défilement (ordinateur)",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "sticky_bar",
+      "label": "Barre « Commander » fixe sur mobile",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "@app"
+    },
+    {
+      "type": "badge",
+      "name": "Badge",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Texte",
+          "default": "N°1 des ventes · Formule naturelle"
+        }
+      ]
+    },
+    {
+      "type": "title",
+      "name": "Titre",
+      "limit": 1
+    },
+    {
+      "type": "rating",
+      "name": "Note clients",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "paragraph",
+          "content": "Utilise les métachamps d'avis (reviews.rating) s'ils existent, sinon les valeurs ci-dessous."
+        },
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Note",
+          "min": 1,
+          "max": 5,
+          "step": 0.1,
+          "default": 4.8
+        },
+        {
+          "type": "number",
+          "id": "count",
+          "label": "Nombre d'avis",
+          "default": 1287
+        }
+      ]
+    },
+    {
+      "type": "price",
+      "name": "Prix",
+      "limit": 1
+    },
+    {
+      "type": "description",
+      "name": "Description",
+      "limit": 1
+    },
+    {
+      "type": "text",
+      "name": "Texte",
+      "settings": [
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Texte",
+          "default": "<p>Un soin concentré qui révèle l'éclat naturel de votre peau dès les premières applications.</p>"
+        }
+      ]
+    },
+    {
+      "type": "benefits",
+      "name": "Liste de bénéfices",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "items",
+          "label": "Bénéfices (un par ligne)",
+          "default": "Hydratation intense pendant 24h\nRéduit les ridules en 4 semaines\nIngrédients 98 % d'origine naturelle\nConvient à tous les types de peau"
+        }
+      ]
+    },
+    {
+      "type": "variant_picker",
+      "name": "Sélecteur de variantes",
+      "limit": 1
+    },
+    {
+      "type": "stock",
+      "name": "Indicateur de stock",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "range",
+          "id": "threshold",
+          "label": "Seuil de stock faible",
+          "min": 1,
+          "max": 50,
+          "step": 1,
+          "default": 10
+        }
+      ]
+    },
+    {
+      "type": "cod_form",
+      "name": "Formulaire COD (paiement à la livraison)",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Titre",
+          "default": "Commandez maintenant"
+        },
+        {
+          "type": "text",
+          "id": "subheading",
+          "label": "Sous-titre",
+          "default": "Paiement à la livraison · Vous payez à la réception"
+        },
+        {
+          "type": "text",
+          "id": "button_label",
+          "label": "Texte du bouton",
+          "default": "Je commande – Paiement à la livraison"
+        },
+        {
+          "type": "text",
+          "id": "note",
+          "label": "Mention sous le bouton",
+          "default": "Aucun paiement en ligne. Un conseiller vous appelle pour confirmer."
+        },
+        {
+          "type": "checkbox",
+          "id": "address_required",
+          "label": "Adresse obligatoire",
+          "default": false
+        },
+        {
+          "type": "checkbox",
+          "id": "show_delivery_type",
+          "label": "Choix domicile / bureau (stop desk)",
+          "default": true
+        },
+        {
+          "type": "number",
+          "id": "fee_home",
+          "label": "Frais de livraison à domicile par défaut",
+          "default": 600
+        },
+        {
+          "type": "number",
+          "id": "fee_desk",
+          "label": "Frais de livraison en bureau par défaut",
+          "default": 400
+        },
+        {
+          "type": "paragraph",
+          "content": "Les frais affichés sont indicatifs : configurez les mêmes tarifs dans Paramètres › Expédition et livraison pour qu'ils correspondent au paiement."
+        },
+        {
+          "type": "checkbox",
+          "id": "clear_cart",
+          "label": "Vider le panier avant la commande (achat direct)",
+          "default": true
+        },
+        {
+          "type": "header",
+          "content": "Offres groupées"
+        },
+        {
+          "type": "checkbox",
+          "id": "show_bundles",
+          "label": "Afficher les offres 1 / 2 / 3 produits",
+          "default": false,
+          "info": "Créez une réduction automatique correspondante (Réductions › Montant sur les produits, quantité minimale) pour que le prix au paiement corresponde."
+        },
+        {
+          "type": "text",
+          "id": "bundle_1_label",
+          "label": "Offre 1",
+          "default": "1 produit"
+        },
+        {
+          "type": "text",
+          "id": "bundle_2_label",
+          "label": "Offre 2",
+          "default": "2 produits"
+        },
+        {
+          "type": "range",
+          "id": "bundle_2_discount",
+          "label": "Réduction offre 2",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "%",
+          "default": 10
+        },
+        {
+          "type": "text",
+          "id": "bundle_2_tag",
+          "label": "Étiquette offre 2",
+          "default": "Populaire"
+        },
+        {
+          "type": "text",
+          "id": "bundle_3_label",
+          "label": "Offre 3",
+          "default": "3 produits"
+        },
+        {
+          "type": "range",
+          "id": "bundle_3_discount",
+          "label": "Réduction offre 3",
+          "min": 0,
+          "max": 50,
+          "step": 1,
+          "unit": "%",
+          "default": 20
+        },
+        {
+          "type": "text",
+          "id": "bundle_3_tag",
+          "label": "Étiquette offre 3",
+          "default": "Meilleure offre"
+        }
+      ]
+    },
+    {
+      "type": "buy_buttons",
+      "name": "Boutons d'achat (panier)",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "checkbox",
+          "id": "show_quantity",
+          "label": "Afficher la quantité",
+          "default": true
+        },
+        {
+          "type": "checkbox",
+          "id": "show_dynamic_checkout",
+          "label": "Afficher les boutons de paiement express",
+          "default": false
+        },
+        {
+          "type": "text",
+          "id": "guarantee",
+          "label": "Garantie",
+          "default": "Satisfaite ou remboursée sous 30 jours"
+        }
+      ]
+    },
+    {
+      "type": "whatsapp",
+      "name": "Bouton WhatsApp",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "phone",
+          "label": "Numéro WhatsApp (format international)",
+          "placeholder": "213555123456"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Texte du bouton",
+          "default": "Commander via WhatsApp"
+        },
+        {
+          "type": "text",
+          "id": "message",
+          "label": "Message pré-rempli",
+          "default": "Bonjour, je souhaite commander :"
+        }
+      ]
+    },
+    {
+      "type": "cod_badges",
+      "name": "Badges paiement & livraison",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "text",
+          "id": "delivery_title",
+          "label": "Titre livraison",
+          "default": "Livraison 58 wilayas"
+        },
+        {
+          "type": "text",
+          "id": "delivery_text",
+          "label": "Texte livraison",
+          "default": "Expédié sous 24h · 2 à 5 jours"
+        },
+        {
+          "type": "text",
+          "id": "return_title",
+          "label": "Titre retour",
+          "default": "Échange facile"
+        },
+        {
+          "type": "text",
+          "id": "return_text",
+          "label": "Texte retour",
+          "default": "Vérifiez le colis avant de payer"
+        }
+      ]
+    },
+    {
+      "type": "trust",
+      "name": "Icônes de confiance",
+      "limit": 1,
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon_1",
+          "label": "Icône 1",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Feuille / naturel"
+            },
+            {
+              "value": "shield",
+              "label": "Bouclier / garantie"
+            },
+            {
+              "value": "truck",
+              "label": "Camion / livraison"
+            },
+            {
+              "value": "cash",
+              "label": "Billet / paiement livraison"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "check-circle",
+              "label": "Validation"
+            },
+            {
+              "value": "droplet",
+              "label": "Goutte / hydratation"
+            },
+            {
+              "value": "rabbit",
+              "label": "Lapin / cruelty free"
+            },
+            {
+              "value": "flask",
+              "label": "Flacon / testé"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil / SPF"
+            },
+            {
+              "value": "lock",
+              "label": "Cadenas"
+            },
+            {
+              "value": "gift",
+              "label": "Cadeau"
+            },
+            {
+              "value": "recycle",
+              "label": "Recyclable"
+            },
+            {
+              "value": "refresh",
+              "label": "Retour / échange"
+            },
+            {
+              "value": "phone",
+              "label": "Téléphone"
+            },
+            {
+              "value": "clock",
+              "label": "Horloge"
+            },
+            {
+              "value": "box",
+              "label": "Colis"
+            }
+          ],
+          "default": "leaf"
+        },
+        {
+          "type": "text",
+          "id": "text_1",
+          "label": "Texte 1",
+          "default": "Ingrédients naturels"
+        },
+        {
+          "type": "select",
+          "id": "icon_2",
+          "label": "Icône 2",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Feuille / naturel"
+            },
+            {
+              "value": "shield",
+              "label": "Bouclier / garantie"
+            },
+            {
+              "value": "truck",
+              "label": "Camion / livraison"
+            },
+            {
+              "value": "cash",
+              "label": "Billet / paiement livraison"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "check-circle",
+              "label": "Validation"
+            },
+            {
+              "value": "droplet",
+              "label": "Goutte / hydratation"
+            },
+            {
+              "value": "rabbit",
+              "label": "Lapin / cruelty free"
+            },
+            {
+              "value": "flask",
+              "label": "Flacon / testé"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil / SPF"
+            },
+            {
+              "value": "lock",
+              "label": "Cadenas"
+            },
+            {
+              "value": "gift",
+              "label": "Cadeau"
+            },
+            {
+              "value": "recycle",
+              "label": "Recyclable"
+            },
+            {
+              "value": "refresh",
+              "label": "Retour / échange"
+            },
+            {
+              "value": "phone",
+              "label": "Téléphone"
+            },
+            {
+              "value": "clock",
+              "label": "Horloge"
+            },
+            {
+              "value": "box",
+              "label": "Colis"
+            }
+          ],
+          "default": "rabbit"
+        },
+        {
+          "type": "text",
+          "id": "text_2",
+          "label": "Texte 2",
+          "default": "Non testé sur les animaux"
+        },
+        {
+          "type": "select",
+          "id": "icon_3",
+          "label": "Icône 3",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Feuille / naturel"
+            },
+            {
+              "value": "shield",
+              "label": "Bouclier / garantie"
+            },
+            {
+              "value": "truck",
+              "label": "Camion / livraison"
+            },
+            {
+              "value": "cash",
+              "label": "Billet / paiement livraison"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "check-circle",
+              "label": "Validation"
+            },
+            {
+              "value": "droplet",
+              "label": "Goutte / hydratation"
+            },
+            {
+              "value": "rabbit",
+              "label": "Lapin / cruelty free"
+            },
+            {
+              "value": "flask",
+              "label": "Flacon / testé"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil / SPF"
+            },
+            {
+              "value": "lock",
+              "label": "Cadenas"
+            },
+            {
+              "value": "gift",
+              "label": "Cadeau"
+            },
+            {
+              "value": "recycle",
+              "label": "Recyclable"
+            },
+            {
+              "value": "refresh",
+              "label": "Retour / échange"
+            },
+            {
+              "value": "phone",
+              "label": "Téléphone"
+            },
+            {
+              "value": "clock",
+              "label": "Horloge"
+            },
+            {
+              "value": "box",
+              "label": "Colis"
+            }
+          ],
+          "default": "flask"
+        },
+        {
+          "type": "text",
+          "id": "text_3",
+          "label": "Texte 3",
+          "default": "Testé dermatologiquement"
+        }
+      ]
+    },
+    {
+      "type": "collapsible",
+      "name": "Onglet dépliant",
+      "settings": [
+        {
+          "type": "select",
+          "id": "icon",
+          "label": "Icône",
+          "options": [
+            {
+              "value": "leaf",
+              "label": "Feuille / naturel"
+            },
+            {
+              "value": "shield",
+              "label": "Bouclier / garantie"
+            },
+            {
+              "value": "truck",
+              "label": "Camion / livraison"
+            },
+            {
+              "value": "cash",
+              "label": "Billet / paiement livraison"
+            },
+            {
+              "value": "heart",
+              "label": "Cœur"
+            },
+            {
+              "value": "sparkle",
+              "label": "Étincelle"
+            },
+            {
+              "value": "check-circle",
+              "label": "Validation"
+            },
+            {
+              "value": "droplet",
+              "label": "Goutte / hydratation"
+            },
+            {
+              "value": "rabbit",
+              "label": "Lapin / cruelty free"
+            },
+            {
+              "value": "flask",
+              "label": "Flacon / testé"
+            },
+            {
+              "value": "sun",
+              "label": "Soleil / SPF"
+            },
+            {
+              "value": "lock",
+              "label": "Cadenas"
+            },
+            {
+              "value": "gift",
+              "label": "Cadeau"
+            },
+            {
+              "value": "recycle",
+              "label": "Recyclable"
+            },
+            {
+              "value": "refresh",
+              "label": "Retour / échange"
+            },
+            {
+              "value": "phone",
+              "label": "Téléphone"
+            },
+            {
+              "value": "clock",
+              "label": "Horloge"
+            },
+            {
+              "value": "box",
+              "label": "Colis"
+            }
+          ],
+          "default": "leaf"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Titre",
+          "default": "Ingrédients"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Contenu",
+          "default": "<p>Acide hyaluronique, niacinamide 5 %, aloe vera bio, vitamine E.</p>"
+        },
+        {
+          "type": "page",
+          "id": "page",
+          "label": "Contenu d'une page (optionnel)"
+        },
+        {
+          "type": "checkbox",
+          "id": "open",
+          "label": "Ouvert par défaut",
+          "default": false
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

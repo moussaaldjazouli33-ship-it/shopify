@@ -1,0 +1,35 @@
+{%- comment -%} Usage : {% render 'product-card', product: product %} {%- endcomment -%}
+<div class="card">
+  <a href="{{ product.url | default: '#' }}" class="card__media">
+    {%- if product.featured_media -%}
+      {{ product.featured_media | image_url: width: 800 | image_tag:
+        loading: 'lazy',
+        sizes: '(min-width: 990px) 25vw, 50vw',
+        widths: '300, 400, 600, 800',
+        alt: product.featured_media.alt | default: product.title | escape
+      }}
+      {%- if product.media[1] -%}
+        {{ product.media[1] | image_url: width: 800 | image_tag:
+          loading: 'lazy',
+          class: 'card__media-hover',
+          sizes: '(min-width: 990px) 25vw, 50vw',
+          widths: '300, 400, 600, 800',
+          alt: ''
+        }}
+      {%- endif -%}
+    {%- else -%}
+      {{ 'product-1' | placeholder_svg_tag: 'placeholder' }}
+    {%- endif -%}
+    {%- if product.available == false -%}
+      <span class="card__tag">{{ 'products.product.sold_out' | t }}</span>
+    {%- elsif product.compare_at_price > product.price -%}
+      <span class="card__tag card__tag--sale">{{ 'products.product.on_sale' | t }}</span>
+    {%- endif -%}
+  </a>
+  <div class="card__info">
+    <h3 class="card__title"><a href="{{ product.url | default: '#' }}">{{ product.title | default: 'Votre produit' }}</a></h3>
+    {%- if product.id -%}
+      {% render 'price', product: product, show_from: true %}
+    {%- endif -%}
+  </div>
+</div>

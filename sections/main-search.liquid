@@ -1,0 +1,29 @@
+{%- paginate search.results by 12 -%}
+<div class="section">
+  <div class="page-width section__inner section__inner--tight">
+    <h1 class="section__title text-center">{{ 'general.search' | t }}</h1>
+    <form action="{{ routes.search_url }}" method="get" role="search" class="search-form">
+      <input type="search" name="q" value="{{ search.terms | escape }}" placeholder="{{ 'search.placeholder' | t }}" aria-label="{{ 'general.search' | t }}">
+      <input type="hidden" name="options[prefix]" value="last">
+      <button type="submit" class="btn btn--primary">{% render 'icon', name: 'search', size: 18 %}</button>
+    </form>
+    {%- if search.performed -%}
+      <p class="text-center">{{ 'search.results_count' | t: count: search.results_count, terms: search.terms }}</p>
+      <div class="grid grid--products">
+        {%- for item in search.results -%}
+          {%- if item.object_type == 'product' -%}
+            {% render 'product-card', product: item %}
+          {%- else -%}
+            <a class="card search-result" href="{{ item.url }}"><div class="card__info"><h3 class="card__title">{{ item.title }}</h3><p>{{ item.content | strip_html | truncate: 120 }}</p></div></a>
+          {%- endif -%}
+        {%- endfor -%}
+      </div>
+      {% render 'pagination', paginate: paginate %}
+    {%- endif -%}
+  </div>
+</div>
+{%- endpaginate -%}
+
+{% schema %}
+{ "name": "Recherche", "tag": "section", "class": "section-main-search" }
+{% endschema %}

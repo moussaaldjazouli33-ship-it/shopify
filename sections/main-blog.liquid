@@ -1,0 +1,25 @@
+{%- paginate blog.articles by 9 -%}
+<div class="section">
+  <div class="page-width section__inner section__inner--tight">
+    <h1 class="section__title text-center">{{ blog.title | escape }}</h1>
+    <div class="grid grid--3">
+      {%- for article in blog.articles -%}
+        <a class="card" href="{{ article.url }}">
+          <div class="card__media">
+            {%- if article.image -%}{{ article.image | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 33vw, 100vw' }}{%- else -%}{{ 'image' | placeholder_svg_tag: 'placeholder' }}{%- endif -%}
+          </div>
+          <div class="card__info">
+            <p class="eyebrow">{{ article.published_at | time_tag: format: 'date' }}</p>
+            <h2 class="card__title">{{ article.title | escape }}</h2>
+            <p>{{ article.excerpt_or_content | strip_html | truncate: 140 }}</p>
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+    {% render 'pagination', paginate: paginate %}
+  </div>
+</div>
+{%- endpaginate -%}
+{% schema %}
+{ "name": "Blog", "tag": "section", "class": "section-main-blog" }
+{% endschema %}

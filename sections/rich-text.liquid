@@ -1,0 +1,28 @@
+<section class="section scheme-{{ section.settings.color_scheme }}">
+  <div class="page-width page-width--narrow section__inner text-center">
+    {%- if section.settings.eyebrow != blank -%}<p class="eyebrow">{{ section.settings.eyebrow }}</p>{%- endif -%}
+    {%- if section.settings.heading != blank -%}<h2 class="section__title">{{ section.settings.heading }}</h2>{%- endif -%}
+    <div class="rte section__lead">{{ section.settings.text }}</div>
+    {%- if section.settings.button_label != blank -%}
+      <a class="btn btn--primary" href="{{ section.settings.button_link | default: '#commander' }}">{{ section.settings.button_label }}</a>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Texte enrichi",
+  "tag": "div",
+  "class": "section-rich-text",
+  "settings": [
+    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [
+      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "accent", "label": "Accent" }, { "value": "dark", "label": "Sombre" } ] },
+    { "type": "text", "id": "eyebrow", "label": "Sur-titre", "default": "Notre promesse" },
+    { "type": "text", "id": "heading", "label": "Titre", "default": "La beauté naturelle, sans compromis" },
+    { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Nous sélectionnons des ingrédients efficaces et sûrs pour créer des soins qui font vraiment la différence.</p>" },
+    { "type": "text", "id": "button_label", "label": "Texte du bouton" },
+    { "type": "url", "id": "button_link", "label": "Lien du bouton" }
+  ],
+  "presets": [{ "name": "Texte enrichi" }]
+}
+{% endschema %}

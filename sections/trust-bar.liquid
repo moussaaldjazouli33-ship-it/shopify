@@ -1,0 +1,41 @@
+<div class="trust-bar scheme-{{ section.settings.color_scheme }}">
+  <ul class="page-width trust-bar__list">
+    {%- for block in section.blocks -%}
+      <li {{ block.shopify_attributes }}>
+        {% render 'icon', name: block.settings.icon, size: 28 %}
+        <span><strong>{{ block.settings.title }}</strong>{% if block.settings.text != blank %}<small>{{ block.settings.text }}</small>{% endif %}</span>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+
+{% schema %}
+{
+  "name": "Bandeau de confiance",
+  "tag": "div",
+  "class": "section-trust-bar",
+  "max_blocks": 6,
+  "settings": [
+    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [
+      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" }, { "value": "accent", "label": "Accent" }, { "value": "dark", "label": "Sombre" } ] }
+  ],
+  "blocks": [
+    { "type": "item", "name": "Élément", "settings": [
+      { "type": "select", "id": "icon", "label": "Icône", "default": "cash", "options": [
+        { "value": "cash", "label": "Paiement à la livraison" }, { "value": "truck", "label": "Livraison" },
+        { "value": "leaf", "label": "Naturel" }, { "value": "rabbit", "label": "Cruelty free" },
+        { "value": "flask", "label": "Testé" }, { "value": "shield", "label": "Garantie" },
+        { "value": "refresh", "label": "Échange" }, { "value": "phone", "label": "Service client" },
+        { "value": "heart", "label": "Cœur" }, { "value": "droplet", "label": "Hydratation" } ] },
+      { "type": "text", "id": "title", "label": "Titre", "default": "Paiement à la livraison" },
+      { "type": "text", "id": "text", "label": "Texte", "default": "Payez en espèces à la réception" }
+    ]}
+  ],
+  "presets": [{ "name": "Bandeau de confiance", "blocks": [
+    { "type": "item" },
+    { "type": "item", "settings": { "icon": "truck", "title": "Livraison 58 wilayas", "text": "À domicile ou au bureau" } },
+    { "type": "item", "settings": { "icon": "leaf", "title": "Formule naturelle", "text": "Sans parabènes ni sulfates" } },
+    { "type": "item", "settings": { "icon": "shield", "title": "Qualité garantie", "text": "Produit authentique" } }
+  ]}]
+}
+{% endschema %}

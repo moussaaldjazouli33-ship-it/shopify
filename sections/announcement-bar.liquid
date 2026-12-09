@@ -1,0 +1,37 @@
+{%- if section.blocks.size > 0 -%}
+<div class="announcement" data-announcement>
+  <div class="announcement__track">
+    {%- for block in section.blocks -%}
+      <p class="announcement__item{% if forloop.first %} is-active{% endif %}" {{ block.shopify_attributes }}>
+        {%- if block.settings.link != blank -%}<a href="{{ block.settings.link }}">{%- endif -%}
+        {% render 'icon', name: block.settings.icon, size: 16 %} {{ block.settings.text }}
+        {%- if block.settings.link != blank -%}</a>{%- endif -%}
+      </p>
+    {%- endfor -%}
+  </div>
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Barre d'annonce",
+  "tag": "div",
+  "class": "section-announcement",
+  "max_blocks": 4,
+  "blocks": [
+    {
+      "type": "announcement",
+      "name": "Annonce",
+      "settings": [
+        { "type": "select", "id": "icon", "label": "Icône", "default": "truck", "options": [
+          { "value": "truck", "label": "Livraison" }, { "value": "cash", "label": "Paiement" },
+          { "value": "gift", "label": "Cadeau" }, { "value": "sparkle", "label": "Étincelle" },
+          { "value": "clock", "label": "Horloge" }, { "value": "heart", "label": "Cœur" } ] },
+        { "type": "text", "id": "text", "label": "Texte", "default": "Livraison dans les 58 wilayas" },
+        { "type": "url", "id": "link", "label": "Lien" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Barre d'annonce", "blocks": [{ "type": "announcement" }] }]
+}
+{% endschema %}

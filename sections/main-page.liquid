@@ -1,0 +1,9 @@
+<div class="section">
+  <div class="page-width page-width--narrow section__inner section__inner--tight">
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    <div class="rte">{{ page.content }}</div>
+  </div>
+</div>
+{% schema %}
+{ "name": "Page", "tag": "section", "class": "section-main-page" }
+{% endschema %}

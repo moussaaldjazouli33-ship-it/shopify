@@ -1,0 +1,11 @@
+<div class="section">
+  <div class="page-width page-width--narrow section__inner text-center">
+    <p class="eyebrow">404</p>
+    <h1 class="page-title">{{ 'templates.404.title' | t }}</h1>
+    <p>{{ 'templates.404.subtext' | t }}</p>
+    <a href="{{ routes.root_url }}" class="btn btn--primary">{{ 'cart.continue' | t }}</a>
+  </div>
+</div>
+{% schema %}
+{ "name": "404", "tag": "section", "class": "section-404" }
+{% endschema %}

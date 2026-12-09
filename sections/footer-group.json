@@ -1,0 +1,16 @@
+{
+  "type": "footer",
+  "name": "Groupe pied de page",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand": { "type": "brand", "settings": {} },
+        "menu": { "type": "menu", "settings": { "title": "Informations", "menu": "footer" } },
+        "contact": { "type": "contact", "settings": {} }
+      },
+      "block_order": ["brand", "menu", "contact"]
+    }
+  },
+  "order": ["footer"]
+}

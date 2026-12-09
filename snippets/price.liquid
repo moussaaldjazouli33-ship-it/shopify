@@ -1,0 +1,31 @@
+{%- comment -%}
+  Usage : {% render 'price', product: product, variant: variant, show_from: true %}
+{%- endcomment -%}
+{%- liquid
+  if variant == blank
+    assign variant = product.selected_or_first_available_variant
+  endif
+  assign price = variant.price
+  assign compare = variant.compare_at_price
+  if show_from and product.price_varies
+    assign price = product.price_min
+    assign compare = blank
+  endif
+-%}
+<div class="price{% if compare > price %} price--sale{% endif %}">
+  {%- if show_from and product.price_varies -%}
+    {%- assign price_formatted = price | money -%}
+    <span class="price__current">{{ 'products.product.from_price' | t: price: price_formatted }}</span>
+  {%- else -%}
+    <span class="price__current">{{ price | money }}</span>
+  {%- endif -%}
+  {%- if compare > price -%}
+    <s class="price__compare"><span class="visually-hidden">{{ 'products.product.regular_price' | t }}</span>{{ compare | money }}</s>
+    <span class="price__badge">-{{ compare | minus: price | times: 100 | divided_by: compare }}%</span>
+  {%- endif -%}
+  {%- if variant.unit_price_measurement -%}
+    <small class="price__unit">
+      {{ variant.unit_price | money }}/{% if variant.unit_price_measurement.reference_value != 1 %}{{ variant.unit_price_measurement.reference_value }}{% endif %}{{ variant.unit_price_measurement.reference_unit }}
+    </small>
+  {%- endif -%}
+</div>

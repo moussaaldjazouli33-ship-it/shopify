@@ -1,0 +1,23 @@
+<div class="section">
+  <div class="page-width section__inner section__inner--tight">
+    <h1 class="section__title text-center">{{ 'collections.all' | t }}</h1>
+    <div class="grid grid--products">
+      {%- for collection in collections -%}
+        <a class="collection-card" href="{{ collection.url }}">
+          <div class="card__media">
+            {%- if collection.featured_image -%}
+              {{ collection.featured_image | image_url: width: 700 | image_tag: loading: 'lazy', sizes: '(min-width: 990px) 25vw, 50vw' }}
+            {%- else -%}
+              {{ 'collection-1' | placeholder_svg_tag: 'placeholder' }}
+            {%- endif -%}
+          </div>
+          <h2 class="card__title">{{ collection.title }} {% render 'icon', name: 'arrow', size: 16 %}</h2>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{ "name": "Liste des collections", "tag": "section", "class": "section-list-collections" }
+{% endschema %}

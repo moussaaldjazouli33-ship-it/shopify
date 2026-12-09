@@ -1,0 +1,29 @@
+{%- paginate collection.products by section.settings.per_page -%}
+<div class="section">
+  <div class="page-width section__inner section__inner--tight">
+    <header class="section__header">
+      <h1 class="section__title">{{ collection.title | escape }}</h1>
+      {%- if collection.description != blank -%}<div class="rte section__lead">{{ collection.description }}</div>{%- endif -%}
+    </header>
+    {%- if collection.products.size > 0 -%}
+      <div class="grid grid--products">
+        {%- for product in collection.products -%}{% render 'product-card', product: product %}{%- endfor -%}
+      </div>
+      {% render 'pagination', paginate: paginate %}
+    {%- else -%}
+      <p class="text-center">{{ 'collections.empty' | t }}</p>
+    {%- endif -%}
+  </div>
+</div>
+{%- endpaginate -%}
+
+{% schema %}
+{
+  "name": "Collection",
+  "tag": "section",
+  "class": "section-main-collection",
+  "settings": [
+    { "type": "range", "id": "per_page", "label": "Produits par page", "min": 4, "max": 24, "step": 4, "default": 12 }
+  ]
+}
+{% endschema %}

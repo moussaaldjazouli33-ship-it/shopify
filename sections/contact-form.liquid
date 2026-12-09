@@ -1,0 +1,27 @@
+<div class="section">
+  <div class="page-width page-width--narrow section__inner section__inner--tight">
+    {%- if section.settings.heading != blank -%}<h2 class="section__title text-center">{{ section.settings.heading }}</h2>{%- endif -%}
+    {%- form 'contact', class: 'contact-form' -%}
+      {%- if form.posted_successfully? -%}
+        <p class="form-success">{% render 'icon', name: 'check-circle', size: 18 %} {{ 'contact.success' | t }}</p>
+      {%- endif -%}
+      {{ form.errors | default_errors }}
+      <div class="cod__grid">
+        <input type="text" name="contact[name]" placeholder="{{ 'cod.name' | t }}" aria-label="{{ 'cod.name' | t }}" autocomplete="name">
+        <input type="tel" name="contact[phone]" placeholder="{{ 'cod.phone' | t }}" aria-label="{{ 'cod.phone' | t }}" autocomplete="tel">
+      </div>
+      <input type="email" name="contact[email]" placeholder="E-mail *" aria-label="E-mail" required autocomplete="email">
+      <textarea name="contact[body]" rows="5" placeholder="{{ 'contact.message' | t }}" aria-label="{{ 'contact.message' | t }}"></textarea>
+      <button type="submit" class="btn btn--primary">{{ 'contact.send' | t }}</button>
+    {%- endform -%}
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Formulaire de contact",
+  "tag": "section",
+  "class": "section-contact",
+  "settings": [{ "type": "text", "id": "heading", "label": "Titre", "default": "Contactez-nous" }],
+  "presets": [{ "name": "Formulaire de contact" }]
+}
+{% endschema %}

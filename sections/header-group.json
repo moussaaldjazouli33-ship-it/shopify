@@ -1,0 +1,16 @@
+{
+  "type": "header",
+  "name": "Groupe en-tête",
+  "sections": {
+    "announcement": {
+      "type": "announcement-bar",
+      "blocks": {
+        "a1": { "type": "announcement", "settings": { "icon": "cash", "text": "Paiement à la livraison partout en Algérie" } },
+        "a2": { "type": "announcement", "settings": { "icon": "truck", "text": "Livraison rapide dans les 58 wilayas" } }
+      },
+      "block_order": ["a1", "a2"]
+    },
+    "header": { "type": "header", "settings": {} }
+  },
+  "order": ["announcement", "header"]
+}

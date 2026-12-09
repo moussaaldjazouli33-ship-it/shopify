@@ -1,0 +1,7 @@
+{%- comment -%} Usage : {% render 'stars', rating: 4.8 %} {%- endcomment -%}
+{%- assign rating = rating | default: 5 | times: 1.0 -%}
+{%- assign pct = rating | divided_by: 5.0 | times: 100 | round -%}
+<span class="stars" style="--rating: {{ pct }}%;" role="img" aria-label="{{ 'products.product.rating' | t: rating: rating }}">
+  <span class="stars__bg">{% for i in (1..5) %}{% render 'icon', name: 'star', size: 16 %}{% endfor %}</span>
+  <span class="stars__fg">{% for i in (1..5) %}{% render 'icon', name: 'star', size: 16 %}{% endfor %}</span>
+</span>

@@ -1,0 +1,36 @@
+<section class="section scheme-{{ section.settings.color_scheme }}">
+  <div class="page-width section__inner">
+    <div class="section__header">
+      <h2 class="section__title">{{ section.settings.heading }}</h2>
+    </div>
+    <div class="grid grid--products">
+      {%- if section.settings.collection != blank -%}
+        {%- for product in section.settings.collection.products limit: section.settings.limit -%}
+          {% render 'product-card', product: product %}
+        {%- endfor -%}
+      {%- else -%}
+        {%- for i in (1..4) -%}{% render 'product-card', product: blank %}{%- endfor -%}
+      {%- endif -%}
+    </div>
+    {%- if section.settings.collection != blank and section.settings.show_view_all -%}
+      <div class="section__footer"><a class="btn btn--outline" href="{{ section.settings.collection.url }}">{{ 'general.view_all' | t }}</a></div>
+    {%- endif -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Collection en vedette",
+  "tag": "div",
+  "class": "section-featured-collection",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Titre", "default": "Complétez votre routine" },
+    { "type": "collection", "id": "collection", "label": "Collection" },
+    { "type": "range", "id": "limit", "label": "Nombre de produits", "min": 2, "max": 12, "step": 1, "default": 4 },
+    { "type": "checkbox", "id": "show_view_all", "label": "Bouton « Tout voir »", "default": true },
+    { "type": "select", "id": "color_scheme", "label": "Couleurs", "default": "default", "options": [
+      { "value": "default", "label": "Défaut" }, { "value": "alt", "label": "Fond secondaire" } ] }
+  ],
+  "presets": [{ "name": "Collection en vedette" }]
+}
+{% endschema %}

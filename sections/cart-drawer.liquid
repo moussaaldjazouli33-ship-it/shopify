@@ -1,0 +1,67 @@
+<div class="drawer" id="CartDrawer" data-cart-drawer data-count="{{ cart.item_count }}" aria-hidden="true">
+  <div class="drawer__overlay" data-drawer-close></div>
+  <aside class="drawer__panel" role="dialog" aria-modal="true" aria-label="{{ 'cart.title' | t }}" tabindex="-1">
+    <div class="drawer__header">
+      <p class="drawer__title">{{ 'cart.title' | t }} <span>({{ cart.item_count }})</span></p>
+      <button type="button" class="drawer__close" data-drawer-close aria-label="{{ 'general.close' | t }}">{% render 'icon', name: 'close' %}</button>
+    </div>
+
+    {%- if cart.item_count > 0 -%}
+      {% render 'free-shipping-bar' %}
+      <ul class="cart-lines">
+        {%- for item in cart.items -%}
+          <li class="cart-line">
+            <a href="{{ item.url }}" class="cart-line__media">
+              {%- if item.image -%}{{ item.image | image_url: width: 160 | image_tag: loading: 'lazy', alt: item.title | escape }}{%- endif -%}
+            </a>
+            <div class="cart-line__info">
+              <a href="{{ item.url }}" class="cart-line__title">{{ item.product.title | escape }}</a>
+              {%- unless item.product.has_only_default_variant -%}<p class="cart-line__variant">{{ item.variant.title }}</p>{%- endunless -%}
+              <div class="cart-line__price">
+                {%- if item.original_line_price > item.final_line_price -%}<s>{{ item.original_line_price | money }}</s>{%- endif -%}
+                <span>{{ item.final_line_price | money }}</span>
+              </div>
+              <div class="cart-line__actions">
+                <div class="qty qty--sm">
+                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | minus: 1 }}" aria-label="{{ 'products.product.quantity_decrease' | t }}">{% render 'icon', name: 'minus', size: 14 %}</button>
+                  <span class="qty__value">{{ item.quantity }}</span>
+                  <button type="button" class="qty__btn" data-line-change="{{ forloop.index }}" data-quantity="{{ item.quantity | plus: 1 }}" aria-label="{{ 'products.product.quantity_increase' | t }}">{% render 'icon', name: 'plus', size: 14 %}</button>
+                </div>
+                <button type="button" class="link-btn" data-line-change="{{ forloop.index }}" data-quantity="0">{{ 'cart.remove' | t }}</button>
+              </div>
+            </div>
+          </li>
+        {%- endfor -%}
+      </ul>
+      <div class="drawer__footer">
+        {%- if cart.cart_level_discount_applications.size > 0 -%}
+          {%- for discount in cart.cart_level_discount_applications -%}
+            <p class="drawer__row drawer__row--discount"><span>{{ discount.title }}</span><span>-{{ discount.total_allocated_amount | money }}</span></p>
+          {%- endfor -%}
+        {%- endif -%}
+        <p class="drawer__row drawer__total"><span>{{ 'cart.subtotal' | t }}</span><span>{{ cart.total_price | money_with_currency }}</span></p>
+        <p class="drawer__taxes">{{ 'cart.shipping_at_checkout' | t }}</p>
+        <form action="{{ routes.cart_url }}" method="post">
+          <button type="submit" name="checkout" class="btn btn--primary btn--full btn--lg">
+            {%- if settings.cod_enabled -%}{% render 'icon', name: 'cash', size: 20 %} {{ 'cart.checkout_cod' | t }}{%- else -%}{% render 'icon', name: 'lock', size: 18 %} {{ 'cart.checkout' | t }}{%- endif -%}
+          </button>
+        </form>
+        {%- if settings.cod_enabled -%}<p class="drawer__cod">{% render 'icon', name: 'check-circle', size: 16 %} {{ 'cod.cart_reassurance' | t }}</p>{%- endif -%}
+      </div>
+    {%- else -%}
+      <div class="drawer__empty">
+        {% render 'icon', name: 'cart', size: 48 %}
+        <p>{{ 'cart.empty' | t }}</p>
+        <a href="{{ routes.all_products_collection_url }}" class="btn btn--primary">{{ 'cart.continue' | t }}</a>
+      </div>
+    {%- endif -%}
+  </aside>
+</div>
+
+{% schema %}
+{
+  "name": "Tiroir panier",
+  "tag": "div",
+  "class": "section-cart-drawer"
+}
+{% endschema %}

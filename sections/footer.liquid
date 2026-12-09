@@ -1,0 +1,86 @@
+<footer class="footer scheme-dark">
+  <div class="page-width">
+    {%- if settings.cod_enabled -%}
+      <ul class="footer__reassurance">
+        <li>{% render 'icon', name: 'cash' %}<span><strong>{{ 'cod.badge_cod_title' | t }}</strong>{{ 'cod.badge_cod_text' | t }}</span></li>
+        <li>{% render 'icon', name: 'truck' %}<span><strong>{{ section.settings.delivery_title }}</strong>{{ section.settings.delivery_text }}</span></li>
+        <li>{% render 'icon', name: 'phone' %}<span><strong>{{ section.settings.support_title }}</strong>{{ section.settings.support_text }}</span></li>
+        <li>{% render 'icon', name: 'refresh' %}<span><strong>{{ section.settings.return_title }}</strong>{{ section.settings.return_text }}</span></li>
+      </ul>
+    {%- endif -%}
+
+    <div class="footer__grid">
+      {%- for block in section.blocks -%}
+        <div class="footer__col" {{ block.shopify_attributes }}>
+          {%- case block.type -%}
+            {%- when 'brand' -%}
+              <p class="footer__brand">{{ block.settings.title | default: shop.name }}</p>
+              <div class="rte">{{ block.settings.text }}</div>
+              <ul class="social">
+                {%- assign networks = 'instagram,tiktok,facebook,youtube,pinterest' | split: ',' -%}
+                {%- for network in networks -%}
+                  {%- assign key = 'social_' | append: network -%}
+                  {%- if settings[key] != blank -%}
+                    <li><a href="{{ settings[key] }}" target="_blank" rel="noopener" aria-label="{{ network | capitalize }}">{% render 'icon', name: network, size: 20 %}</a></li>
+                  {%- endif -%}
+                {%- endfor -%}
+              </ul>
+            {%- when 'menu' -%}
+              <p class="footer__heading">{{ block.settings.title }}</p>
+              <ul class="footer__links">
+                {%- for link in block.settings.menu.links -%}<li><a href="{{ link.url }}">{{ link.title }}</a></li>{%- endfor -%}
+              </ul>
+            {%- when 'contact' -%}
+              <p class="footer__heading">{{ block.settings.title }}</p>
+              <ul class="footer__links">
+                {%- if block.settings.phone != blank -%}<li><a href="tel:{{ block.settings.phone | remove: ' ' }}">{% render 'icon', name: 'phone', size: 16 %} {{ block.settings.phone }}</a></li>{%- endif -%}
+                {%- if block.settings.email != blank -%}<li><a href="mailto:{{ block.settings.email }}">{{ block.settings.email }}</a></li>{%- endif -%}
+                {%- if block.settings.hours != blank -%}<li>{% render 'icon', name: 'clock', size: 16 %} {{ block.settings.hours }}</li>{%- endif -%}
+              </ul>
+          {%- endcase -%}
+        </div>
+      {%- endfor -%}
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; {{ 'now' | date: '%Y' }} {{ shop.name | link_to: routes.root_url }}. {{ 'general.rights' | t }}</p>
+      <ul class="footer__payments">
+        {%- if settings.cod_enabled -%}<li class="pay-cod">{% render 'icon', name: 'cash', size: 18 %} {{ 'cod.badge_cod_title' | t }}</li>{%- endif -%}
+        {%- for type in shop.enabled_payment_types -%}<li>{{ type | payment_type_svg_tag: class: 'payment-icon' }}</li>{%- endfor -%}
+      </ul>
+    </div>
+  </div>
+</footer>
+
+{% schema %}
+{
+  "name": "Pied de page",
+  "tag": "div",
+  "class": "section-footer",
+  "settings": [
+    { "type": "header", "content": "Bandeau de réassurance" },
+    { "type": "text", "id": "delivery_title", "label": "Livraison – titre", "default": "Livraison rapide" },
+    { "type": "text", "id": "delivery_text", "label": "Livraison – texte", "default": "Partout en Algérie, 2 à 5 jours" },
+    { "type": "text", "id": "support_title", "label": "Service client – titre", "default": "Service client" },
+    { "type": "text", "id": "support_text", "label": "Service client – texte", "default": "À votre écoute 7j/7" },
+    { "type": "text", "id": "return_title", "label": "Retour – titre", "default": "Échange garanti" },
+    { "type": "text", "id": "return_text", "label": "Retour – texte", "default": "Produit non conforme ? On l'échange" }
+  ],
+  "blocks": [
+    { "type": "brand", "name": "Marque", "limit": 1, "settings": [
+      { "type": "text", "id": "title", "label": "Titre" },
+      { "type": "richtext", "id": "text", "label": "Texte", "default": "<p>Des soins efficaces et naturels, formulés pour révéler votre beauté au quotidien.</p>" }
+    ]},
+    { "type": "menu", "name": "Menu", "settings": [
+      { "type": "text", "id": "title", "label": "Titre", "default": "Informations" },
+      { "type": "link_list", "id": "menu", "label": "Menu", "default": "footer" }
+    ]},
+    { "type": "contact", "name": "Contact", "limit": 1, "settings": [
+      { "type": "text", "id": "title", "label": "Titre", "default": "Contact" },
+      { "type": "text", "id": "phone", "label": "Téléphone", "default": "0555 00 00 00" },
+      { "type": "text", "id": "email", "label": "E-mail" },
+      { "type": "text", "id": "hours", "label": "Horaires", "default": "Sam – Jeu · 9h – 18h" }
+    ]}
+  ]
+}
+{% endschema %}

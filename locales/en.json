@@ -1,0 +1,117 @@
+{
+  "accessibility": {
+    "skip_to_content": "Skip to content"
+  },
+  "general": {
+    "account": "Account",
+    "cart": "Cart",
+    "close": "Close",
+    "compare": "Compare before / after",
+    "menu": "Menu",
+    "next": "Next",
+    "previous": "Previous",
+    "page": "Page {{ page }}",
+    "pagination": "Pagination",
+    "rights": "All rights reserved.",
+    "search": "Search",
+    "verified_buyer": "Verified buyer",
+    "view_all": "View all"
+  },
+  "cart": {
+    "title": "Your cart",
+    "checkout": "Check out",
+    "checkout_cod": "Order – Cash on delivery",
+    "continue": "Continue shopping",
+    "empty": "Your cart is empty.",
+    "free_shipping_reached": "You've unlocked free shipping!",
+    "free_shipping_remaining_html": "Only <strong>{{ amount }}</strong> away from free shipping",
+    "note": "Order note",
+    "remove": "Remove",
+    "shipping_at_checkout": "Shipping calculated at checkout.",
+    "subtotal": "Subtotal",
+    "update": "Update"
+  },
+  "cod": {
+    "address": "Address",
+    "badge_cod_text": "Pay cash when you receive it",
+    "badge_cod_title": "Cash on delivery",
+    "cart_reassurance": "No online payment: pay the courier.",
+    "delivery_desk": "Pickup point",
+    "delivery_home": "Home delivery",
+    "delivery_type": "Delivery method",
+    "name": "Full name",
+    "order_now": "Order now",
+    "phone": "Phone number",
+    "quantity": "Quantity",
+    "shipping": "Shipping",
+    "shipping_choose": "Choose your region",
+    "subtotal": "Product",
+    "total": "Total to pay",
+    "invalid_phone": "Please enter a valid phone number.",
+    "required": "Please fill in the required fields.",
+    "free": "Free"
+  },
+  "collections": {
+    "all": "Toutes nos collections",
+    "empty": "Aucun produit dans cette collection."
+  },
+  "contact": {
+    "message": "Votre message",
+    "send": "Envoyer",
+    "success": "Merci ! Nous vous répondrons très vite."
+  },
+  "newsletter": {
+    "button": "S'inscrire",
+    "label": "Votre e-mail",
+    "success": "Merci pour votre inscription !"
+  },
+  "onboarding": {
+    "product_title": "Votre produit",
+    "product_text": "Choisissez un produit dans les réglages de cette section."
+  },
+  "password": {
+    "enter": "Entrer",
+    "label": "Mot de passe",
+    "title": "Bientôt disponible"
+  },
+  "products": {
+    "product": {
+      "add_to_cart": "Add to cart",
+      "error": "Something went wrong, please try again.",
+      "from_price": "From {{ price }}",
+      "in_stock": "In stock, ships within 24h",
+      "low_stock": {
+        "one": "Only {{ count }} left!",
+        "other": "Only {{ count }} left!"
+      },
+      "media": "Show image {{ index }}",
+      "on_sale": "Sale",
+      "quantity": "Quantity",
+      "quantity_decrease": "Decrease quantity",
+      "quantity_increase": "Increase quantity",
+      "rating": "Rated {{ rating }} out of 5",
+      "regular_price": "Regular price",
+      "reviews_count": {
+        "one": "{{ count }} review",
+        "other": "{{ count }} reviews"
+      },
+      "shipping_policy_html": "<a href=\"{{ link }}\">Shipping</a> calculated at checkout.",
+      "sold_out": "Sold out",
+      "taxes_included": "Tax included.",
+      "unavailable": "Unavailable"
+    }
+  },
+  "search": {
+    "placeholder": "Rechercher un produit…",
+    "results_count": {
+      "one": "{{ count }} résultat pour « {{ terms }} »",
+      "other": "{{ count }} résultats pour « {{ terms }} »"
+    }
+  },
+  "templates": {
+    "404": {
+      "title": "Page not found",
+      "subtext": "The page you're looking for doesn't exist."
+    }
+  }
+}
