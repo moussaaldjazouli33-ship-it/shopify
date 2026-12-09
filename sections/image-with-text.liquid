@@ -13,6 +13,8 @@
               {%- when 'mousse' -%}{%- assign art_file = 'creme-1.jpg' -%}
               {%- when 'strips' -%}{%- assign art_file = 'strips-1.jpg' -%}
               {%- when 'posture' -%}{%- assign art_file = 'posture-2.jpg' -%}
+              {%- when 'barbe' -%}{%- assign art_file = 'barbe-1.jpg' -%}
+              {%- when 'minoxidil' -%}{%- assign art_file = 'minoxidil-1.jpg' -%}
               {%- else -%}{%- assign art_file = 'product-' | append: section.settings.fallback_art | append: '.svg' -%}
             {%- endcase -%}
             <img src="{{ art_file | asset_url }}" alt="" width="800" height="800" loading="lazy"{% if art_file contains '.jpg' %} class="art-frame__photo"{% endif %}>
@@ -58,7 +60,8 @@
     { "type": "select", "id": "fallback_art", "label": "Illustration sans image", "default": "collage", "options": [
       { "value": "collage", "label": "Plusieurs produits" }, { "value": "mousse", "label": "Crème dépilatoire" },
       { "value": "strips", "label": "Bandes blanchissantes" }, { "value": "romarin", "label": "Huile de romarin" },
-      { "value": "posture", "label": "Correcteur de posture" } ] },
+      { "value": "posture", "label": "Correcteur de posture" },
+      { "value": "barbe", "label": "Kit barbe" }, { "value": "minoxidil", "label": "Minoxidil 5 %" } ] },
     { "type": "text", "id": "stat_value", "label": "Chiffre flottant (optionnel)" },
     { "type": "text", "id": "stat_label", "label": "Texte du chiffre" },
     { "type": "select", "id": "image_position", "label": "Position de l'image", "default": "left", "options": [

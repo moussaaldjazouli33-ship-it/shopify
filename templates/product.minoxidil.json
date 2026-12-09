@@ -1,0 +1,456 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Homme · Chute de cheveux héréditaire"
+          }
+        },
+        "title_1": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_2": {
+          "type": "price",
+          "settings": {}
+        },
+        "benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Minoxidil 5 %, l'actif de référence pour l'homme\nAide à faire repousser les cheveux sur le sommet du crâne\nCure complète de 6 mois (6 flacons de 60 ml)\nPipette doseuse 1 ml et dermaroller inclus\nRésultats visibles en général après 2 à 4 mois"
+          }
+        },
+        "variant_picker_4": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "stock_5": {
+          "type": "stock",
+          "settings": {
+            "threshold": 10
+          }
+        },
+        "cod_form_6": {
+          "type": "cod_form",
+          "settings": {}
+        },
+        "whatsapp_7": {
+          "type": "whatsapp",
+          "settings": {}
+        },
+        "cod_badges_8": {
+          "type": "cod_badges",
+          "settings": {}
+        },
+        "trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "flask",
+            "text_1": "Minoxidil 5 %",
+            "icon_2": "clock",
+            "text_2": "Cure 6 mois",
+            "icon_3": "check-circle",
+            "text_3": "Kit complet"
+          }
+        },
+        "collapsible_10": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Description",
+            "content": "",
+            "show_description": true,
+            "open": true
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Sur cheveux et cuir chevelu secs, remplissez la pipette jusqu'au trait de 1 ml.</li><li>Appliquez 1 ml sur les zones dégarnies, 2 fois par jour (matin et soir), et étalez du bout des doigts.</li><li>Lavez-vous les mains après l'application. Attendez 2 à 4 heures avant de mouiller les cheveux ou de dormir.</li><li>Dermaroller : 1 fois par semaine maximum, sur un cuir chevelu propre. N'appliquez pas le Minoxidil dans les 24h qui suivent l'utilisation du dermaroller.</li><li>Ne dépassez pas 2 ml par jour : en mettre plus n'accélère pas les résultats.</li></ol>"
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li><strong>Réservé aux hommes adultes.</strong> Ne pas utiliser chez la femme (la concentration à 5 % est destinée aux hommes), ni chez les moins de 18 ans.</li><li>Ne convient pas si votre chute de cheveux est soudaine, en plaques, sans antécédent familial, ou si le cuir chevelu est rouge, irrité ou douloureux.</li><li>Arrêtez et consultez un médecin en cas de douleurs dans la poitrine, de battements de cœur rapides, de vertiges ou d'évanouissement, de gonflement des mains ou des pieds, ou de prise de poids soudaine.</li><li>Une chute de cheveux temporaire est possible pendant les premières semaines : c'est normal, continuez le traitement.</li><li>Si vous avez un problème de cœur ou de tension, demandez l'avis d'un médecin avant utilisation.</li><li>Produit inflammable (contient de l'alcool). Évitez les yeux. Tenir hors de portée des enfants et des animaux.</li></ul>"
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "truck",
+            "heading": "Livraison & paiement",
+            "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "badge_0",
+        "title_1",
+        "price_2",
+        "benefits_3",
+        "variant_picker_4",
+        "stock_5",
+        "cod_form_6",
+        "whatsapp_7",
+        "cod_badges_8",
+        "trust_9",
+        "collapsible_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13"
+      ],
+      "settings": {
+        "color_scheme": "default",
+        "sticky_info": false,
+        "sticky_bar": true
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "item_0": {
+          "type": "item",
+          "settings": {
+            "icon": "cash",
+            "title": "Paiement à la livraison",
+            "text": "Payez en espèces à la réception"
+          }
+        },
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "phone",
+            "title": "Confirmation par téléphone",
+            "text": "Sous 24h après votre commande"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "refresh",
+            "title": "Échange facile",
+            "text": "Produit non conforme ? On l'échange"
+          }
+        }
+      },
+      "block_order": [
+        "item_0",
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
+      "settings": {
+        "color_scheme": "default"
+      }
+    },
+    "why": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "flask",
+            "title": "Actif de référence",
+            "text": "Minoxidil 5 %, formule homme."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "clock",
+            "title": "6 mois de traitement",
+            "text": "6 flacons de 60 ml, 1 par mois."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "check-circle",
+            "title": "Accessoires inclus",
+            "text": "Pipette 1 ml et dermaroller."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Une cure complète pour toute la durée [du traitement]",
+        "text": "<p>Le Minoxidil agit dans la durée : il faut l'appliquer deux fois par jour pendant plusieurs mois pour voir des résultats. Avec ce kit de 6 mois, vous avez tout ce qu'il faut du début à la fin.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "minoxidil"
+      }
+    },
+    "how": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "1 ml",
+            "text": "Avec la pipette, sur les zones dégarnies, cuir chevelu sec."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "clock",
+            "title": "2 fois par jour",
+            "text": "Matin et soir, chaque jour, sans interruption."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Patience",
+            "text": "Premiers résultats en général après 2 à 4 mois."
+          }
+        }
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2"
+      ],
+      "settings": {
+        "eyebrow": "Simple et rapide",
+        "heading": "Comment [l'utiliser] ?",
+        "button_label": "",
+        "color_scheme": "alt"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Kit complet",
+            "quote": "Tout est dans le colis : 6 flacons, la pipette et le rouleau. Livré à N'Djamena en 48h.",
+            "author": "Abdelkerim",
+            "location": "N'Djamena",
+            "verified": true
+          }
+        },
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je suis le traitement",
+            "quote": "Je l'utilise matin et soir depuis 3 mois, je commence à voir du duvet sur le sommet.",
+            "author": "Moussa",
+            "location": "Sarh",
+            "verified": true
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Service sérieux",
+            "quote": "On m'a appelé pour confirmer et bien expliquer comment l'utiliser.",
+            "author": "Idriss",
+            "location": "Moundou",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_0",
+        "review_1",
+        "review_2"
+      ],
+      "settings": {
+        "eyebrow": "Avis clients",
+        "heading": "Ils l'ont [adopté]",
+        "average": 4.8,
+        "summary": "avis de nos clients",
+        "color_scheme": "default"
+      }
+    },
+    "order": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "box",
+            "title": "Remplissez le formulaire",
+            "text": "Nom, téléphone et ville : 30 secondes suffisent."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "phone",
+            "title": "On vous appelle",
+            "text": "Nous confirmons votre commande par téléphone."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison rapide",
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "cash",
+            "title": "Payez à la réception",
+            "text": "En espèces, directement au livreur."
+          }
+        }
+      },
+      "settings": {
+        "eyebrow": "Paiement à la livraison",
+        "heading": "Commander en [4 étapes]",
+        "button_label": "Je commande maintenant",
+        "button_link": "#commander",
+        "color_scheme": "dark"
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "question_0": {
+          "type": "question",
+          "settings": {
+            "question": "Pour qui est ce produit ?",
+            "answer": "<p>Pour les hommes adultes qui perdent leurs cheveux progressivement sur le sommet du crâne, avec souvent des antécédents dans la famille (chute héréditaire).</p>"
+          }
+        },
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Quand verrai-je des résultats ?",
+            "answer": "<p>Il faut en général 2 à 4 mois d'utilisation deux fois par jour. Les résultats varient selon les personnes. Si rien ne change après 4 mois, arrêtez et demandez conseil à un médecin.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "Mes cheveux tombent plus au début, est-ce normal ?",
+            "answer": "<p>Oui, une chute temporaire peut se produire les premières semaines : les cheveux affaiblis laissent la place à de nouveaux. Continuez le traitement.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Que se passe-t-il si j'arrête ?",
+            "answer": "<p>Les cheveux qui ont repoussé grâce au traitement peuvent retomber dans les mois qui suivent l'arrêt. Il faut continuer pour garder les résultats.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Les femmes peuvent-elles l'utiliser ?",
+            "answer": "<p>Non, pas cette concentration à 5 %. Elle est destinée aux hommes.</p>"
+          }
+        },
+        "question_5": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_0",
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4",
+        "question_5"
+      ],
+      "settings": {
+        "eyebrow": "Vos questions",
+        "heading": "Questions [fréquentes]",
+        "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "marquee",
+    "trust",
+    "why",
+    "how",
+    "reviews",
+    "order",
+    "faq"
+  ]
+}

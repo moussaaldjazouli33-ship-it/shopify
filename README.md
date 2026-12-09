@@ -13,7 +13,7 @@ Thème Shopify Online Store 2.0 en français, design « Glow » : dégradés ros
 
 **Boutique en ligne › Thèmes › Ajouter un thème › Importer un fichier zip** › `eclat-theme.zip` › **Personnaliser** › **Publier**.
 
-## 3. Importer les 4 produits
+## 3. Importer les 6 produits
 
 **Produits › Importer** › `produits-shopify.csv`
 
@@ -23,10 +23,14 @@ Thème Shopify Online Store 2.0 en français, design « Glow » : dégradés ros
 | Bandes de Blanchiment Dentaire | 10 000 / 17 500 FCFA | 15 000 / 25 000 FCFA | Cure 7 jours / 14 jours |
 | Huile de Romarin – Pousse & Force | 6 500 FCFA | 10 000 FCFA | – |
 | Correcteur de Posture Ajustable | 9 000 FCFA | 14 000 FCFA | S-M / L-XL |
+| Kit Croissance Barbe (sérum + dermaroller) | 8 500 FCFA | 13 000 FCFA | – |
+| Minoxidil 5 % Kirkland | 35 000 / 8 000 FCFA | 50 000 / 10 000 FCFA | Kit 6 mois / 1 mois |
 
 Ensuite, sur chaque produit :
-- **Modèle de thème** (colonne de droite) : choisissez `creme-depilatoire`, `bandes-blanchiment`, `huile-romarin` ou `correcteur-posture`. Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
-- **Photos** : ajoutez-les au produit. Celles de `photos-produits.zip` sont prêtes à l'emploi. Tant qu'un produit n'a pas de photo, le thème affiche vos photos intégrées (crème, bandes) ou une illustration (romarin, posture). Les photos ajoutées sur le produit sont aussi celles qui apparaissent au panier, au paiement et sur Google.
+- **Modèle de thème** (colonne de droite) : choisissez `creme-depilatoire`, `bandes-blanchiment`, `huile-romarin`, `correcteur-posture`, `kit-barbe` ou `minoxidil`. Chaque modèle a ses propres textes : bénéfices, mode d'emploi, précautions, FAQ et avis.
+- **Photos** : ajoutez-les au produit. Celles de `photos-produits.zip` sont prêtes à l'emploi. Tant qu'un produit n'a pas de photo, le thème affiche vos photos intégrées (crème, bandes, posture, barbe, minoxidil) ou une illustration (romarin). Les photos ajoutées sur le produit sont aussi celles qui apparaissent au panier, au paiement et sur Google.
+
+> **Minoxidil :** c'est un médicament (traitement de la chute de cheveux). Avant de le vendre, vérifiez auprès des autorités sanitaires du Tchad s'il faut une autorisation. La fiche produit indique les précautions d'emploi (hommes adultes uniquement, effets à surveiller) : gardez-les.
 
 ## 4. Ajouter vos vidéos
 

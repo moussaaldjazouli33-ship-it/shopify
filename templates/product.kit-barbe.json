@@ -1,0 +1,448 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badge_0": {
+          "type": "badge",
+          "settings": {
+            "text": "Homme · Pour une barbe plus fournie"
+          }
+        },
+        "title_1": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_2": {
+          "type": "price",
+          "settings": {}
+        },
+        "benefits_3": {
+          "type": "benefits",
+          "settings": {
+            "items": "Nourrit la barbe et la peau en dessous\nBarbe plus douce, plus brillante\nAspect plus dense et plus soigné\nDermaroller inclus pour masser la peau\nSérum 30 ml avec compte-gouttes"
+          }
+        },
+        "variant_picker_4": {
+          "type": "variant_picker",
+          "settings": {}
+        },
+        "stock_5": {
+          "type": "stock",
+          "settings": {
+            "threshold": 10
+          }
+        },
+        "cod_form_6": {
+          "type": "cod_form",
+          "settings": {}
+        },
+        "whatsapp_7": {
+          "type": "whatsapp",
+          "settings": {}
+        },
+        "cod_badges_8": {
+          "type": "cod_badges",
+          "settings": {}
+        },
+        "trust_9": {
+          "type": "trust",
+          "settings": {
+            "icon_1": "heart",
+            "text_1": "Spécial homme",
+            "icon_2": "droplet",
+            "text_2": "Sérum 30 ml",
+            "icon_3": "check-circle",
+            "text_3": "Dermaroller inclus"
+          }
+        },
+        "collapsible_10": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "sparkle",
+            "heading": "Description",
+            "content": "",
+            "show_description": true,
+            "open": true
+          }
+        },
+        "collapsible_11": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "check-circle",
+            "heading": "Mode d'emploi",
+            "content": "<ol><li>Lavez et séchez la barbe et la peau du visage.</li><li>Dermaroller (1 à 2 fois par semaine maximum) : roulez doucement sur les zones clairsemées, sans appuyer, dans plusieurs directions. Désinfectez-le à l'alcool avant et après chaque utilisation.</li><li>Sérum (chaque jour) : appliquez 4 à 6 gouttes et massez jusqu'à la racine des poils. Évitez d'appliquer le sérum juste après le dermaroller si la peau est irritée.</li><li>Utilisez régulièrement pendant plusieurs semaines pour voir la différence.</li></ol>"
+          }
+        },
+        "collapsible_12": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "shield",
+            "heading": "Précautions",
+            "content": "<ul><li>Faites un test sur une petite zone 24h avant la première utilisation.</li><li>N'utilisez pas le dermaroller sur une peau irritée, blessée, avec des boutons ou de l'acné.</li><li>Le dermaroller est personnel : ne le prêtez pas. Remplacez-le s'il est abîmé.</li><li>Évitez le contact avec les yeux. Usage externe uniquement.</li></ul>"
+          }
+        },
+        "collapsible_13": {
+          "type": "collapsible",
+          "settings": {
+            "icon": "truck",
+            "heading": "Livraison & paiement",
+            "content": "<p>Livraison partout au Tchad : 24 à 48h à N'Djamena, 3 à 7 jours en province, à domicile ou en point de retrait. Vous payez en espèces au livreur à la réception du colis. Un conseiller vous appelle avant l'expédition pour confirmer votre commande.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "badge_0",
+        "title_1",
+        "price_2",
+        "benefits_3",
+        "variant_picker_4",
+        "stock_5",
+        "cod_form_6",
+        "whatsapp_7",
+        "cod_badges_8",
+        "trust_9",
+        "collapsible_10",
+        "collapsible_11",
+        "collapsible_12",
+        "collapsible_13"
+      ],
+      "settings": {
+        "color_scheme": "default",
+        "sticky_info": false,
+        "sticky_bar": true
+      }
+    },
+    "trust": {
+      "type": "trust-bar",
+      "blocks": {
+        "item_0": {
+          "type": "item",
+          "settings": {
+            "icon": "cash",
+            "title": "Paiement à la livraison",
+            "text": "Payez en espèces à la réception"
+          }
+        },
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison partout au Tchad",
+            "text": "À domicile ou en point de retrait"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "icon": "phone",
+            "title": "Confirmation par téléphone",
+            "text": "Sous 24h après votre commande"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "icon": "refresh",
+            "title": "Échange facile",
+            "text": "Produit non conforme ? On l'échange"
+          }
+        }
+      },
+      "block_order": [
+        "item_0",
+        "item_1",
+        "item_2",
+        "item_3"
+      ],
+      "settings": {
+        "color_scheme": "default"
+      }
+    },
+    "why": {
+      "type": "image-with-text",
+      "blocks": {
+        "feature_0": {
+          "type": "feature",
+          "settings": {
+            "icon": "sparkle",
+            "title": "Effet soigné",
+            "text": "Une barbe plus brillante et disciplinée."
+          }
+        },
+        "feature_1": {
+          "type": "feature",
+          "settings": {
+            "icon": "droplet",
+            "title": "Nourrit",
+            "text": "Fini les poils secs qui grattent."
+          }
+        },
+        "feature_2": {
+          "type": "feature",
+          "settings": {
+            "icon": "refresh",
+            "title": "Routine simple",
+            "text": "Quelques minutes par jour."
+          }
+        }
+      },
+      "block_order": [
+        "feature_0",
+        "feature_1",
+        "feature_2"
+      ],
+      "settings": {
+        "eyebrow": "Pourquoi l'adopter",
+        "heading": "Le duo pour une barbe [bien entretenue]",
+        "text": "<p>Une barbe soignée commence par la peau en dessous. Le dermaroller la stimule doucement, le sérum nourrit les poils : votre barbe paraît plus dense, plus douce et plus nette.</p>",
+        "button_label": "Je commande",
+        "button_link": "#commander",
+        "image_position": "left",
+        "color_scheme": "default",
+        "fallback_art": "barbe"
+      }
+    },
+    "how": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "droplet",
+            "title": "Nettoyez",
+            "text": "Barbe et peau propres et sèches."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "refresh",
+            "title": "Roulez",
+            "text": "Dermaroller 1 à 2 fois par semaine, sans appuyer."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "heart",
+            "title": "Massez le sérum",
+            "text": "Quelques gouttes chaque jour, jusqu'à la racine."
+          }
+        }
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2"
+      ],
+      "settings": {
+        "eyebrow": "Simple et rapide",
+        "heading": "Comment [l'utiliser] ?",
+        "button_label": "",
+        "color_scheme": "alt"
+      }
+    },
+    "reviews": {
+      "type": "testimonials",
+      "blocks": {
+        "review_0": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Barbe plus douce",
+            "quote": "Ma barbe ne gratte plus et elle est plus brillante. J'utilise le rouleau une fois par semaine.",
+            "author": "Abakar",
+            "location": "N'Djamena",
+            "verified": true
+          }
+        },
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Kit complet",
+            "quote": "Sérum et rouleau dans le même colis, livré en 2 jours. Payé à la livraison.",
+            "author": "Djimet",
+            "location": "Moundou",
+            "verified": true
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Je recommande",
+            "quote": "Bon produit, l'odeur est agréable et ça pénètre bien.",
+            "author": "Mahamat",
+            "location": "Abéché",
+            "verified": true
+          }
+        }
+      },
+      "block_order": [
+        "review_0",
+        "review_1",
+        "review_2"
+      ],
+      "settings": {
+        "eyebrow": "Avis clients",
+        "heading": "Ils l'ont [adopté]",
+        "average": 4.8,
+        "summary": "avis de nos clients",
+        "color_scheme": "default"
+      }
+    },
+    "order": {
+      "type": "cod-steps",
+      "blocks": {
+        "step_0": {
+          "type": "step",
+          "settings": {
+            "icon": "box",
+            "title": "Remplissez le formulaire",
+            "text": "Nom, téléphone et ville : 30 secondes suffisent."
+          }
+        },
+        "step_1": {
+          "type": "step",
+          "settings": {
+            "icon": "phone",
+            "title": "On vous appelle",
+            "text": "Nous confirmons votre commande par téléphone."
+          }
+        },
+        "step_2": {
+          "type": "step",
+          "settings": {
+            "icon": "truck",
+            "title": "Livraison rapide",
+            "text": "À domicile ou en point de retrait, en 24 à 72h."
+          }
+        },
+        "step_3": {
+          "type": "step",
+          "settings": {
+            "icon": "cash",
+            "title": "Payez à la réception",
+            "text": "En espèces, directement au livreur."
+          }
+        }
+      },
+      "settings": {
+        "eyebrow": "Paiement à la livraison",
+        "heading": "Commander en [4 étapes]",
+        "button_label": "Je commande maintenant",
+        "button_link": "#commander",
+        "color_scheme": "dark"
+      },
+      "block_order": [
+        "step_0",
+        "step_1",
+        "step_2",
+        "step_3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "blocks": {
+        "question_0": {
+          "type": "question",
+          "settings": {
+            "question": "En combien de temps vais-je voir un résultat ?",
+            "answer": "<p>La barbe est plus douce dès les premiers jours. Pour l'aspect plus fourni, comptez plusieurs semaines d'utilisation régulière. Les résultats varient d'une personne à l'autre.</p>"
+          }
+        },
+        "question_1": {
+          "type": "question",
+          "settings": {
+            "question": "Le dermaroller fait-il mal ?",
+            "answer": "<p>Non, utilisé doucement et sans appuyer, il donne une simple sensation de picotement.</p>"
+          }
+        },
+        "question_2": {
+          "type": "question",
+          "settings": {
+            "question": "À quelle fréquence utiliser le dermaroller ?",
+            "answer": "<p>Une à deux fois par semaine maximum. Le sérum, lui, s'utilise tous les jours.</p>"
+          }
+        },
+        "question_3": {
+          "type": "question",
+          "settings": {
+            "question": "Convient-il aux peaux sensibles ?",
+            "answer": "<p>Faites un test 24h avant. En cas de rougeur ou d'irritation, espacez ou arrêtez l'utilisation.</p>"
+          }
+        },
+        "question_4": {
+          "type": "question",
+          "settings": {
+            "question": "Comment se passe le paiement ?",
+            "answer": "<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "question_0",
+        "question_1",
+        "question_2",
+        "question_3",
+        "question_4"
+      ],
+      "settings": {
+        "eyebrow": "Vos questions",
+        "heading": "Questions [fréquentes]",
+        "color_scheme": "default"
+      }
+    },
+    "marquee": {
+      "type": "marquee",
+      "blocks": {
+        "m0": {
+          "type": "item",
+          "settings": {
+            "text": "Paiement à la livraison"
+          }
+        },
+        "m1": {
+          "type": "item",
+          "settings": {
+            "text": "Livraison partout au Tchad"
+          }
+        },
+        "m2": {
+          "type": "item",
+          "settings": {
+            "text": "Confirmation par téléphone"
+          }
+        },
+        "m3": {
+          "type": "item",
+          "settings": {
+            "text": "Échange facile"
+          }
+        }
+      },
+      "block_order": [
+        "m0",
+        "m1",
+        "m2",
+        "m3"
+      ],
+      "settings": {
+        "style": "gradient",
+        "speed": 30
+      }
+    }
+  },
+  "order": [
+    "main",
+    "marquee",
+    "trust",
+    "why",
+    "how",
+    "reviews",
+    "order",
+    "faq"
+  ]
+}

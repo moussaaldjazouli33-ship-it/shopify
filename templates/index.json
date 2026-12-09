@@ -69,7 +69,7 @@
       "type": "featured-collection",
       "settings": {
         "heading": "Nos [best-sellers]",
-        "limit": 4,
+        "limit": 6,
         "show_view_all": false,
         "color_scheme": "default"
       }

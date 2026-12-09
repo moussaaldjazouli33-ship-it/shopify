@@ -645,3 +645,6 @@ em{font-style:italic}
   .float-card--top{top:auto;bottom:14px;left:50%;transform:translateX(-50%) scale(.92);animation:none;white-space:nowrap}
   .hero__mosaic{aspect-ratio:1/1}
 }
+
+/* 6 produits : grille de 3 colonnes */
+@media (min-width:990px){.grid--products-3{grid-template-columns:repeat(3,1fr)}}

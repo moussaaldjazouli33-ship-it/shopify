@@ -6,6 +6,10 @@
   assign h = product.handle | default: ''
   if h contains 'blanch' or h contains 'dent' or h contains 'strip'
     echo 'strips-3.jpg,strips-1.jpg,strips-2.jpg'
+  elsif h contains 'minoxidil'
+    echo 'minoxidil-1.jpg'
+  elsif h contains 'barbe'
+    echo 'barbe-1.jpg'
   elsif h contains 'romarin' or h contains 'huile' or h contains 'cheveu'
     echo 'product-romarin.svg'
   elsif h contains 'posture' or h contains 'dos'
@@ -13,7 +17,7 @@
   elsif h contains 'creme' or h contains 'mousse' or h contains 'epil'
     echo 'creme-1.jpg'
   else
-    assign i = art_index | default: 0 | modulo: 4
+    assign i = art_index | default: 0 | modulo: 6
     case i
       when 1
         echo 'strips-3.jpg'
@@ -21,6 +25,10 @@
         echo 'product-romarin.svg'
       when 3
         echo 'posture-1.jpg'
+      when 4
+        echo 'barbe-1.jpg'
+      when 5
+        echo 'minoxidil-1.jpg'
       else
         echo 'creme-1.jpg'
     endcase

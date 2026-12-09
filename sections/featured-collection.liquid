@@ -3,8 +3,11 @@
     <div class="section__header">
       <h2 class="section__title" data-reveal>{{ section.settings.heading | escape | replace: '[', '<em>' | replace: ']', '</em>' }}</h2>
     </div>
-    <div class="grid grid--products">
-      {%- assign source = section.settings.collection | default: collections.all -%}
+    {%- assign source = section.settings.collection | default: collections.all -%}
+    {%- assign shown = source.products.size | at_most: section.settings.limit -%}
+    {%- assign r4 = shown | modulo: 4 -%}
+    {%- assign r3 = shown | modulo: 3 -%}
+    <div class="grid grid--products{% if r4 != 0 and r3 == 0 %} grid--products-3{% endif %}">
       {%- if source.products.size > 0 -%}
         {%- for product in source.products limit: section.settings.limit -%}
           {% render 'product-card', product: product, index: forloop.index0 %}

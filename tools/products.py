@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Contenu des 4 produits : génère templates/product.<suffixe>.json et produits-shopify.csv.
+"""Contenu des produits : génère templates/product.<suffixe>.json et produits-shopify.csv.
 Lancer depuis la racine du dépôt : python3 tools/products.py"""
 import csv, json
 
@@ -82,6 +82,44 @@ PRODUCTS = [
     "faq": [("Quelle taille choisir ?","<p>S-M pour un tour de poitrine d'environ 70 à 95 cm, L-XL pour environ 95 à 120 cm. Les sangles sont réglables dans chaque taille. En cas de doute, contactez-nous.</p>"),("Combien de temps le porter par jour ?","<p>Commencez par 20 à 30 minutes, puis augmentez progressivement jusqu'à 2 heures par jour.</p>"),("Est-ce visible sous les vêtements ?","<p>Il est fin et se porte discrètement sous un t-shirt, une chemise ou un pull.</p>"),("Est-ce que ça soigne le mal de dos ?","<p>C'est un accessoire de bien-être qui aide à adopter une meilleure posture. Il ne remplace pas un traitement : en cas de douleurs, consultez un médecin.</p>"),("Comment se passe le paiement ?","<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>")],
     "reviews": [("Je me tiens plus droit","Je travaille sur ordinateur toute la journée, ça m'aide à garder les épaules en arrière.","Abakar","N'Djamena"),("Confortable","Bien rembourré, je le porte sous ma chemise et personne ne le voit.","Djimet","Moundou"),("Bon rapport qualité-prix","Reçu en 3 jours, payé à la livraison. Taille L-XL parfaite.","Esther","Mongo")],
   },
+  {
+    "suffix": "kit-barbe",
+    "handle": "kit-croissance-barbe",
+    "title": "Kit Croissance Barbe – Sérum + Dermaroller",
+    "type": "Soin homme", "tags": "homme, barbe, soin, kit",
+    "variants": [("Default Title", 8500, 13000, "BARBE-KIT")],
+    "option": "Title",
+    "badge": "Homme · Pour une barbe plus fournie",
+    "seo": "Kit barbe : sérum 30 ml + dermaroller pour une barbe nourrie et plus dense en apparence. Paiement à la livraison au Tchad.",
+    "body": "<p>Barbe clairsemée, poils secs ou qui piquent ? Le <strong>Kit Croissance Barbe</strong> réunit un sérum nourrissant de 30 ml et un dermaroller pour prendre soin de votre barbe et de la peau en dessous.</p><p>Le dermaroller masse et stimule la peau. Le sérum nourrit les poils pour une barbe plus douce, plus brillante et d'apparence plus fournie.</p><ul><li>Sérum 30 ml avec compte-gouttes</li><li>Dermaroller inclus</li><li>Barbe plus douce, poils moins secs</li></ul>",
+    "benefits": "Nourrit la barbe et la peau en dessous\nBarbe plus douce, plus brillante\nAspect plus dense et plus soigné\nDermaroller inclus pour masser la peau\nSérum 30 ml avec compte-gouttes",
+    "trust": [("heart","Spécial homme"),("droplet","Sérum 30 ml"),("check-circle","Dermaroller inclus")],
+    "usage": "<ol><li>Lavez et séchez la barbe et la peau du visage.</li><li>Dermaroller (1 à 2 fois par semaine maximum) : roulez doucement sur les zones clairsemées, sans appuyer, dans plusieurs directions. Désinfectez-le à l'alcool avant et après chaque utilisation.</li><li>Sérum (chaque jour) : appliquez 4 à 6 gouttes et massez jusqu'à la racine des poils. Évitez d'appliquer le sérum juste après le dermaroller si la peau est irritée.</li><li>Utilisez régulièrement pendant plusieurs semaines pour voir la différence.</li></ol>",
+    "precautions": "<ul><li>Faites un test sur une petite zone 24h avant la première utilisation.</li><li>N'utilisez pas le dermaroller sur une peau irritée, blessée, avec des boutons ou de l'acné.</li><li>Le dermaroller est personnel : ne le prêtez pas. Remplacez-le s'il est abîmé.</li><li>Évitez le contact avec les yeux. Usage externe uniquement.</li></ul>",
+    "steps": [("droplet","Nettoyez","Barbe et peau propres et sèches."),("refresh","Roulez","Dermaroller 1 à 2 fois par semaine, sans appuyer."),("heart","Massez le sérum","Quelques gouttes chaque jour, jusqu'à la racine.")],
+    "split": ("Le duo pour une barbe bien entretenue","<p>Une barbe soignée commence par la peau en dessous. Le dermaroller la stimule doucement, le sérum nourrit les poils : votre barbe paraît plus dense, plus douce et plus nette.</p>",[("sparkle","Effet soigné","Une barbe plus brillante et disciplinée."),("droplet","Nourrit","Fini les poils secs qui grattent."),("refresh","Routine simple","Quelques minutes par jour.")]),
+    "faq": [("En combien de temps vais-je voir un résultat ?","<p>La barbe est plus douce dès les premiers jours. Pour l'aspect plus fourni, comptez plusieurs semaines d'utilisation régulière. Les résultats varient d'une personne à l'autre.</p>"),("Le dermaroller fait-il mal ?","<p>Non, utilisé doucement et sans appuyer, il donne une simple sensation de picotement.</p>"),("À quelle fréquence utiliser le dermaroller ?","<p>Une à deux fois par semaine maximum. Le sérum, lui, s'utilise tous les jours.</p>"),("Convient-il aux peaux sensibles ?","<p>Faites un test 24h avant. En cas de rougeur ou d'irritation, espacez ou arrêtez l'utilisation.</p>"),("Comment se passe le paiement ?","<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>")],
+    "reviews": [("Barbe plus douce","Ma barbe ne gratte plus et elle est plus brillante. J'utilise le rouleau une fois par semaine.","Abakar","N'Djamena"),("Kit complet","Sérum et rouleau dans le même colis, livré en 2 jours. Payé à la livraison.","Djimet","Moundou"),("Je recommande","Bon produit, l'odeur est agréable et ça pénètre bien.","Mahamat","Abéché")],
+  },
+  {
+    "suffix": "minoxidil",
+    "handle": "minoxidil-5-kit-6-mois",
+    "title": "Minoxidil 5 % Kirkland – Kit 6 Mois + Dermaroller",
+    "type": "Soin homme", "tags": "homme, cheveux, chute de cheveux, minoxidil, kit",
+    "variants": [("Kit 6 mois (6 flacons + dermaroller + pipette)", 35000, 50000, "MINOX-6M"),("1 mois (1 flacon)", 8000, 10000, "MINOX-1M")],
+    "option": "Format",
+    "badge": "Homme · Chute de cheveux héréditaire",
+    "seo": "Minoxidil 5 % Kirkland, kit 6 mois avec dermaroller et pipette doseuse. Pour la chute de cheveux héréditaire chez l'homme. Paiement à la livraison au Tchad.",
+    "body": "<p>Le <strong>Minoxidil 5 %</strong> est l'actif de référence contre la chute de cheveux héréditaire chez l'homme, sur le sommet du crâne. Ce kit contient de quoi suivre une cure complète de 6 mois.</p><ul><li>6 flacons de 60 ml de solution Minoxidil 5 % Kirkland Signature (1 flacon = 1 mois)</li><li>1 pipette doseuse de 1 ml</li><li>1 dermaroller</li></ul><p>Les premiers résultats apparaissent généralement après 2 à 4 mois d'utilisation deux fois par jour. Le traitement doit être poursuivi pour garder les résultats.</p>",
+    "benefits": "Minoxidil 5 %, l'actif de référence pour l'homme\nAide à faire repousser les cheveux sur le sommet du crâne\nCure complète de 6 mois (6 flacons de 60 ml)\nPipette doseuse 1 ml et dermaroller inclus\nRésultats visibles en général après 2 à 4 mois",
+    "trust": [("flask","Minoxidil 5 %"),("clock","Cure 6 mois"),("check-circle","Kit complet")],
+    "usage": "<ol><li>Sur cheveux et cuir chevelu secs, remplissez la pipette jusqu'au trait de 1 ml.</li><li>Appliquez 1 ml sur les zones dégarnies, 2 fois par jour (matin et soir), et étalez du bout des doigts.</li><li>Lavez-vous les mains après l'application. Attendez 2 à 4 heures avant de mouiller les cheveux ou de dormir.</li><li>Dermaroller : 1 fois par semaine maximum, sur un cuir chevelu propre. N'appliquez pas le Minoxidil dans les 24h qui suivent l'utilisation du dermaroller.</li><li>Ne dépassez pas 2 ml par jour : en mettre plus n'accélère pas les résultats.</li></ol>",
+    "precautions": "<ul><li><strong>Réservé aux hommes adultes.</strong> Ne pas utiliser chez la femme (la concentration à 5 % est destinée aux hommes), ni chez les moins de 18 ans.</li><li>Ne convient pas si votre chute de cheveux est soudaine, en plaques, sans antécédent familial, ou si le cuir chevelu est rouge, irrité ou douloureux.</li><li>Arrêtez et consultez un médecin en cas de douleurs dans la poitrine, de battements de cœur rapides, de vertiges ou d'évanouissement, de gonflement des mains ou des pieds, ou de prise de poids soudaine.</li><li>Une chute de cheveux temporaire est possible pendant les premières semaines : c'est normal, continuez le traitement.</li><li>Si vous avez un problème de cœur ou de tension, demandez l'avis d'un médecin avant utilisation.</li><li>Produit inflammable (contient de l'alcool). Évitez les yeux. Tenir hors de portée des enfants et des animaux.</li></ul>",
+    "steps": [("droplet","1 ml","Avec la pipette, sur les zones dégarnies, cuir chevelu sec."),("clock","2 fois par jour","Matin et soir, chaque jour, sans interruption."),("refresh","Patience","Premiers résultats en général après 2 à 4 mois.")],
+    "split": ("Une cure complète pour toute la durée du traitement","<p>Le Minoxidil agit dans la durée : il faut l'appliquer deux fois par jour pendant plusieurs mois pour voir des résultats. Avec ce kit de 6 mois, vous avez tout ce qu'il faut du début à la fin.</p>",[("flask","Actif de référence","Minoxidil 5 %, formule homme."),("clock","6 mois de traitement","6 flacons de 60 ml, 1 par mois."),("check-circle","Accessoires inclus","Pipette 1 ml et dermaroller.")]),
+    "faq": [("Pour qui est ce produit ?","<p>Pour les hommes adultes qui perdent leurs cheveux progressivement sur le sommet du crâne, avec souvent des antécédents dans la famille (chute héréditaire).</p>"),("Quand verrai-je des résultats ?","<p>Il faut en général 2 à 4 mois d'utilisation deux fois par jour. Les résultats varient selon les personnes. Si rien ne change après 4 mois, arrêtez et demandez conseil à un médecin.</p>"),("Mes cheveux tombent plus au début, est-ce normal ?","<p>Oui, une chute temporaire peut se produire les premières semaines : les cheveux affaiblis laissent la place à de nouveaux. Continuez le traitement.</p>"),("Que se passe-t-il si j'arrête ?","<p>Les cheveux qui ont repoussé grâce au traitement peuvent retomber dans les mois qui suivent l'arrêt. Il faut continuer pour garder les résultats.</p>"),("Les femmes peuvent-elles l'utiliser ?","<p>Non, pas cette concentration à 5 %. Elle est destinée aux hommes.</p>"),("Comment se passe le paiement ?","<p>Vous payez en espèces au livreur, à la réception de votre colis.</p>")],
+    "reviews": [("Kit complet","Tout est dans le colis : 6 flacons, la pipette et le rouleau. Livré à N'Djamena en 48h.","Abdelkerim","N'Djamena"),("Je suis le traitement","Je l'utilise matin et soir depuis 3 mois, je commence à voir du duvet sur le sommet.","Moussa","Sarh"),("Service sérieux","On m'a appelé pour confirmer et bien expliquer comment l'utiliser.","Idriss","Moundou")],
+  },
 ]
 
 def blk(t, s=None):
@@ -138,7 +176,7 @@ def product_template(p):
         "faq": {"type": "faq", "blocks": qb, "block_order": qo, "settings": {"eyebrow": "Vos questions", "heading": "Questions fréquentes", "color_scheme": "default"}},
     }
     sections["order"]["block_order"] = list(sections["order"]["blocks"].keys())
-    art = {"creme-depilatoire": "mousse", "bandes-blanchiment": "strips", "huile-romarin": "romarin", "correcteur-posture": "posture"}.get(p["suffix"], "collage")
+    art = {"creme-depilatoire": "mousse", "bandes-blanchiment": "strips", "huile-romarin": "romarin", "correcteur-posture": "posture", "kit-barbe": "barbe", "minoxidil": "minoxidil"}.get(p["suffix"], "collage")
     words = split_title.split(" ")
     sections["why"]["settings"].update({"heading": " ".join(words[:-2]) + " [" + " ".join(words[-2:]) + "]", "fallback_art": art})
     sections["how"]["settings"]["heading"] = "Comment [l'utiliser] ?"
