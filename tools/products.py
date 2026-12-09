@@ -204,7 +204,7 @@ with open("produits-shopify.csv", "w", newline="", encoding="utf-8") as f:
                         "Variant Fulfillment Service": "manual", "Variant Price": f"{price:.2f}", "Variant Compare At Price": f"{cmp:.2f}",
                         "Variant Requires Shipping": "TRUE", "Variant Taxable": "FALSE"})
             if i == 0:
-                row.update({"Title": p["title"], "Body (HTML)": p["body"], "Vendor": "Éclat", "Type": p["type"], "Tags": p["tags"],
+                row.update({"Title": p["title"], "Body (HTML)": p["body"], "Vendor": "Dzlishop", "Type": p["type"], "Tags": p["tags"],
                             "Published": "TRUE", "Option1 Name": p["option"], "Gift Card": "FALSE",
                             "SEO Title": p["title"], "SEO Description": p["seo"], "Status": "active"})
             w.writerow(row)

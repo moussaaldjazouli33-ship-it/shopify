@@ -25,7 +25,7 @@
 | | Ciblage | **Advantage+ / large**, sans centres d'intérêt au début |
 | | Emplacements | **Advantage+ (automatiques)** |
 | Pub | Format | Image unique ou vidéo, avec les 3 visuels dans la même pub (Facebook choisit le meilleur emplacement) |
-| | Lien | `https://VOTRE-BOUTIQUE.com/products/bandes-blanchiment-dentaire` |
+| | Lien | `https://VOTRE-DOMAINE/products/bandes-blanchiment-dentaire` |
 | | Bouton | **Acheter** ou **Commander** |
 
 ## 3. Textes de la pub (à tester)
@@ -116,6 +116,6 @@ La vidéo vend plus que l'image. Filmez avec votre téléphone, en vertical, à 
 
 ## 6. Confirmer chaque commande (WhatsApp ou appel)
 
-> Bonjour [Nom] 👋, c'est la boutique Éclat. Vous avez commandé les **bandes de blanchiment dentaire (cure [7/14] jours)** à **[prix] FCFA**. Pouvez-vous confirmer votre adresse : [quartier, ville] ? Le livreur vous appellera avant de passer. Vous payez à la réception. Merci ! 😊
+> Bonjour [Nom] 👋, c'est la boutique Dzlishop. Vous avez commandé les **bandes de blanchiment dentaire (cure [7/14] jours)** à **[prix] FCFA**. Pouvez-vous confirmer votre adresse : [quartier, ville] ? Le livreur vous appellera avant de passer. Vous payez à la réception. Merci ! 😊
 
 Appelez dans l'heure qui suit la commande : plus vous appelez vite, moins il y a de refus à la livraison.
