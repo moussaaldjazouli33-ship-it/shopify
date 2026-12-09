@@ -8,7 +8,7 @@
 | `pub-2-mode-emploi-4x5.jpg` | 1080 × 1350 | Fil d'actualité Facebook et Instagram |
 | `pub-3-story-reels-9x16.jpg` | 1080 × 1920 | Stories et Reels |
 
-> ⚠️ N'utilisez **pas** dans la pub la photo avec l'encadré « BEFORE / AFTER » (dents jaunes, puis blanches). Facebook refuse les images avant / après pour ce type de produit.
+> ⚠️ Règles Facebook pour ce produit (« santé et apparence ») : pas d'image avant / après, pas de gros plan sur une bouche ou des dents très blanches, pas de promesse de résultat (« dents plus blanches », « sourire éclatant »), pas de phrase qui vise la personne (« Vos dents sont jaunes ? », « le sourire que vous méritez »). Les visuels de ce dossier montrent seulement le produit pour cette raison.
 
 ## 2. Réglages de la campagne
 
@@ -32,40 +32,39 @@
 
 Mettez les 3 textes principaux et les 3 titres dans la même pub : Facebook teste les combinaisons tout seul.
 
-### Texte principal A – Bénéfice
-> ✨ Un sourire plus éclatant, sans aller chez le dentiste.
+### Texte principal A – Produit
+> Bandes de blanchiment dentaire à utiliser à la maison ✨
 >
-> Les bandes de blanchiment s'utilisent à la maison : 30 minutes par jour, pendant que vous faites autre chose.
+> 30 minutes par jour, pendant que vous faites autre chose.
 >
-> ✅ Atténuent les taches de café, thé et cigarette
-> ✅ Collent bien, ne glissent pas
 > ✅ Bandes pour le haut et le bas
+> ✅ Collent bien, ne glissent pas
+> ✅ Cure de 7 ou 14 jours
 >
-> 💵 Cure 7 jours : 10 000 FCFA (au lieu de 15 000)
-> 💵 Cure 14 jours : 17 500 FCFA (au lieu de 25 000)
+> 💵 Cure 7 jours : 10 000 FCFA
+> 💵 Cure 14 jours : 17 500 FCFA
 >
 > 🚚 Livraison partout au Tchad – **vous payez à la livraison**.
 > 👉 Cliquez sur « Commander » et remplissez le formulaire.
 
 ### Texte principal B – Court
-> Souriez sur toutes vos photos 😁
-> Bandes de blanchiment dentaire : 30 min par jour, à la maison.
-> 10 000 FCFA seulement – paiement à la livraison partout au Tchad 🇹🇩
-> 👉 Commandez maintenant, on vous appelle pour confirmer.
+> Bandes de blanchiment dentaire, 30 min par jour à la maison.
+> 10 000 FCFA – paiement à la livraison partout au Tchad 🇹🇩
+> 👉 Commandez, on vous appelle pour confirmer.
 
 ### Texte principal C – Mode d'emploi
 > C'est simple comme 1-2-3 :
 > 1️⃣ Collez une bande en haut, une en bas
 > 2️⃣ Attendez 30 minutes
-> 3️⃣ Retirez, rincez… et souriez ✨
+> 3️⃣ Retirez et rincez
 >
 > Cure 7 jours à 10 000 FCFA, cure 14 jours à 17 500 FCFA.
 > Vous payez seulement à la réception du colis 🚚
 
 ### Titres
-1. Un sourire plus éclatant à la maison
+1. Bandes de blanchiment à la maison
 2. Paiement à la livraison partout au Tchad
-3. -33 % aujourd'hui : 10 000 FCFA
+3. Cure 7 jours : 10 000 FCFA
 
 ### Description
 Livraison 24–48h à N'Djamena · Paiement à la réception
