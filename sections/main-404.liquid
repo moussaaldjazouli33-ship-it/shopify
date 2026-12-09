@@ -3,9 +3,22 @@
     <p class="eyebrow">404</p>
     <h1 class="page-title">{{ 'templates.404.title' | t }}</h1>
     <p>{{ 'templates.404.subtext' | t }}</p>
+    <p class="notfound__path"><small>Adresse demandée : <code>{{ request.path | escape }}</code></small></p>
     <a href="{{ routes.root_url }}" class="btn btn--primary">{{ 'cart.continue' | t }}</a>
   </div>
 </div>
+{%- if collections.all.products.size > 0 -%}
+  <div class="section">
+    <div class="page-width section__inner">
+      <div class="section__header"><h2 class="section__title">Nos <em>best-sellers</em></h2></div>
+      <div class="grid grid--products">
+        {%- for product in collections.all.products limit: 4 -%}
+          {% render 'product-card', product: product, index: forloop.index0 %}
+        {%- endfor -%}
+      </div>
+    </div>
+  </div>
+{%- endif -%}
 {% schema %}
 { "name": "404", "tag": "section", "class": "section-404" }
 {% endschema %}

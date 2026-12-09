@@ -648,3 +648,5 @@ em{font-style:italic}
 
 /* 6 produits : grille de 3 colonnes */
 @media (min-width:990px){.grid--products-3{grid-template-columns:repeat(3,1fr)}}
+
+.notfound__path{opacity:.6;margin-top:6px;word-break:break-all}
