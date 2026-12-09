@@ -293,6 +293,9 @@
       var phoneIntl = phoneValue.replace(/^00/, '+');
       if (phoneIntl.charAt(0) !== '+' && cod.dataset.country === 'TD') phoneIntl = '+235' + phoneIntl;
       var params = new URLSearchParams();
+      // Champ « Contact » obligatoire chez Shopify : on y met une adresse technique tirée du numéro
+      // (domaine example.com réservé : aucun e-mail n'est jamais livré). Le vrai numéro est dans l'adresse de livraison.
+      params.set('checkout[email]', phoneIntl.replace(/\D/g, '') + '@example.com');
       params.set('checkout[shipping_address][first_name]', first);
       params.set('checkout[shipping_address][last_name]', last);
       params.set('checkout[shipping_address][address1]', address || (city + ' (' + deliveryLabel + ')'));
