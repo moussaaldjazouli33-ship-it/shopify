@@ -313,15 +313,20 @@
           });
         })
         .then(function () {
-          var params = new URLSearchParams();
-          params.set('checkout[shipping_address][first_name]', first);
-          params.set('checkout[shipping_address][last_name]', last);
-          params.set('checkout[shipping_address][address1]', address || (deliveryLabel + ' - ' + city));
-          params.set('checkout[shipping_address][address2]', s.region);
-          params.set('checkout[shipping_address][city]', city);
-          params.set('checkout[shipping_address][country]', cod.dataset.country);
-          params.set('checkout[shipping_address][phone]', phoneValue);
-          window.location.href = root + 'checkout?' + params.toString();
+          // Méthode officielle Shopify : formulaire POST vers /cart avec "checkout"
+          // (compatible avec toutes les versions du paiement Shopify).
+          var go = document.createElement('form');
+          go.method = 'post';
+          go.action = root + 'cart';
+          go.style.display = 'none';
+          var fields = { checkout: '1', note: 'Paiement à la livraison - ' + name + ' - ' + phoneValue + ' - ' + s.region + ', ' + city + (address ? ' - ' + address : '') + ' (' + deliveryLabel + ')' };
+          Object.keys(fields).forEach(function (k) {
+            var i = document.createElement('input');
+            i.type = 'hidden'; i.name = k; i.value = fields[k];
+            go.appendChild(i);
+          });
+          document.body.appendChild(go);
+          go.submit();
         })
         .catch(function (error) {
           err.textContent = error.message || T.strings.error;
